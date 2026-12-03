@@ -4,7 +4,7 @@
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
   "assets_commit": "ba2f0e2",
   "inputs": {
-   "data/efficiencies/packs.yaml": "0374931b14fdf874",
+   "data/efficiencies/packs.yaml": "025ebf6b9c9f02b2",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "data/efficiencies/item_values.json": "25c6c842f99ad892",
    "assets/game_img/processed/shop_packs.json": "366fa03d45a41662",
@@ -409,8 +409,8 @@
   {
    "id": "act56side",
    "cn_name": "星星不愿入睡",
-   "name": "星星不愿入睡",
-   "name_source": "cn",
+   "name": "Stars Don't Sleep",
+   "name_source": "yaml",
    "cn_start": "2026-12-02T12:00:00+08:00",
    "en_start": null,
    "en_end": null,
@@ -9722,7 +9722,6 @@
   }
  ],
  "attention": [
-  "Comprehensive Skill Training Pack [GP_Once_493]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
-  "Event 星星不愿入睡 [act56side]: no EN name -- add one to packs.yaml event_names"
+  "Comprehensive Skill Training Pack [GP_Once_493]: the wiki and yituliu disagree on its contents, using yituliu's -- check"
  ]
 }
