@@ -2,11 +2,11 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "ba2f0e2",
+  "assets_commit": "1541ff3",
   "inputs": {
    "data/efficiencies/packs.yaml": "025ebf6b9c9f02b2",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
-   "data/efficiencies/item_values.json": "25c6c842f99ad892",
+   "data/efficiencies/item_values.json": "ab7d991d24d82ee6",
    "assets/game_img/processed/shop_packs.json": "366fa03d45a41662",
    "assets/game_img/excel-en/shop_client_table.json": "3772c3102c6e83c9",
    "assets/game_img/excel-en/activity_table.json": "9cc208795ca8f099",

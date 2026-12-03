@@ -2,7 +2,7 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/value_rules.yaml and rerun the script instead.",
-  "assets_commit": "ba2f0e2",
+  "assets_commit": "1541ff3",
   "inputs": {
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "assets/game_img/processed/item_efficiency.json": "4b248e9789e34f31",
@@ -14,8 +14,8 @@
    "assets/game_img/excel-cn/char_patch_table.json": "850461611b142d06",
    "assets/game_img/excel-cn/skill_table.json": "90c232db674f5bd6",
    "assets/game_img/excel-cn/uniequip_table.json": "b379eb9bcaebfe80",
-   "assets/game_img/excel-en/character_table.json": "44020f98f31a103e",
-   "assets/game_img/excel-en/char_patch_table.json": "79e449963a2eb0f2",
+   "assets/game_img/excel-en/character_table.json": "0c384268500517a0",
+   "assets/game_img/excel-en/char_patch_table.json": "13ff6b20df840706",
    "assets/game_img/excel-en/skill_table.json": "e402fb2ff070c3d3",
    "assets/game_img/excel-en/uniequip_table.json": "9b3341331d2d0152",
    "assets/game_img/excel-cn/gamedata_const.json": "187ec2daf581b4d4",
