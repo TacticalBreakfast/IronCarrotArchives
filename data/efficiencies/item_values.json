@@ -2,23 +2,23 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/value_rules.yaml and rerun the script instead.",
-  "assets_commit": "b82ca2d",
+  "assets_commit": "ba2f0e2",
   "inputs": {
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "assets/game_img/processed/item_efficiency.json": "4b248e9789e34f31",
-   "assets/game_img/excel-cn/item_table.json": "f1e193cf6e82a598",
-   "assets/game_img/excel-cn/building_data.json": "83750fb0714f99e8",
-   "assets/game_img/processed/release_log.csv": "8b02ac18f0c82bdd",
+   "assets/game_img/excel-cn/item_table.json": "f739949505f64733",
+   "assets/game_img/excel-cn/building_data.json": "5b855ac5c121e1c0",
+   "assets/game_img/processed/release_log.csv": "85d83a2705013468",
    "tools/build_item_values.py": "ccbaf6a0ee5b50c2",
-   "assets/game_img/excel-cn/character_table.json": "6f10d9035c971096",
-   "assets/game_img/excel-cn/char_patch_table.json": "2cde3e0fce094fc5",
-   "assets/game_img/excel-cn/skill_table.json": "dcfd9b9fbf41ed22",
-   "assets/game_img/excel-cn/uniequip_table.json": "79b2b5ce81f8d89e",
+   "assets/game_img/excel-cn/character_table.json": "ad7c439cb6938c5e",
+   "assets/game_img/excel-cn/char_patch_table.json": "850461611b142d06",
+   "assets/game_img/excel-cn/skill_table.json": "90c232db674f5bd6",
+   "assets/game_img/excel-cn/uniequip_table.json": "b379eb9bcaebfe80",
    "assets/game_img/excel-en/character_table.json": "44020f98f31a103e",
    "assets/game_img/excel-en/char_patch_table.json": "79e449963a2eb0f2",
    "assets/game_img/excel-en/skill_table.json": "e402fb2ff070c3d3",
    "assets/game_img/excel-en/uniequip_table.json": "9b3341331d2d0152",
-   "assets/game_img/excel-cn/gamedata_const.json": "45eb0573d55be2be",
+   "assets/game_img/excel-cn/gamedata_const.json": "187ec2daf581b4d4",
    "assets/game_img/excel-cn/special_operator_table.json": "ba02b66b5d8283a6"
   }
  },
@@ -994,8 +994,8 @@
     "voucher_chipPackage": 361.6704,
     "voucher_class_pick6": 0,
     "voucher_elite_II_4": 2060.0414,
-    "voucher_elite_II_5": 3764.7875,
-    "voucher_elite_II_6": 5714.8216,
+    "voucher_elite_II_5": 3766.6836,
+    "voucher_elite_II_6": 5715.7716,
     "voucher_item_pick6": 0,
     "voucher_levelmax_4": 2194.4232,
     "voucher_levelmax_5": 3392.5608,
@@ -1003,8 +1003,8 @@
     "voucher_recruitR5_pick": 0,
     "voucher_recruitR6_pick": 0,
     "voucher_skill_specialLevelMax_4": 1058.3739,
-    "voucher_skill_specialLevelMax_5": 2236.9531,
-    "voucher_skill_specialLevelMax_6": 3402.2003,
+    "voucher_skill_specialLevelMax_5": 2241.7567,
+    "voucher_skill_specialLevelMax_6": 3409.7737,
     "voucher_skin": 2430
    },
    "eras": [
@@ -1036,11 +1036,11 @@
       "premium_material_issue_voucher": 102.179,
       "rare_material_issue_voucher": 334.5746,
       "voucher_elite_II_4": 2186.9121,
-      "voucher_elite_II_5": 3937.663,
-      "voucher_elite_II_6": 6005.9852,
+      "voucher_elite_II_5": 3937.6015,
+      "voucher_elite_II_6": 6005.0959,
       "voucher_skill_specialLevelMax_4": 1415.6222,
-      "voucher_skill_specialLevelMax_5": 2758.6198,
-      "voucher_skill_specialLevelMax_6": 4096.5814
+      "voucher_skill_specialLevelMax_5": 2759.402,
+      "voucher_skill_specialLevelMax_6": 4097.3879
      }
     },
     {
@@ -1069,11 +1069,11 @@
       "premium_material_issue_voucher": 102.179,
       "rare_material_issue_voucher": 334.5746,
       "voucher_elite_II_4": 2180.2415,
-      "voucher_elite_II_5": 3911.8679,
-      "voucher_elite_II_6": 5957.8562,
+      "voucher_elite_II_5": 3912.1519,
+      "voucher_elite_II_6": 5957.4253,
       "voucher_skill_specialLevelMax_4": 1350.4176,
-      "voucher_skill_specialLevelMax_5": 2680.768,
-      "voucher_skill_specialLevelMax_6": 4002.4533
+      "voucher_skill_specialLevelMax_5": 2683.1487,
+      "voucher_skill_specialLevelMax_6": 4004.4359
      }
     },
     {
@@ -1097,11 +1097,11 @@
       "premium_material_issue_voucher": 101.0772,
       "rare_material_issue_voucher": 334.5746,
       "voucher_elite_II_4": 2161.2987,
-      "voucher_elite_II_5": 3875.7681,
-      "voucher_elite_II_6": 5882.2598,
+      "voucher_elite_II_5": 3876.7231,
+      "voucher_elite_II_6": 5881.6152,
       "voucher_skill_specialLevelMax_4": 1258.5213,
-      "voucher_skill_specialLevelMax_5": 2548.3124,
-      "voucher_skill_specialLevelMax_6": 3815.9272
+      "voucher_skill_specialLevelMax_5": 2551.5198,
+      "voucher_skill_specialLevelMax_6": 3819.767
      }
     },
     {
@@ -1120,11 +1120,11 @@
       "premium_material_issue_voucher": 99.6818,
       "rare_material_issue_voucher": 324.968,
       "voucher_elite_II_4": 2123.4851,
-      "voucher_elite_II_5": 3827.5266,
-      "voucher_elite_II_6": 5798.3855,
+      "voucher_elite_II_5": 3828.1327,
+      "voucher_elite_II_6": 5798.5397,
       "voucher_skill_specialLevelMax_4": 1167.2383,
-      "voucher_skill_specialLevelMax_5": 2403.2007,
-      "voucher_skill_specialLevelMax_6": 3621.7298
+      "voucher_skill_specialLevelMax_5": 2408.1018,
+      "voucher_skill_specialLevelMax_6": 3627.1145
      }
     },
     {
@@ -1509,6 +1509,7 @@
        3997.67
       ],
       "modules": {
+       "Y": 6093.47,
        "X": 5657.42
       }
      },
@@ -4450,6 +4451,17 @@
        "X": 2530.38
       }
      },
+     "char_4152_morphs": {
+      "promotion": 5912.61,
+      "skills": [
+       4042.83,
+       4121.4,
+       4214.55
+      ],
+      "modules": {
+       "X": 5821.06
+      }
+     },
      "char_4155_talr": {
       "promotion": 3788.8,
       "skills": [
@@ -4689,6 +4701,7 @@
        4182.68
       ],
       "modules": {
+       "X": 5856.06,
        "Y": 5821.06
       }
      },
@@ -5052,6 +5065,24 @@
       "modules": {
        "X": 5402.32,
        "Y": 5582.74
+      }
+     },
+     "char_4240_roland": {
+      "promotion": 3813.81,
+      "skills": [
+       2719.6,
+       2731.01
+      ],
+      "modules": {}
+     },
+     "char_4241_renatu": {
+      "promotion": 3928.31,
+      "skills": [
+       2844.47,
+       2768.59
+      ],
+      "modules": {
+       "X": 2559.28
       }
      },
      "char_4244_tocka": {
@@ -5569,12 +5600,12 @@
       "mastery": 1395.31
      },
      "5": {
-      "promotion": 3904.45,
-      "mastery": 2715.43
+      "promotion": 3904.12,
+      "mastery": 2715.92
      },
      "6": {
-      "promotion": 5961.68,
-      "mastery": 4029.11
+      "promotion": 5961.33,
+      "mastery": 4029.81
      }
     }
    },
@@ -5950,6 +5981,7 @@
        3997.67
       ],
       "modules": {
+       "Y": 6093.47,
        "X": 5593.88
       }
      },
@@ -8891,6 +8923,17 @@
        "X": 2530.38
       }
      },
+     "char_4152_morphs": {
+      "promotion": 5912.61,
+      "skills": [
+       4042.83,
+       4121.4,
+       4214.55
+      ],
+      "modules": {
+       "X": 5821.06
+      }
+     },
      "char_4155_talr": {
       "promotion": 3788.8,
       "skills": [
@@ -9130,6 +9173,7 @@
        4182.68
       ],
       "modules": {
+       "X": 5856.06,
        "Y": 5821.06
       }
      },
@@ -9493,6 +9537,24 @@
       "modules": {
        "X": 5232.88,
        "Y": 5498.02
+      }
+     },
+     "char_4240_roland": {
+      "promotion": 3813.81,
+      "skills": [
+       2719.6,
+       2731.01
+      ],
+      "modules": {}
+     },
+     "char_4241_renatu": {
+      "promotion": 3928.31,
+      "skills": [
+       2844.47,
+       2768.59
+      ],
+      "modules": {
+       "X": 2559.28
       }
      },
      "char_4244_tocka": {
@@ -10010,12 +10072,12 @@
       "mastery": 1314.34
      },
      "5": {
-      "promotion": 3857.25,
-      "mastery": 2600.89
+      "promotion": 3857.38,
+      "mastery": 2602.5
      },
      "6": {
-      "promotion": 5898.75,
-      "mastery": 3882.84
+      "promotion": 5898.85,
+      "mastery": 3884.57
      }
     }
    },
@@ -10391,6 +10453,7 @@
        3850.61
       ],
       "modules": {
+       "Y": 6093.47,
        "X": 5397.8
       }
      },
@@ -13332,6 +13395,17 @@
        "X": 2530.38
       }
      },
+     "char_4152_morphs": {
+      "promotion": 5814.57,
+      "skills": [
+       3895.77,
+       4121.4,
+       4214.55
+      ],
+      "modules": {
+       "X": 5723.02
+      }
+     },
      "char_4155_talr": {
       "promotion": 3788.8,
       "skills": [
@@ -13571,6 +13645,7 @@
        4182.68
       ],
       "modules": {
+       "X": 5807.04,
        "Y": 5723.02
       }
      },
@@ -13934,6 +14009,24 @@
       "modules": {
        "X": 4963.27,
        "Y": 5399.98
+      }
+     },
+     "char_4240_roland": {
+      "promotion": 3813.81,
+      "skills": [
+       2646.07,
+       2731.01
+      ],
+      "modules": {}
+     },
+     "char_4241_renatu": {
+      "promotion": 3928.31,
+      "skills": [
+       2844.47,
+       2670.55
+      ],
+      "modules": {
+       "X": 2559.28
       }
      },
      "char_4244_tocka": {
@@ -14451,12 +14544,12 @@
       "mastery": 1214.52
      },
      "5": {
-      "promotion": 3787.5,
-      "mastery": 2440.76
+      "promotion": 3788.32,
+      "mastery": 2443.51
      },
      "6": {
-      "promotion": 5806.88,
-      "mastery": 3667.06
+      "promotion": 5806.94,
+      "mastery": 3669.99
      }
     }
    },
@@ -14832,6 +14925,7 @@
        3648.87
       ],
       "modules": {
+       "Y": 6007.01,
        "X": 5311.34
       }
      },
@@ -17773,6 +17867,17 @@
        "X": 2530.38
       }
      },
+     "char_4152_morphs": {
+      "promotion": 5814.57,
+      "skills": [
+       3895.77,
+       3948.48,
+       4214.55
+      ],
+      "modules": {
+       "X": 5665.38
+      }
+     },
      "char_4155_talr": {
       "promotion": 3788.8,
       "skills": [
@@ -18012,6 +18117,7 @@
        4182.68
       ],
       "modules": {
+       "X": 5691.76,
        "Y": 5665.38
       }
      },
@@ -18375,6 +18481,24 @@
       "modules": {
        "X": 4790.35,
        "Y": 5255.88
+      }
+     },
+     "char_4240_roland": {
+      "promotion": 3813.81,
+      "skills": [
+       2646.07,
+       2615.73
+      ],
+      "modules": {}
+     },
+     "char_4241_renatu": {
+      "promotion": 3697.75,
+      "skills": [
+       2844.47,
+       2670.55
+      ],
+      "modules": {
+       "X": 2559.28
       }
      },
      "char_4244_tocka": {
@@ -18892,12 +19016,12 @@
       "mastery": 1123.18
      },
      "5": {
-      "promotion": 3723.98,
-      "mastery": 2281.44
+      "promotion": 3724.29,
+      "mastery": 2285.45
      },
      "6": {
-      "promotion": 5708.19,
-      "mastery": 3447.08
+      "promotion": 5708.95,
+      "mastery": 3451.17
      }
     }
    },
@@ -19273,6 +19397,7 @@
        3648.87
       ],
       "modules": {
+       "Y": 5938.07,
        "X": 5070.05
       }
      },
@@ -22214,6 +22339,17 @@
        "X": 2426.97
       }
      },
+     "char_4152_morphs": {
+      "promotion": 5814.57,
+      "skills": [
+       3688.95,
+       3948.48,
+       4214.55
+      ],
+      "modules": {
+       "X": 5665.38
+      }
+     },
      "char_4155_talr": {
       "promotion": 3788.8,
       "skills": [
@@ -22453,6 +22589,7 @@
        4182.68
       ],
       "modules": {
+       "X": 5588.35,
        "Y": 5665.38
       }
      },
@@ -22816,6 +22953,24 @@
       "modules": {
        "X": 4514.59,
        "Y": 5118.0
+      }
+     },
+     "char_4240_roland": {
+      "promotion": 3813.81,
+      "skills": [
+       2508.19,
+       2512.32
+      ],
+      "modules": {}
+     },
+     "char_4241_renatu": {
+      "promotion": 3697.75,
+      "skills": [
+       2844.47,
+       2567.14
+      ],
+      "modules": {
+       "X": 2559.28
       }
      },
      "char_4244_tocka": {
@@ -23333,12 +23488,12 @@
       "mastery": 998.65
      },
      "5": {
-      "promotion": 3654.01,
-      "mastery": 2073.18
+      "promotion": 3655.01,
+      "mastery": 2078.38
      },
      "6": {
-      "promotion": 5587.42,
-      "mastery": 3161.98
+      "promotion": 5589.04,
+      "mastery": 3167.61
      }
     }
    }
@@ -23346,6 +23501,14 @@
  },
  "recent_operators": {
   "patches": [
+   {
+    "cn_patch": "2026-12-02",
+    "operators": [
+     "char_4152_morphs",
+     "char_4240_roland",
+     "char_4241_renatu"
+    ]
+   },
    {
     "cn_patch": "2026-11-01",
     "operators": [
@@ -23422,15 +23585,6 @@
      "char_4031_liesel",
      "char_4037_demetr"
     ]
-   },
-   {
-    "cn_patch": "2026-02-10",
-    "operators": [
-     "char_1050_chen3",
-     "char_2027_wang",
-     "char_4221_ju",
-     "char_4222_taraxa"
-    ]
    }
   ],
   "groups": [
@@ -23440,8 +23594,6 @@
      6
     ],
     "operators": [
-     "char_1050_chen3",
-     "char_2027_wang",
      "char_4037_demetr",
      "char_1051_headb2",
      "char_1052_kalts2",
@@ -23455,7 +23607,8 @@
      "char_4231_clemnt",
      "char_4244_tocka",
      "char_4246_dminon",
-     "char_4247_oxi"
+     "char_4247_oxi",
+     "char_4152_morphs"
     ],
     "rarities_present": [
      6
@@ -23467,8 +23620,6 @@
      5
     ],
     "operators": [
-     "char_4221_ju",
-     "char_4222_taraxa",
      "char_4031_liesel",
      "char_4223_botany",
      "char_4224_turdus",
@@ -23482,7 +23633,9 @@
      "char_393_toledo",
      "char_4232_hbound",
      "char_4169_caledo",
-     "char_4245_alga"
+     "char_4245_alga",
+     "char_4240_roland",
+     "char_4241_renatu"
     ],
     "rarities_present": [
      5
@@ -23507,21 +23660,21 @@
     "groups": [
      {
       "label": "6★",
-      "promotion_average": 5944.08,
-      "promotion_top_quartile": 5994.0,
-      "promotion_vs_average": -17.6,
-      "mastery_average": 4074.85,
-      "mastery_top_quartile": 4131.99,
-      "mastery_vs_average": 45.74
+      "promotion_average": 5941.6,
+      "promotion_top_quartile": 5980.23,
+      "promotion_vs_average": -19.73,
+      "mastery_average": 4080.95,
+      "mastery_top_quartile": 4137.19,
+      "mastery_vs_average": 51.14
      },
      {
       "label": "5★",
-      "promotion_average": 3934.76,
+      "promotion_average": 3927.78,
       "promotion_top_quartile": 3968.11,
-      "promotion_vs_average": 30.31,
-      "mastery_average": 2744.34,
-      "mastery_top_quartile": 2798.07,
-      "mastery_vs_average": 28.91
+      "promotion_vs_average": 23.66,
+      "mastery_average": 2752.91,
+      "mastery_top_quartile": 2798.56,
+      "mastery_vs_average": 36.99
      },
      {
       "label": "4★",
@@ -23534,19 +23687,19 @@
      }
     ],
     "rarities": {
-     "6": {
-      "count": 16,
-      "promotion_average": 5944.08,
-      "promotion_top_quartile": 5994.0,
-      "mastery_average": 4074.85,
-      "mastery_top_quartile": 4131.99
-     },
      "5": {
       "count": 16,
-      "promotion_average": 3934.76,
+      "promotion_average": 3927.78,
       "promotion_top_quartile": 3968.11,
-      "mastery_average": 2744.34,
-      "mastery_top_quartile": 2798.07
+      "mastery_average": 2752.91,
+      "mastery_top_quartile": 2798.56
+     },
+     "6": {
+      "count": 15,
+      "promotion_average": 5941.6,
+      "promotion_top_quartile": 5980.23,
+      "mastery_average": 4080.95,
+      "mastery_top_quartile": 4137.19
      },
      "4": {
       "count": 1,
@@ -23562,21 +23715,21 @@
     "groups": [
      {
       "label": "6★",
-      "promotion_average": 5944.08,
-      "promotion_top_quartile": 5994.0,
-      "promotion_vs_average": 45.33,
-      "mastery_average": 4066.03,
-      "mastery_top_quartile": 4131.99,
-      "mastery_vs_average": 183.19
+      "promotion_average": 5941.6,
+      "promotion_top_quartile": 5980.23,
+      "promotion_vs_average": 42.75,
+      "mastery_average": 4076.24,
+      "mastery_top_quartile": 4137.19,
+      "mastery_vs_average": 191.67
      },
      {
       "label": "5★",
-      "promotion_average": 3891.08,
+      "promotion_average": 3901.31,
       "promotion_top_quartile": 3968.11,
-      "promotion_vs_average": 33.83,
-      "mastery_average": 2740.37,
-      "mastery_top_quartile": 2795.25,
-      "mastery_vs_average": 139.48
+      "promotion_vs_average": 43.92,
+      "mastery_average": 2748.94,
+      "mastery_top_quartile": 2798.07,
+      "mastery_vs_average": 146.44
      },
      {
       "label": "4★",
@@ -23589,19 +23742,19 @@
      }
     ],
     "rarities": {
-     "6": {
-      "count": 16,
-      "promotion_average": 5944.08,
-      "promotion_top_quartile": 5994.0,
-      "mastery_average": 4066.03,
-      "mastery_top_quartile": 4131.99
-     },
      "5": {
       "count": 16,
-      "promotion_average": 3891.08,
+      "promotion_average": 3901.31,
       "promotion_top_quartile": 3968.11,
-      "mastery_average": 2740.37,
-      "mastery_top_quartile": 2795.25
+      "mastery_average": 2748.94,
+      "mastery_top_quartile": 2798.07
+     },
+     "6": {
+      "count": 15,
+      "promotion_average": 5941.6,
+      "promotion_top_quartile": 5980.23,
+      "mastery_average": 4076.24,
+      "mastery_top_quartile": 4137.19
      },
      "4": {
       "count": 1,
@@ -23617,21 +23770,21 @@
     "groups": [
      {
       "label": "6★",
-      "promotion_average": 5907.32,
-      "promotion_top_quartile": 5923.41,
-      "promotion_vs_average": 100.44,
-      "mastery_average": 3992.5,
-      "mastery_top_quartile": 4090.23,
-      "mastery_vs_average": 325.43
+      "promotion_average": 5912.19,
+      "promotion_top_quartile": 5931.24,
+      "promotion_vs_average": 105.25,
+      "mastery_average": 4006.53,
+      "mastery_top_quartile": 4120.43,
+      "mastery_vs_average": 336.53
      },
      {
       "label": "5★",
-      "promotion_average": 3851.25,
+      "promotion_average": 3861.48,
       "promotion_top_quartile": 3968.11,
-      "promotion_vs_average": 63.75,
-      "mastery_average": 2686.75,
-      "mastery_top_quartile": 2767.63,
-      "mastery_vs_average": 245.99
+      "promotion_vs_average": 73.16,
+      "mastery_average": 2697.62,
+      "mastery_top_quartile": 2781.46,
+      "mastery_vs_average": 254.11
      },
      {
       "label": "4★",
@@ -23644,19 +23797,19 @@
      }
     ],
     "rarities": {
-     "6": {
-      "count": 16,
-      "promotion_average": 5907.32,
-      "promotion_top_quartile": 5923.41,
-      "mastery_average": 3992.5,
-      "mastery_top_quartile": 4090.23
-     },
      "5": {
       "count": 16,
-      "promotion_average": 3851.25,
+      "promotion_average": 3861.48,
       "promotion_top_quartile": 3968.11,
-      "mastery_average": 2686.75,
-      "mastery_top_quartile": 2767.63
+      "mastery_average": 2697.62,
+      "mastery_top_quartile": 2781.46
+     },
+     "6": {
+      "count": 15,
+      "promotion_average": 5912.19,
+      "promotion_top_quartile": 5931.24,
+      "mastery_average": 4006.53,
+      "mastery_top_quartile": 4120.43
      },
      "4": {
       "count": 1,
@@ -23672,21 +23825,21 @@
     "groups": [
      {
       "label": "6★",
-      "promotion_average": 5874.9,
-      "promotion_top_quartile": 5923.41,
-      "promotion_vs_average": 166.71,
-      "mastery_average": 3918.64,
-      "mastery_top_quartile": 4060.88,
-      "mastery_vs_average": 471.57
+      "promotion_average": 5877.6,
+      "promotion_top_quartile": 5931.24,
+      "promotion_vs_average": 168.65,
+      "mastery_average": 3926.47,
+      "mastery_top_quartile": 4074.97,
+      "mastery_vs_average": 475.3
      },
      {
       "label": "5★",
-      "promotion_average": 3836.84,
+      "promotion_average": 3832.66,
       "promotion_top_quartile": 3968.11,
-      "promotion_vs_average": 112.86,
-      "mastery_average": 2626.41,
-      "mastery_top_quartile": 2708.19,
-      "mastery_vs_average": 344.97
+      "promotion_vs_average": 108.37,
+      "mastery_average": 2639.98,
+      "mastery_top_quartile": 2712.1,
+      "mastery_vs_average": 354.53
      },
      {
       "label": "4★",
@@ -23699,19 +23852,19 @@
      }
     ],
     "rarities": {
-     "6": {
-      "count": 16,
-      "promotion_average": 5874.9,
-      "promotion_top_quartile": 5923.41,
-      "mastery_average": 3918.64,
-      "mastery_top_quartile": 4060.88
-     },
      "5": {
       "count": 16,
-      "promotion_average": 3836.84,
+      "promotion_average": 3832.66,
       "promotion_top_quartile": 3968.11,
-      "mastery_average": 2626.41,
-      "mastery_top_quartile": 2708.19
+      "mastery_average": 2639.98,
+      "mastery_top_quartile": 2712.1
+     },
+     "6": {
+      "count": 15,
+      "promotion_average": 5877.6,
+      "promotion_top_quartile": 5931.24,
+      "mastery_average": 3926.47,
+      "mastery_top_quartile": 4074.97
      },
      "4": {
       "count": 1,
@@ -23727,21 +23880,21 @@
     "groups": [
      {
       "label": "6★",
-      "promotion_average": 5840.43,
-      "promotion_top_quartile": 5923.41,
-      "promotion_vs_average": 253.01,
-      "mastery_average": 3831.03,
-      "mastery_top_quartile": 3946.29,
-      "mastery_vs_average": 669.05
+      "promotion_average": 5850.03,
+      "promotion_top_quartile": 5931.24,
+      "promotion_vs_average": 260.98,
+      "mastery_average": 3845.27,
+      "mastery_top_quartile": 3952.76,
+      "mastery_vs_average": 677.66
      },
      {
       "label": "5★",
-      "promotion_average": 3819.6,
+      "promotion_average": 3815.42,
       "promotion_top_quartile": 3968.11,
-      "promotion_vs_average": 165.59,
-      "mastery_average": 2556.39,
-      "mastery_top_quartile": 2669.15,
-      "mastery_vs_average": 483.22
+      "promotion_vs_average": 160.41,
+      "mastery_average": 2577.51,
+      "mastery_top_quartile": 2684.75,
+      "mastery_vs_average": 499.12
      },
      {
       "label": "4★",
@@ -23754,19 +23907,19 @@
      }
     ],
     "rarities": {
-     "6": {
-      "count": 16,
-      "promotion_average": 5840.43,
-      "promotion_top_quartile": 5923.41,
-      "mastery_average": 3831.03,
-      "mastery_top_quartile": 3946.29
-     },
      "5": {
       "count": 16,
-      "promotion_average": 3819.6,
+      "promotion_average": 3815.42,
       "promotion_top_quartile": 3968.11,
-      "mastery_average": 2556.39,
-      "mastery_top_quartile": 2669.15
+      "mastery_average": 2577.51,
+      "mastery_top_quartile": 2684.75
+     },
+     "6": {
+      "count": 15,
+      "promotion_average": 5850.03,
+      "promotion_top_quartile": 5931.24,
+      "mastery_average": 3845.27,
+      "mastery_top_quartile": 3952.76
      },
      "4": {
       "count": 1,

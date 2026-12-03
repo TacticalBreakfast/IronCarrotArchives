@@ -2,18 +2,18 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "000cd33",
+  "assets_commit": "ba2f0e2",
   "inputs": {
    "data/efficiencies/packs.yaml": "0374931b14fdf874",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
-   "data/efficiencies/item_values.json": "16d643494b36204e",
-   "assets/game_img/processed/shop_packs.json": "06f493d6428729f6",
+   "data/efficiencies/item_values.json": "25c6c842f99ad892",
+   "assets/game_img/processed/shop_packs.json": "366fa03d45a41662",
    "assets/game_img/excel-en/shop_client_table.json": "3772c3102c6e83c9",
    "assets/game_img/excel-en/activity_table.json": "9cc208795ca8f099",
    "assets/game_img/excel-en/crisis_v2_table.json": "6b2034a466f9e2e1",
    "assets/game_img/excel-en/sandbox_perm_table.json": "a557ea70bf3b7d64",
    "assets/game_img/excel-en/item_table.json": "4c5ac0d05b0544da",
-   "assets/game_img/excel-cn/item_table.json": "f1e193cf6e82a598",
+   "assets/game_img/excel-cn/item_table.json": "f739949505f64733",
    "tools/build_pack_values.py": "010226d96db8c3d9"
   }
  },
@@ -383,6 +383,7 @@
     "GP_Once_513",
     "GP_Once_507",
     "GP_Once_506",
+    "GP_Once_525",
     "GP_Once_504",
     "GP_Once_505"
    ],
@@ -404,6 +405,21 @@
     "GP_Once_411@2026-11-08"
    ],
    "order_date": "2027-04-23T16:00:00Z"
+  },
+  {
+   "id": "act56side",
+   "cn_name": "星星不愿入睡",
+   "name": "星星不愿入睡",
+   "name_source": "cn",
+   "cn_start": "2026-12-02T12:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "expected_en_start": null,
+   "packs": [
+    "GP_Once_525@2026-12-02",
+    "GP_Once_524"
+   ],
+   "order_date": "2027-05-17T12:00:00Z"
   }
  ],
  "packs": {
@@ -432,14 +448,14 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     },
     {
      "id": "voucher_elite_II_4",
@@ -453,11 +469,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13599.6919,
+    "material": 13602.538,
     "op": 0,
     "pulls": 0,
-    "total_op": 100.7385,
-    "per_op": 0.258,
+    "total_op": 100.7595,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -2162,14 +2178,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -2183,11 +2199,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -2610,18 +2626,18 @@
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 3764.7875,
+    "material": 3766.6836,
     "op": 24,
     "pulls": 0,
-    "total_op": 51.8873,
-    "per_op": 0.2889,
+    "total_op": 51.9014,
+    "per_op": 0.2888,
     "total_pulls": 7.2,
     "per_pull": 2.0819
    },
@@ -2775,17 +2791,17 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 5714.8216,
+    "material": 5715.7716,
     "op": 36,
     "pulls": 0,
-    "total_op": 78.332,
+    "total_op": 78.339,
     "per_op": 0.3318,
     "total_pulls": 10.8,
     "per_pull": 2.4065
@@ -2865,7 +2881,7 @@
    "contents_conflict": false,
    "event": "sandbox_2",
    "cn_start": "2026-05-15T16:00:00+08:00",
-   "cn_end": "2026-06-12T03:59:59+08:00",
+   "cn_end": "2026-06-12T03:59:00+08:00",
    "en_start": "2026-10-28T15:00:00Z",
    "en_end": "2026-11-25T10:59:59Z",
    "window_source": "pack",
@@ -2919,7 +2935,7 @@
    "contents_conflict": false,
    "event": "sandbox_2",
    "cn_start": "2026-05-15T16:00:00+08:00",
-   "cn_end": "2026-06-12T03:59:59+08:00",
+   "cn_end": "2026-06-12T03:59:00+08:00",
    "en_start": "2026-10-28T15:00:00Z",
    "en_end": "2026-11-25T10:59:59Z",
    "window_source": "pack",
@@ -2968,7 +2984,7 @@
    "contents_conflict": false,
    "event": "sandbox_2",
    "cn_start": "2026-05-15T16:00:00+08:00",
-   "cn_end": "2026-06-12T03:59:59+08:00",
+   "cn_end": "2026-06-12T03:59:00+08:00",
    "en_start": "2026-10-28T15:00:00Z",
    "en_end": "2026-11-25T10:59:59Z",
    "window_source": "pack",
@@ -3032,7 +3048,7 @@
    "contents_conflict": false,
    "event": "sandbox_2",
    "cn_start": "2026-05-15T16:00:00+08:00",
-   "cn_end": "2026-06-12T03:59:59+08:00",
+   "cn_end": "2026-06-12T03:59:00+08:00",
    "en_start": "2026-10-28T15:00:00Z",
    "en_end": "2026-11-25T10:59:59Z",
    "window_source": "pack",
@@ -3086,7 +3102,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3170,7 +3186,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3224,7 +3240,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3278,7 +3294,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3350,12 +3366,12 @@
    "cn_name": "狙击芯片礼包",
    "good_id": "GP_Once_446",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "狙击芯片礼包 2026-06-01",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3430,7 +3446,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3443,25 +3459,25 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 2,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13244.3966,
+    "material": 13249.1388,
     "op": 0,
     "pulls": 0,
-    "total_op": 98.1066,
-    "per_op": 0.2649,
+    "total_op": 98.1418,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -3486,7 +3502,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3540,7 +3556,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3608,7 +3624,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3662,7 +3678,7 @@
    "contents_conflict": false,
    "event": "act50side",
    "cn_start": "2026-06-01T12:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-16T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3711,12 +3727,12 @@
    "cn_name": "特种芯片礼包",
    "good_id": "GP_Once_452",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "特种芯片礼包 2026-09-04",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act24sre",
    "cn_start": "2026-06-15T16:00:00+08:00",
-   "cn_end": "2026-06-29T03:59:59+08:00",
+   "cn_end": "2026-06-29T03:59:00+08:00",
    "en_start": "2026-11-30T15:00:00Z",
    "en_end": "2026-12-14T10:59:59Z",
    "window_source": "pack",
@@ -3791,7 +3807,7 @@
    "contents_conflict": false,
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "cn_end": "2026-07-10T03:59:59+08:00",
+   "cn_end": "2026-07-10T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -3811,14 +3827,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -3832,11 +3848,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -3861,7 +3877,7 @@
    "contents_conflict": false,
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "cn_end": "2026-07-10T03:59:59+08:00",
+   "cn_end": "2026-07-10T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -3910,7 +3926,7 @@
    "contents_conflict": false,
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "cn_end": "2026-07-10T03:59:59+08:00",
+   "cn_end": "2026-07-10T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -3974,7 +3990,7 @@
    "contents_conflict": false,
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "cn_end": "2026-07-10T03:59:59+08:00",
+   "cn_end": "2026-07-10T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4028,7 +4044,7 @@
    "contents_conflict": false,
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "cn_end": "2026-07-10T03:59:59+08:00",
+   "cn_end": "2026-07-10T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4089,7 +4105,7 @@
    "contents_conflict": false,
    "event": "act9switch",
    "cn_start": "2026-07-03T16:00:00+08:00",
-   "cn_end": "2026-07-24T03:59:59+08:00",
+   "cn_end": "2026-07-24T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4143,7 +4159,7 @@
    "contents_conflict": false,
    "event": "act9switch",
    "cn_start": "2026-07-03T16:00:00+08:00",
-   "cn_end": "2026-07-24T03:59:59+08:00",
+   "cn_end": "2026-07-24T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4211,7 +4227,7 @@
    "contents_conflict": false,
    "event": "act9switch",
    "cn_start": "2026-07-03T16:00:00+08:00",
-   "cn_end": "2026-07-24T03:59:59+08:00",
+   "cn_end": "2026-07-24T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4265,7 +4281,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4319,7 +4335,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4339,14 +4355,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -4360,11 +4376,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -4384,12 +4400,12 @@
    "cn_name": "术师芯片礼包",
    "good_id": "GP_Once_463",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "术师芯片礼包 2026-07-10",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4464,7 +4480,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4477,14 +4493,14 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     },
     {
      "id": "voucher_elite_II_4",
@@ -4498,11 +4514,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13599.6919,
+    "material": 13602.538,
     "op": 0,
     "pulls": 0,
-    "total_op": 100.7385,
-    "per_op": 0.258,
+    "total_op": 100.7595,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -4527,7 +4543,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-23T23:59:59+08:00",
+   "cn_end": "2026-07-23T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4577,7 +4593,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-23T23:59:59+08:00",
+   "cn_end": "2026-07-23T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4627,7 +4643,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4676,7 +4692,7 @@
    "contents_conflict": false,
    "event": "act21mini",
    "cn_start": "2026-07-10T12:00:00+08:00",
-   "cn_end": "2026-07-31T03:59:59+08:00",
+   "cn_end": "2026-07-31T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4740,7 +4756,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4781,7 +4797,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4895,7 +4911,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -4979,7 +4995,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5050,7 +5066,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5104,7 +5120,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5124,14 +5140,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -5145,11 +5161,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -5174,7 +5190,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5260,12 +5276,12 @@
    "cn_name": "特种芯片礼包",
    "good_id": "GP_Once_469",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "特种芯片礼包 2026-09-04",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5340,7 +5356,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5389,12 +5405,12 @@
    "cn_name": "重装芯片礼包",
    "good_id": "GP_Once_470",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "重装芯片礼包 2026-08-01",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5469,7 +5485,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5523,7 +5539,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5658,25 +5674,25 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 2,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13244.3966,
+    "material": 13249.1388,
     "op": 0,
     "pulls": 0,
-    "total_op": 98.1066,
-    "per_op": 0.2649,
+    "total_op": 98.1418,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -5701,7 +5717,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5762,7 +5778,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5816,7 +5832,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5870,7 +5886,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5945,7 +5961,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6029,7 +6045,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6082,7 +6098,7 @@
    "contents_conflict": false,
    "event": "act54side",
    "cn_start": "2026-09-04T12:00:00+08:00",
-   "cn_end": "2026-09-25T03:59:59+08:00",
+   "cn_end": "2026-09-25T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6159,7 +6175,7 @@
    "contents_conflict": false,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6210,10 +6226,10 @@
    "good_id_matched_by": null,
    "contents_source": "yituliu",
    "contents_inferred_from": null,
-   "contents_conflict": false,
+   "contents_conflict": true,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6233,14 +6249,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -6254,11 +6270,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -6283,7 +6299,7 @@
    "contents_conflict": false,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6332,7 +6348,7 @@
    "contents_conflict": false,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6396,7 +6412,7 @@
    "contents_conflict": false,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6450,7 +6466,7 @@
    "contents_conflict": false,
    "event": "act3break",
    "cn_start": "2026-09-29T16:00:00+08:00",
-   "cn_end": "2026-10-20T03:59:59+08:00",
+   "cn_end": "2026-10-20T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6463,25 +6479,25 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 2,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13244.3966,
+    "material": 13249.1388,
     "op": 0,
     "pulls": 0,
-    "total_op": 98.1066,
-    "per_op": 0.2649,
+    "total_op": 98.1418,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -6506,7 +6522,7 @@
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-23T03:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6560,7 +6576,7 @@
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-22T23:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6610,7 +6626,7 @@
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-22T23:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6655,12 +6671,12 @@
    "cn_name": "近卫芯片礼包",
    "good_id": "GP_Once_497",
    "good_id_matched_by": null,
-   "contents_source": "inferred",
-   "contents_inferred_from": "近卫芯片礼包 2026-10-09",
+   "contents_source": "wiki",
+   "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-23T03:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6735,7 +6751,7 @@
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-23T03:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6748,14 +6764,14 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     },
     {
      "id": "voucher_elite_II_4",
@@ -6769,11 +6785,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 13599.6919,
+    "material": 13602.538,
     "op": 0,
     "pulls": 0,
-    "total_op": 100.7385,
-    "per_op": 0.258,
+    "total_op": 100.7595,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -7289,14 +7305,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -7310,11 +7326,11 @@
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -7325,6 +7341,60 @@
    "notes": [
     "tickets"
    ],
+   "cell_note": null
+  },
+  "GP_Once_525": {
+   "key": "GP_Once_525",
+   "name": "Moonlit Dream City Funding Box",
+   "name_source": "mtl",
+   "cn_name": "月夜梦城资金箱",
+   "good_id": "GP_Once_525",
+   "good_id_matched_by": null,
+   "contents_source": "yituliu",
+   "contents_inferred_from": null,
+   "contents_conflict": false,
+   "event": "act55side",
+   "cn_start": "2026-11-01T12:00:00+08:00",
+   "cn_end": "2026-11-29T03:59:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "window_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
+   "contents": [
+    {
+     "id": "4002",
+     "name": "Originite Prime",
+     "count": 13,
+     "kind": "op",
+     "value": null
+    },
+    {
+     "id": "4001",
+     "name": "LMD",
+     "count": 300000,
+     "kind": "material",
+     "value": 0.0036
+    }
+   ],
+   "hidden": false,
+   "group": "funding",
+   "hidden_reason": null,
+   "measure": {
+    "material": 1080.0,
+    "op": 13,
+    "pulls": 0,
+    "total_op": 21.0,
+    "per_op": 0.3329,
+    "total_pulls": 3.9,
+    "per_pull": 1.7923
+   },
+   "colours": {
+    "per_op": "green",
+    "per_pull": "yellow"
+   },
+   "notes": [],
    "cell_note": null
   },
   "GP_Once_509": {
@@ -7645,18 +7715,18 @@
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 3764.7875,
+    "material": 3766.6836,
     "op": 24,
     "pulls": 0,
-    "total_op": 51.8873,
-    "per_op": 0.2889,
+    "total_op": 51.9014,
+    "per_op": 0.2888,
     "total_pulls": 7.2,
     "per_pull": 2.0819
    },
@@ -7905,17 +7975,17 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     }
    ],
    "hidden": false,
    "group": "training",
    "hidden_reason": null,
    "measure": {
-    "material": 5714.8216,
+    "material": 5715.7716,
     "op": 36,
     "pulls": 0,
-    "total_op": 78.332,
+    "total_op": 78.339,
     "per_op": 0.3318,
     "total_pulls": 10.8,
     "per_pull": 2.4065
@@ -8259,6 +8329,135 @@
    "colours": {
     "per_op": "red",
     "per_pull": "red"
+   },
+   "notes": [],
+   "cell_note": null
+  },
+  "GP_Once_525@2026-12-02": {
+   "key": "GP_Once_525@2026-12-02",
+   "name": "Moonlit Dream City Funding Box",
+   "name_source": "mtl",
+   "cn_name": "月夜梦城资金箱",
+   "good_id": "GP_Once_525",
+   "good_id_matched_by": null,
+   "contents_source": "yituliu",
+   "contents_inferred_from": null,
+   "contents_conflict": false,
+   "event": "act56side",
+   "cn_start": "2026-12-02T12:00:00+08:00",
+   "cn_end": "2026-12-16T03:59:59+08:00",
+   "en_start": null,
+   "en_end": null,
+   "window_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
+   "contents": [
+    {
+     "id": "4002",
+     "name": "Originite Prime",
+     "count": 13,
+     "kind": "op",
+     "value": null
+    },
+    {
+     "id": "4001",
+     "name": "LMD",
+     "count": 300000,
+     "kind": "material",
+     "value": 0.0036
+    }
+   ],
+   "hidden": false,
+   "group": "funding",
+   "hidden_reason": null,
+   "measure": {
+    "material": 1080.0,
+    "op": 13,
+    "pulls": 0,
+    "total_op": 21.0,
+    "per_op": 0.3329,
+    "total_pulls": 3.9,
+    "per_pull": 1.7923
+   },
+   "colours": {
+    "per_op": "green",
+    "per_pull": "yellow"
+   },
+   "notes": [],
+   "cell_note": null
+  },
+  "GP_Once_524": {
+   "key": "GP_Once_524",
+   "name": "Caster Chip Pack",
+   "name_source": "scrape",
+   "cn_name": "术师芯片礼包",
+   "good_id": "GP_Once_524",
+   "good_id_matched_by": null,
+   "contents_source": "inferred",
+   "contents_inferred_from": "术师芯片礼包 2026-07-10",
+   "contents_conflict": false,
+   "event": "act56side",
+   "cn_start": "2026-12-02T12:00:00+08:00",
+   "cn_end": "2026-12-16T03:59:59+08:00",
+   "en_start": null,
+   "en_end": null,
+   "window_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
+   "contents": [
+    {
+     "id": "3253",
+     "name": "Caster Dualchip",
+     "count": 4,
+     "kind": "material",
+     "value": 191.907
+    },
+    {
+     "id": "3251",
+     "name": "Caster Chip",
+     "count": 5,
+     "kind": "material",
+     "value": 17.2224
+    },
+    {
+     "id": "3303",
+     "name": "Skill Summary - 3",
+     "count": 45,
+     "kind": "material",
+     "value": 10.1713
+    },
+    {
+     "id": "3302",
+     "name": "Skill Summary - 2",
+     "count": 25,
+     "kind": "material",
+     "value": 4.0007
+    },
+    {
+     "id": "3301",
+     "name": "Skill Summary - 1",
+     "count": 10,
+     "kind": "material",
+     "value": 1.5736
+    }
+   ],
+   "hidden": false,
+   "group": "chips",
+   "hidden_reason": null,
+   "measure": {
+    "material": 1427.202,
+    "op": 0,
+    "pulls": 0,
+    "total_op": 10.5719,
+    "per_op": 0.472,
+    "total_pulls": 0.0,
+    "per_pull": null
+   },
+   "colours": {
+    "per_op": "yellow",
+    "per_pull": null
    },
    "notes": [],
    "cell_note": null
@@ -8666,14 +8865,14 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     },
     {
      "id": "voucher_elite_II_4",
@@ -8685,11 +8884,11 @@
    ],
    "text": null,
    "measure": {
-    "material": 13599.6919,
+    "material": 13602.538,
     "op": 0,
     "pulls": 0,
-    "total_op": 100.7385,
-    "per_op": 0.258,
+    "total_op": 100.7595,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -9001,23 +9200,23 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 2,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "text": null,
    "measure": {
-    "material": 13244.3966,
+    "material": 13249.1388,
     "op": 0,
     "pulls": 0,
-    "total_op": 98.1066,
-    "per_op": 0.2649,
+    "total_op": 98.1418,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -9039,14 +9238,14 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     },
     {
      "id": "voucher_elite_II_5",
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     },
     {
      "id": "voucher_elite_II_4",
@@ -9058,11 +9257,11 @@
    ],
    "text": null,
    "measure": {
-    "material": 13599.6919,
+    "material": 13602.538,
     "op": 0,
     "pulls": 0,
-    "total_op": 100.7385,
-    "per_op": 0.258,
+    "total_op": 100.7595,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
@@ -9091,15 +9290,15 @@
      "name": "Top Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 5714.8216
+     "value": 5715.7716
     }
    ],
    "text": null,
    "measure": {
-    "material": 5714.8216,
+    "material": 5715.7716,
     "op": 36,
     "pulls": 0,
-    "total_op": 78.332,
+    "total_op": 78.339,
     "per_op": 0.3318,
     "total_pulls": 10.8,
     "per_pull": 2.4065
@@ -9129,16 +9328,16 @@
      "name": "Senior Operator Training Invitation Letter",
      "count": 1,
      "kind": "material",
-     "value": 3764.7875
+     "value": 3766.6836
     }
    ],
    "text": null,
    "measure": {
-    "material": 3764.7875,
+    "material": 3766.6836,
     "op": 24,
     "pulls": 0,
-    "total_op": 51.8873,
-    "per_op": 0.2889,
+    "total_op": 51.9014,
+    "per_op": 0.2888,
     "total_pulls": 7.2,
     "per_pull": 2.0819
    },
@@ -9167,14 +9366,14 @@
      "name": "Top Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 3402.2003
+     "value": 3409.7737
     },
     {
      "id": "voucher_skill_specialLevelMax_5",
      "name": "Senior Operator Skill Training Pack",
      "count": 1,
      "kind": "material",
-     "value": 2236.9531
+     "value": 2241.7567
     },
     {
      "id": "voucher_skill_specialLevelMax_4",
@@ -9186,11 +9385,11 @@
    ],
    "text": null,
    "measure": {
-    "material": 6697.5273,
+    "material": 6709.9043,
     "op": 12,
     "pulls": 0,
-    "total_op": 61.6113,
-    "per_op": 0.2433,
+    "total_op": 61.703,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
     "per_pull": 4.1639
    },
@@ -9522,5 +9721,8 @@
    "text": "Other items not given values include furniture parts and cosmetics, however these are not called out specifically with notes. Additionally, some cosmetic packs are excluded entirely if there's no or inconsequential material or pull value."
   }
  ],
- "attention": []
+ "attention": [
+  "Comprehensive Skill Training Pack [GP_Once_493]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
+  "Event 星星不愿入睡 [act56side]: no EN name -- add one to packs.yaml event_names"
+ ]
 }

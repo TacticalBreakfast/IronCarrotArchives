@@ -2,18 +2,18 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- rerun the script after the game data changes.",
-  "assets_commit": "b82ca2d",
+  "assets_commit": "ba2f0e2",
   "inputs": {
    "tools/build_item_values.py": "ccbaf6a0ee5b50c2",
-   "assets/game_img/excel-cn/character_table.json": "6f10d9035c971096",
-   "assets/game_img/excel-cn/char_patch_table.json": "2cde3e0fce094fc5",
-   "assets/game_img/excel-cn/skill_table.json": "dcfd9b9fbf41ed22",
-   "assets/game_img/excel-cn/uniequip_table.json": "79b2b5ce81f8d89e",
+   "assets/game_img/excel-cn/character_table.json": "ad7c439cb6938c5e",
+   "assets/game_img/excel-cn/char_patch_table.json": "850461611b142d06",
+   "assets/game_img/excel-cn/skill_table.json": "90c232db674f5bd6",
+   "assets/game_img/excel-cn/uniequip_table.json": "b379eb9bcaebfe80",
    "assets/game_img/excel-en/character_table.json": "44020f98f31a103e",
    "assets/game_img/excel-en/char_patch_table.json": "79e449963a2eb0f2",
    "assets/game_img/excel-en/skill_table.json": "e402fb2ff070c3d3",
    "assets/game_img/excel-en/uniequip_table.json": "9b3341331d2d0152",
-   "assets/game_img/excel-cn/gamedata_const.json": "45eb0573d55be2be",
+   "assets/game_img/excel-cn/gamedata_const.json": "187ec2daf581b4d4",
    "assets/game_img/excel-cn/special_operator_table.json": "ba02b66b5d8283a6"
   }
  },
@@ -4459,6 +4459,36 @@
         "mod_unlock_token": 4,
         "mod_update_token_2": 20,
         "30155": 4
+       }
+      }
+     ]
+    },
+    {
+     "id": "uniequip_003_thorn2",
+     "type": "Y",
+     "name": "“边界感”",
+     "phases": [
+      {
+       "lmd": 80000,
+       "items": {
+        "mod_unlock_token": 4,
+        "30155": 2
+       }
+      },
+      {
+       "lmd": 100000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_1": 60,
+        "30145": 3
+       }
+      },
+      {
+       "lmd": 120000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_2": 20,
+        "30165": 4
        }
       }
      ]
@@ -36062,6 +36092,130 @@
     }
    ]
   },
+  "char_4152_morphs": {
+   "name": "Morpheus",
+   "on_en": false,
+   "rarity": 6,
+   "profession": "CASTER",
+   "class_name": "Caster",
+   "promotions": [
+    {
+     "phase": 1,
+     "lmd": 30000,
+     "items": {
+      "3251": 5,
+      "30022": 9,
+      "30062": 3
+     }
+    },
+    {
+     "phase": 2,
+     "lmd": 180000,
+     "items": {
+      "3253": 4,
+      "30115": 4,
+      "31064": 6
+     }
+    }
+   ],
+   "skills": [
+    {
+     "id": "skchr_morphs_1",
+     "name": "群星高高挂",
+     "masteries": [
+      {
+       "3303": 8,
+       "31034": 4,
+       "30013": 4
+      },
+      {
+       "3303": 12,
+       "30054": 4,
+       "31104": 8
+      },
+      {
+       "3303": 15,
+       "30155": 6,
+       "30054": 2
+      }
+     ]
+    },
+    {
+     "id": "skchr_morphs_2",
+     "name": "闹钟静悄悄",
+     "masteries": [
+      {
+       "3303": 8,
+       "31064": 4,
+       "31023": 8
+      },
+      {
+       "3303": 12,
+       "31084": 4,
+       "31074": 8
+      },
+      {
+       "3303": 15,
+       "30145": 6,
+       "31084": 1
+      }
+     ]
+    },
+    {
+     "id": "skchr_morphs_3",
+     "name": "美梦无尽时",
+     "masteries": [
+      {
+       "3303": 8,
+       "30044": 4,
+       "30033": 4
+      },
+      {
+       "3303": 12,
+       "31044": 4,
+       "31094": 9
+      },
+      {
+       "3303": 15,
+       "30165": 6,
+       "31044": 1
+      }
+     ]
+    }
+   ],
+   "modules": [
+    {
+     "id": "uniequip_002_morphs",
+     "type": "X",
+     "name": "低语时光",
+     "phases": [
+      {
+       "lmd": 80000,
+       "items": {
+        "mod_unlock_token": 4,
+        "30145": 2
+       }
+      },
+      {
+       "lmd": 100000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_1": 60,
+        "30165": 3
+       }
+      },
+      {
+       "lmd": 120000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_2": 20,
+        "30115": 4
+       }
+      }
+     ]
+    }
+   ]
+  },
   "char_4155_talr": {
    "name": "Figurino",
    "on_en": true,
@@ -38528,6 +38682,36 @@
         "mod_unlock_token": 4,
         "mod_update_token_2": 20,
         "30115": 4
+       }
+      }
+     ]
+    },
+    {
+     "id": "uniequip_003_lemuen",
+     "type": "X",
+     "name": "胜算",
+     "phases": [
+      {
+       "lmd": 80000,
+       "items": {
+        "mod_unlock_token": 4,
+        "30115": 2
+       }
+      },
+      {
+       "lmd": 100000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_1": 60,
+        "30155": 3
+       }
+      },
+      {
+       "lmd": 120000,
+       "items": {
+        "mod_unlock_token": 4,
+        "mod_update_token_2": 20,
+        "30145": 4
        }
       }
      ]
@@ -42278,6 +42462,181 @@
         "mod_unlock_token": 4,
         "mod_update_token_2": 20,
         "30135": 4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "char_4240_roland": {
+   "name": "Roland",
+   "on_en": false,
+   "rarity": 5,
+   "profession": "SNIPER",
+   "class_name": "Sniper",
+   "promotions": [
+    {
+     "phase": 1,
+     "lmd": 20000,
+     "items": {
+      "3241": 4,
+      "30052": 4,
+      "30042": 3
+     }
+    },
+    {
+     "phase": 2,
+     "lmd": 120000,
+     "items": {
+      "3243": 3,
+      "30014": 10,
+      "31063": 8
+     }
+    }
+   ],
+   "skills": [
+    {
+     "id": "skchr_roland_1",
+     "name": "循心之所向",
+     "masteries": [
+      {
+       "3303": 5,
+       "31044": 3,
+       "30013": 5
+      },
+      {
+       "3303": 6,
+       "30054": 3,
+       "31104": 5
+      },
+      {
+       "3303": 10,
+       "30155": 4,
+       "30014": 2
+      }
+     ]
+    },
+    {
+     "id": "skchr_roland_2",
+     "name": "行无涯之路",
+     "masteries": [
+      {
+       "3303": 5,
+       "31054": 3,
+       "31023": 4
+      },
+      {
+       "3303": 6,
+       "31084": 3,
+       "31074": 5
+      },
+      {
+       "3303": 10,
+       "30145": 4,
+       "31034": 1
+      }
+     ]
+    }
+   ],
+   "modules": []
+  },
+  "char_4241_renatu": {
+   "name": "Renature",
+   "on_en": false,
+   "rarity": 5,
+   "profession": "MEDIC",
+   "class_name": "Medic",
+   "promotions": [
+    {
+     "phase": 1,
+     "lmd": 20000,
+     "items": {
+      "3261": 4,
+      "30062": 3,
+      "30052": 2
+     }
+    },
+    {
+     "phase": 2,
+     "lmd": 120000,
+     "items": {
+      "3263": 3,
+      "31024": 8,
+      "31043": 10
+     }
+    }
+   ],
+   "skills": [
+    {
+     "id": "skchr_renatu_1",
+     "name": "无接触救助",
+     "masteries": [
+      {
+       "3303": 5,
+       "31014": 3,
+       "30033": 5
+      },
+      {
+       "3303": 6,
+       "31044": 3,
+       "31094": 6
+      },
+      {
+       "3303": 10,
+       "30165": 4,
+       "31064": 1
+      }
+     ]
+    },
+    {
+     "id": "skchr_renatu_2",
+     "name": "标志重捕法",
+     "masteries": [
+      {
+       "3303": 5,
+       "31114": 3,
+       "31063": 2
+      },
+      {
+       "3303": 6,
+       "31054": 3,
+       "30014": 7
+      },
+      {
+       "3303": 10,
+       "30115": 4,
+       "30044": 4
+      }
+     ]
+    }
+   ],
+   "modules": [
+    {
+     "id": "uniequip_002_renatu",
+     "type": "X",
+     "name": "“全新开放”",
+     "phases": [
+      {
+       "lmd": 40000,
+       "items": {
+        "mod_unlock_token": 2,
+        "31074": 3
+       }
+      },
+      {
+       "lmd": 50000,
+       "items": {
+        "mod_unlock_token": 2,
+        "mod_update_token_1": 20,
+        "31014": 4
+       }
+      },
+      {
+       "lmd": 60000,
+       "items": {
+        "mod_unlock_token": 2,
+        "mod_update_token_2": 8,
+        "31094": 5
        }
       }
      ]
