@@ -2,18 +2,18 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "1541ff3",
+  "assets_commit": "255df3d",
   "inputs": {
    "data/efficiencies/packs.yaml": "025ebf6b9c9f02b2",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
-   "data/efficiencies/item_values.json": "ab7d991d24d82ee6",
+   "data/efficiencies/item_values.json": "39941555ed6dc733",
    "assets/game_img/processed/shop_packs.json": "366fa03d45a41662",
    "assets/game_img/excel-en/shop_client_table.json": "3772c3102c6e83c9",
    "assets/game_img/excel-en/activity_table.json": "9cc208795ca8f099",
    "assets/game_img/excel-en/crisis_v2_table.json": "6b2034a466f9e2e1",
    "assets/game_img/excel-en/sandbox_perm_table.json": "a557ea70bf3b7d64",
    "assets/game_img/excel-en/item_table.json": "4c5ac0d05b0544da",
-   "assets/game_img/excel-cn/item_table.json": "f739949505f64733",
+   "assets/game_img/excel-cn/item_table.json": "84f8e26250e12141",
    "tools/build_pack_values.py": "010226d96db8c3d9"
   }
  },
