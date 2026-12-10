@@ -48,7 +48,7 @@ S3 is his main skill and where you should start Mastery. It has a lot going for 
 
 His S2 might have caught your eye thanks to the revive, but it’s really just a gimmick. Revive effects always seem like they should be very powerful, but are rarely useful in practice. In Sankta Miksaparato's case, the high ammo cost, even at S2M3, means planning is needed to actually make use of it, and if you're putting that much planning effort into it just... don't get him killed in the first place. It also has a very long cycle, especially compared to his S3. It rarely sees use, even in niches so it’s pretty much only a husbando skill. However, it does have a higher DEF multiplier than S3 and some pretty strong Mastery gains, so it’s not a garbage-tier skill either.
 
-It’s worth a quick note that if you plan to use his S2 with Exu2, you should possibly avoid his mod3 upgrade. He’s a good target for Exu2’s S2 debuff which makes him shoot slower and thus conserve his revive, but the effect disappears with his mod3. However, this is a fringe consideration given the low value of his S2 in the first place.
+It’s worth a quick note that if you plan to use his S2 with Exu2, you should possibly avoid his SPT-X mod3 upgrade. He’s a good target for Exu2’s S2 debuff which makes him shoot slower and thus conserve his revive, but the effect disappears with SPT-X mod3. However, this is a fringe consideration given the low value of his S2 in the first place.
 
 Pass on his S1. While Defensive Recovery skills can occasionally be abused, his ATK is too low to do much damage and there's few Operators that benefit enough from 1 ammo to justify that level of investment.
 
