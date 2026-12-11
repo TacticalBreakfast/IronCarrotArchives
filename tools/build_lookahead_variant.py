@@ -67,12 +67,22 @@ DEFAULT_POOLS = bav.REPO_ROOT / "data" / "pools.yaml"
 
 # "Strong Pull - Units..." tier rows, label bold or not (raws stopped bolding
 # it at Ep17, which silently dropped these rows out of the table). Named
-# explicitly, like LABELLED_ROW_RE below, so prose can't match.
-TIER_ROW_RE = re.compile(r"^(?:\*\*)?(Strong Pull|Lean Pull|Lean Skip|Strong Skip)(?:\*\*)?\s*-\s*(.+)$")
+# explicitly, like LABELLED_ROW_RE below, so prose can't match. A new tier
+# name must be added here, or its row becomes lead-in prose (a lead-in
+# paragraph shaped like a tier row is warned about -- see SUSPECT_ROW_RE).
+# Old names stay so older raws still build.
+TIER_ROW_RE = re.compile(
+    r"^(?:\*\*)?(Strong Pull|Lean Pull|Poverty Line|Lean Skip|Strong Skip)(?:\*\*)?\s*-\s*(.+)$")
 # The two fixed non-bolded rows at the end of the tier list. Deliberately an
 # explicit whitelist rather than a generic ":"-split — a generic split would
 # also match ordinary prose like "September update: ..." in the lead-in blurb.
 LABELLED_ROW_RE = re.compile(r"^(Meta-value 4-5★s|Niche-value 4-5★s):\s*(.+)$")
+# A lead-in paragraph that looks like a tier row but didn't match TIER_ROW_RE
+# (an unknown tier name, or the older "**Strong Pull:** units" form): one
+# line, a short label (1-4 words, optionally bold), " - " or ":", and a list
+# that doesn't end like a sentence. Only warned about, never treated as a row.
+SUSPECT_ROW_RE = re.compile(
+    r"^(?:\*\*)?([A-Za-z][\w'’]*(?: [\w'’★-]+){0,3})(?:\*\*)?(?:\s+-\s+|:(?:\*\*)?\s+)([^\n]*[^.!?\s])$")
 # "Name - blurb text" rows under "## Pull Priority Blurbs".
 BLURB_ROW_RE = re.compile(r"^(.+?)\s*-\s*(.+)$", re.S)
 
@@ -407,12 +417,15 @@ def build_lookahead_output(
 ) -> str:
     """`report`, if given, is filled with what the removal step did —
     'removed', 'dropped_events' and 'unmatched' (see remove_covered_operators)
-    — and with 'unresolved' and 'missing_pool' (see refresh_info_lines)."""
+    — with 'unresolved' and 'missing_pool' (see refresh_info_lines), and
+    with 'suspect_rows' (see SUSPECT_ROW_RE)."""
     prefix = extract_prefix(lookahead_text)
     existing_notes = extract_existing_notes(lookahead_text)
 
     top_text, blurbs_text = extract_pull_priority_raw(article.sections)
     blurb_paragraphs, tier_rows = parse_pull_priority_top(top_text)
+    if report is not None:
+        report["suspect_rows"] = [p for p in blurb_paragraphs if SUSPECT_ROW_RE.match(p)]
     blurbs = parse_pull_priority_blurbs(blurbs_text)
 
     overall_section = build_overall_pull_priority(blurb_paragraphs, tier_rows, existing_notes)
@@ -444,6 +457,22 @@ def print_removal_report(report: dict) -> None:
             f"so nothing was removed for them: {', '.join(unmatched)}\n"
             f"         If they were never in the lookahead this is fine. Otherwise check the "
             f"'#### ' heading in lookahead.md and remove the entry by hand.",
+            file=sys.stderr,
+        )
+
+
+def print_tier_report(report: dict) -> None:
+    """Warns on stderr about lead-in paragraphs that look like tier rows but
+    use a tier name TIER_ROW_RE doesn't know: they'd be shown as prose above
+    the table instead of as a row in it."""
+    suspect = report.get("suspect_rows", [])
+    if suspect:
+        print(
+            f"\nWARNING: {len(suspect)} paragraph(s) in the raw's Pull Priority lead-in look like tier "
+            f"rows but weren't recognised, so they were kept as prose above the table:\n"
+            + "".join(f"  - {p}\n" for p in suspect)
+            + "         Tier rows must read 'Tier Name - units'. If the format is right, the tier name\n"
+            "         is new: add it to TIER_ROW_RE in tools/build_lookahead_variant.py and rerun.",
             file=sys.stderr,
         )
 
@@ -500,6 +529,7 @@ def main() -> None:
     out_path = out_dir / f"{slug}-ica-lookahead.md"
     out_path.write_text(output, encoding="utf-8")
     print(f"wrote {out_path}")
+    print_tier_report(report)
     print_removal_report(report)
     print_pool_report(report)
 
