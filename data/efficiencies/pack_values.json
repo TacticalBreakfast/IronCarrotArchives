@@ -2,22 +2,22 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "255df3d",
+  "assets_commit": "aee645a",
   "inputs": {
    "data/efficiencies/packs.yaml": "025ebf6b9c9f02b2",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "data/efficiencies/item_values.json": "39941555ed6dc733",
    "assets/game_img/processed/shop_packs.json": "366fa03d45a41662",
-   "assets/game_img/excel-en/shop_client_table.json": "3772c3102c6e83c9",
-   "assets/game_img/excel-en/activity_table.json": "9cc208795ca8f099",
-   "assets/game_img/excel-en/crisis_v2_table.json": "6b2034a466f9e2e1",
+   "assets/game_img/excel-en/shop_client_table.json": "2f7917ea23c89983",
+   "assets/game_img/excel-en/activity_table.json": "30c3f25e44ad6d86",
+   "assets/game_img/excel-en/crisis_v2_table.json": "63af3742200f5ded",
    "assets/game_img/excel-en/sandbox_perm_table.json": "a557ea70bf3b7d64",
-   "assets/game_img/excel-en/item_table.json": "4c5ac0d05b0544da",
+   "assets/game_img/excel-en/item_table.json": "89a57bef4dedcb55",
    "assets/game_img/excel-cn/item_table.json": "84f8e26250e12141",
    "tools/build_pack_values.py": "010226d96db8c3d9"
   }
  },
- "lag_days": 166,
+ "lag_days": 167,
  "events": [
   {
    "id": "act20mini",
@@ -191,11 +191,11 @@
   {
    "id": "crisis_v2_season_5_1",
    "cn_name": "涤墨作战",
-   "name": "CCBP#5 - Obliteration",
-   "name_source": "yaml",
+   "name": "Battleplan Obliteration",
+   "name_source": "en",
    "cn_start": "2026-06-26T16:00:00+08:00",
-   "en_start": null,
-   "en_end": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
    "expected_en_start": null,
    "packs": [
     "GP_Once_455",
@@ -204,7 +204,7 @@
     "GP_Once_456",
     "GP_Once_453"
    ],
-   "order_date": "2026-12-09T16:00:00Z"
+   "order_date": "2026-12-10T15:00:00Z"
   },
   {
    "id": "act9switch",
@@ -220,7 +220,7 @@
     "GP_Once_458",
     "GP_Once_459"
    ],
-   "order_date": "2026-12-16T16:00:00Z"
+   "order_date": "2026-12-17T15:00:00Z"
   },
   {
    "id": "act21mini",
@@ -241,7 +241,7 @@
     "GP_Once_464",
     "GP_Once_463"
    ],
-   "order_date": "2026-12-23T12:00:00Z"
+   "order_date": "2026-12-24T11:00:00Z"
   },
   {
    "id": "act53side",
@@ -265,7 +265,7 @@
     "GP_Once_470",
     "GP_Once_469"
    ],
-   "order_date": "2027-01-14T12:00:00Z"
+   "order_date": "2027-01-15T11:00:00Z"
   },
   {
    "id": "act54side",
@@ -288,7 +288,7 @@
     "GP_Once_483",
     "GP_Once_484"
    ],
-   "order_date": "2027-02-17T12:00:00Z"
+   "order_date": "2027-02-18T11:00:00Z"
   },
   {
    "id": "act3break",
@@ -307,7 +307,7 @@
     "GP_Once_495",
     "GP_Once_492"
    ],
-   "order_date": "2027-03-14T16:00:00Z"
+   "order_date": "2027-03-15T15:00:00Z"
   },
   {
    "id": "act52side",
@@ -325,22 +325,7 @@
     "GP_Once_498",
     "GP_Once_497"
    ],
-   "order_date": "2027-03-24T12:00:00Z"
-  },
-  {
-   "id": "act4video",
-   "cn_name": "恒远津梁限时登录",
-   "name": "恒远津梁限时登录",
-   "name_source": "cn",
-   "cn_start": "2026-10-16T16:00:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "expected_en_start": null,
-   "packs": [
-    "GP_Once_503",
-    "GP_Once_250"
-   ],
-   "order_date": "2027-03-31T16:00:00Z"
+   "order_date": "2027-03-25T11:00:00Z"
   },
   {
    "id": "act7fun",
@@ -357,6 +342,21 @@
     "GP_Once_411"
    ],
    "order_date": "2027-04-01T00:00:00Z"
+  },
+  {
+   "id": "act4video",
+   "cn_name": "恒远津梁限时登录",
+   "name": "恒远津梁限时登录",
+   "name_source": "cn",
+   "cn_start": "2026-10-16T16:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "expected_en_start": null,
+   "packs": [
+    "GP_Once_503",
+    "GP_Once_250"
+   ],
+   "order_date": "2027-04-01T15:00:00Z"
   },
   {
    "id": "act55side",
@@ -387,7 +387,7 @@
     "GP_Once_504",
     "GP_Once_505"
    ],
-   "order_date": "2027-04-16T12:00:00Z"
+   "order_date": "2027-04-17T11:00:00Z"
   },
   {
    "id": "act3autochess",
@@ -404,7 +404,7 @@
     "GP_Once_410@2026-11-08",
     "GP_Once_411@2026-11-08"
    ],
-   "order_date": "2027-04-23T16:00:00Z"
+   "order_date": "2027-04-24T15:00:00Z"
   },
   {
    "id": "act56side",
@@ -419,7 +419,7 @@
     "GP_Once_525@2026-12-02",
     "GP_Once_524"
    ],
-   "order_date": "2027-05-17T12:00:00Z"
+   "order_date": "2027-05-18T11:00:00Z"
   }
  ],
  "packs": {
@@ -3808,12 +3808,12 @@
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
    "cn_end": "2026-07-10T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
+   "window_source": "pack",
    "price_cny": 98,
    "usd": 14.99,
-   "usd_source": "map",
+   "usd_source": "en",
    "contents": [
     {
      "id": "4002",
@@ -3878,12 +3878,12 @@
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
    "cn_end": "2026-07-10T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
+   "window_source": "pack",
    "price_cny": 30,
    "usd": 4.99,
-   "usd_source": "map",
+   "usd_source": "en",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -3927,12 +3927,12 @@
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
    "cn_end": "2026-07-10T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
+   "window_source": "pack",
    "price_cny": 68,
    "usd": 9.99,
-   "usd_source": "map",
+   "usd_source": "en",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -3991,12 +3991,12 @@
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
    "cn_end": "2026-07-10T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
+   "window_source": "pack",
    "price_cny": 68,
    "usd": 9.99,
-   "usd_source": "map",
+   "usd_source": "en",
    "contents": [
     {
      "id": "4002",
@@ -4045,12 +4045,12 @@
    "event": "crisis_v2_season_5_1",
    "cn_start": "2026-06-26T16:00:00+08:00",
    "cn_end": "2026-07-10T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
+   "en_start": "2026-12-10T15:00:00Z",
+   "en_end": "2026-12-24T10:59:59Z",
+   "window_source": "pack",
    "price_cny": 168,
    "usd": 25.99,
-   "usd_source": "map",
+   "usd_source": "en",
    "contents": [
     {
      "id": "voucher_levelmax_4",
