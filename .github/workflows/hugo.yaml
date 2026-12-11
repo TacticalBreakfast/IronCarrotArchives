@@ -4,6 +4,14 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      assets_ref:
+        # Set by gamedata-watch (ICAUtilities repo) on the home server, which
+        # dispatches this workflow once ArknightsGuideAssets has new commits
+        # and has settled. Empty = build the submodule as committed.
+        description: "Move assets/game_img to this ArknightsGuideAssets commit (full id) before building; empty = leave it"
+        required: false
+        default: ""
 permissions:
   contents: read
   pages: write
@@ -22,41 +30,68 @@ jobs:
     # commit message summarises what changed; `git log -- data/efficiencies/`
     # is the change log. Most runs change nothing and take a few seconds.
     #
+    # With the assets_ref input, it first moves assets/game_img to that commit
+    # and commits the new pointer with the regenerated data.
+    #
     # The only job allowed to write to the repo. Pushes made with this token
     # don't trigger another run, so there is no loop; the build below uses the
-    # regenerated files directly (artifact), whether or not the push lands.
+    # regenerated files directly (artifact), and checks out assets_ref itself,
+    # whether or not the push lands.
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      ASSETS_REF: ${{ inputs.assets_ref }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
           submodules: recursive
+      - name: Move assets/game_img to assets_ref
+        if: env.ASSETS_REF != ''
+        run: |
+          if [[ ! "${ASSETS_REF}" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::assets_ref must be a full 40-character commit id, got '${ASSETS_REF}'"
+            exit 1
+          fi
+          git -C assets/game_img fetch --depth=1 origin "${ASSETS_REF}"
+          git -C assets/game_img checkout --detach "${ASSETS_REF}"
       - name: Install Python dependencies
         run: pip install pyyaml
       - name: Regenerate efficiency data
         run: python3 tools/build_item_values.py --summary "${RUNNER_TEMP}/summary.txt"
       - name: Commit and push
         run: |
-          if [ ! -f "${RUNNER_TEMP}/summary.txt" ]; then
-            echo "No input changed. Nothing to commit."
-            exit 0
+          summary="${RUNNER_TEMP}/summary.txt"
+          message="${RUNNER_TEMP}/message.txt"
+          if [ -f "${summary}" ]; then
+            {
+              echo '```'
+              cat "${summary}"
+              echo '```'
+            } >> "${GITHUB_STEP_SUMMARY}"
           fi
-          {
-            echo '```'
-            cat "${RUNNER_TEMP}/summary.txt"
-            echo '```'
-          } >> "${GITHUB_STEP_SUMMARY}"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/efficiencies
+          git add data/efficiencies assets/game_img
           if git diff --staged --quiet; then
-            echo "Regenerated files are unchanged. Nothing to commit."
+            echo "Nothing changed. Nothing to commit."
             exit 0
           fi
-          git commit -F "${RUNNER_TEMP}/summary.txt"
+          if git diff --staged --quiet -- assets/game_img; then
+            cp "${summary}" "${message}"   # the usual efficiency-data commit
+          else
+            # The pointer moved (assets_ref). Same message, with a title that
+            # says so; the summary's "Inputs:" line already shows the move.
+            title="Update assets/game_img to ${ASSETS_REF:0:7}"
+            if git diff --staged --quiet -- data/efficiencies; then
+              printf '%s\n' "${title}" > "${message}"
+            else
+              { echo "${title} and regenerate efficiency data"; tail -n +2 "${summary}"; } > "${message}"
+            fi
+          fi
+          git commit -F "${message}"
 
           for attempt in 1 2 3 4 5; do
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then
@@ -66,11 +101,17 @@ jobs:
             # files don't conflict with anything else, so rebase and retry.
             echo "Push rejected (attempt ${attempt}/5), rebasing onto latest and retrying..."
             git fetch origin "${GITHUB_REF_NAME}"
-            git rebase "origin/${GITHUB_REF_NAME}"
+            if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+              # Only a pointer moved on the branch too (e.g. a merged
+              # Dependabot PR) can conflict. Leave it; the deploy goes ahead.
+              git rebase --abort
+              break
+            fi
           done
-          # Don't block the deploy: it uses the regenerated files regardless,
-          # and the next run regenerates again because the repo is still stale.
-          echo "::warning::Could not push regenerated efficiency data after 5 attempts; the next run will retry."
+          # Don't block the deploy: it uses the regenerated files and assets_ref
+          # regardless, and the next run regenerates again because the repo is
+          # still stale (gamedata-watch sees the pointer unmoved and reports it).
+          echo "::warning::Could not push the regenerated efficiency data / submodule pointer; the next run will retry."
       - name: Upload efficiency data
         uses: actions/upload-artifact@v7
         with:
@@ -109,6 +150,7 @@ jobs:
       HUGO_VERSION: 0.165.0
       NODE_VERSION: 24.16.0
       TZ: Europe/Oslo
+      ASSETS_REF: ${{ inputs.assets_ref }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -122,6 +164,16 @@ jobs:
           # build passes no --enableGitInfo, so Hugo only needs the pinned working trees.
           # If you ever enable enableGitInfo for git-derived lastmod dates, restore
           # fetch-depth: 0.
+      - name: Move assets/game_img to assets_ref
+        # The same commit as regenerate used, without depending on its push.
+        if: env.ASSETS_REF != ''
+        run: |
+          if [[ ! "${ASSETS_REF}" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::assets_ref must be a full 40-character commit id, got '${ASSETS_REF}'"
+            exit 1
+          fi
+          git -C assets/game_img fetch --depth=1 origin "${ASSETS_REF}"
+          git -C assets/game_img checkout --detach "${ASSETS_REF}"
       - name: Use regenerated efficiency data
         uses: actions/download-artifact@v8
         with:

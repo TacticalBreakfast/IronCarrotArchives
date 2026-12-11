@@ -16,22 +16,22 @@ hugo build --gc --minify    # production-equivalent build; use to verify templat
 # Generate the four publishable variants (ICA / LD / SG / Reddit) of a guide article
 python3 tools/build_article_variants.py path/to/202607-wang-raw.md
 
-git submodule update --remote assets/game_img   # manual game-asset refresh
+git submodule update --remote assets/game_img   # manual game-asset refresh (normally automatic, see Submodules)
 
 # Regenerate data/efficiencies/*.json (skips if no input changed; --force to override)
 python3 tools/build_item_values.py
 ```
 
-Deployment is automatic on push to `main` via `.github/workflows/hugo.yaml`. Its first job regenerates the efficiency data and may push a bot commit back to `main` (see "Efficiency data"), so `git pull` after a game-data merge.
+Deployment is automatic on push to `main` via `.github/workflows/hugo.yaml`, and on dispatch by the game-data watcher (see "Submodules"). Its first job regenerates the efficiency data and may push a bot commit back to `main` (see "Efficiency data"), so `git pull` before working after any game-data update.
 
 ## Submodules
 
 Two, with very different update policies:
 
 - `themes/blowfish` — pinned to a release tag. **Excluded from Dependabot**, so upgrades are manual.
-- `assets/game_img` — game images plus `processed/characters.yml`, auto-synced near-daily from an upstream repo. Dependabot opens PRs for it.
+- `assets/game_img` — game images plus `processed/characters.yml`, from ArknightsGuideAssets. **Updated automatically** by gamedata-watch (TacticalBreakfast/ICAUtilities, a systemd timer on the maintainer's home server). Every 10 minutes it dispatches ArknightsGuideAssets' syncs when upstream game data or CN images change, and once that repo has settled (newest commit ≥5 minutes old, no runs queued or running) it dispatches `hugo.yaml` with the `assets_ref` input. That run's `regenerate` job moves the pointer and commits it in its bot commit (title "Update assets/game_img to …"); `build` checks out the same commit itself, so the deploy doesn't depend on the push. Pushes made with `GITHUB_TOKEN` don't trigger workflows, which is why the build happens in the dispatched run rather than on the bot commit.
 
-`.github/dependabot.yml` sets `cooldown: default-days: 0`. This is required, not cosmetic: Dependabot's default 3-day cooldown combined with this submodule's near-daily commits means the newest commit is permanently "too fresh" and no PR is ever opened.
+Dependabot stays as a **backup** for this submodule. `.github/dependabot.yml` sets `cooldown: default-days: 1`, so a PR opens only if the newest assets commit is over a day old and still not on the site, i.e. the watcher missed it. Don't raise it much: Dependabot evaluates only the newest commit, so commits arriving more often than the cooldown mean no PR is ever opened (why it was 0 while the syncs ran on daily crons).
 
 ## `assets/` vs `static/` — the distinction that breaks things
 

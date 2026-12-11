@@ -4,14 +4,20 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    # Disable the cooldown window. As of 2026-07-14 Dependabot applies a default 3-day
-    # package cooldown (https://github.blog/changelog/2026-07-14-dependabot-version-updates-introduce-default-package-cooldown/).
-    # Dependabot only evaluates the newest submodule commit and falls back to the currently
-    # pinned one if that commit is still inside the cooldown period. ArknightsGuideAssets
-    # receives auto-sync commits near-daily, so under the 3-day default the newest commit is
-    # perpetually too fresh, the window never elapses, and no PR is ever opened.
+    # A backup only. gamedata-watch (ICAUtilities repo, on the home server) moves
+    # assets/game_img itself, minutes after ArknightsGuideAssets settles, by
+    # dispatching hugo.yaml. The 1-day cooldown keeps Dependabot quiet while
+    # that works: Dependabot only evaluates the newest submodule commit (falling
+    # back to the pinned one while that is inside the cooldown), so a PR opens
+    # only when the newest assets commit is over a day old and still not on the
+    # site -- i.e. the watcher has missed it.
+    #
+    # Don't raise this much: commits arriving more often than the cooldown keep
+    # the newest one permanently "too fresh", so no PR ever opens (why this was
+    # 0 while the syncs ran on daily crons). Now they come in bursts on patch
+    # days, with weekly backstop syncs, so a 1-day window does elapse.
     cooldown:
-      default-days: 0
+      default-days: 1
     # Only update the game assets submodule, not themes/blowfish. For the gitsubmodule
     # ecosystem the dependency name is the submodule path, as it appears in the update log
     # ("Checking if assets/game_img <sha> needs updating").
