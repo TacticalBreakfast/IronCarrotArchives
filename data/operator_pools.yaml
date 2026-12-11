@@ -412,3 +412,7 @@
 4246_dminon: "4"
 4169_caledo: "6"
 4170_hdbell: "6"
+# CN patch of 2026-12-02 (not in an article yet).
+4152_morphs: "1"
+4240_roland: "1"
+4241_renatu: "4"

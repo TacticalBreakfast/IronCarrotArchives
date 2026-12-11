@@ -22,7 +22,7 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 **December 10, 2026**
 
-Small fix to Sankta Miksaparato to specify which Module is being talked about (now that he has two).
+Small fix to Sankta Miksaparato to specify which Module is being talked about (now that he has two). Also added portraits to the lookaheads on the webpage.
 
 **November 12, 2026**
 

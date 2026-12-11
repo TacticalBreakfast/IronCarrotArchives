@@ -1,0 +1,20 @@
+{{- /*
+  An operator's portrait, centred: {{< operator-portrait id="4229_aphris" name="Aphrissa" >}}
+
+  Written by tools/build_lookahead_variant.py under each lookahead entry's
+  "**6★ · Pool**" line, from the id it resolves for the "#### Name" heading --
+  not meant to be typed by hand. It must stay *below* that line: the search
+  index and the efficiency pages' write-up links find lookahead entries by the
+  heading being followed directly by it.
+
+  Image from assets/game_img/charavatars/ (resources.Get only reads assets/),
+  as in the mastery tables. A portrait not synced yet renders nothing; it
+  appears on its own once the assets submodule brings it.
+*/ -}}
+{{- $id := .Get "id" -}}
+{{- $name := .Get "name" | default $id -}}
+{{- with resources.Get (printf "game_img/charavatars/char_%s.png" $id) -}}
+<div class="operator-portrait"><img src="{{ .RelPermalink }}" alt="{{ $name }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy"></div>
+{{- else -}}
+<!-- operator-portrait: no image for char_{{ $id }} -->
+{{- end -}}

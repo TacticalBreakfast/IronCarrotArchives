@@ -84,6 +84,8 @@ Aphrissa is a decent unit and a creative twist on the Blast Caster archetype. I 
 
 **6★ · Standard Gacha**
 
+{{< operator-portrait id="4229_aphris" name="Aphrissa" >}}
+
 Blast Casters are a funny archetype. In the early going, Ifrit was one of the best Casters in the game, because there were only two, and it took a long time for another reasonable Caster to come out. Ifrit also retained some of her value as time went on because she had a huge amount of RES-shred. That all hid the fact that, at their core, Blast Casters actually suck. Their long attack interval meant low DPS, and their restrictive range caused more problems than it solved. Of course, the Blast Casters after were 5★s during a time when almost all 5★s sucked so it wasn't too shocking, but now we have another 6★ Blast Caster who just shows those assumptions are unfortunately true. A Blast Caster sucks unless they have some really pumped up numbers or some really great utility.
 
 That whole digression is for a point, because that summarizes the skill selection for Aphrissa. Only her S3 has the numbers or utility to actually be useful. And it's actually a good skill so will be decently graded! It does solid DPS and expands her device usage that can lead to some really creative play. I'm actually a big fan of the design! However, her S1 and S2, despite having some utility, just don't have the numbers to back them, and they feel really bad to use, especially by modern DPS standards.
@@ -95,6 +97,8 @@ In total, she herself is just alright. She's not bad, because the game power lev
 #### Pedro
 
 **5★ · Standard Gacha**
+
+{{< operator-portrait id="4234_pedro" name="Pedro" >}}
 
 Pedro is yet another disappointing iteration of the recent 5★s. He teases a brand new archetype that one can imagine on a busted 6★ in a few months, but is unimpressive himself. For whatever reason, HG just undertunes the rarity, especially recently, and the result is yet another entirely skippable 5★. The idea behind the archetype is that it adds an effect to the target. The effect itself does nothing initially but lasts until some sort of trigger happens, and when it does, the effect finally happens. In Pedro's case, his S1 does some additional damage when an enemy takes Arts damage, and his S2 heals when the friendly falls below 50% HP. He actually has some decent numbers here, but it's a situation where why would you bother when other units do the same thing (or better), even at his own rarity, without the extra hoops to jump through? The result is a unit who is probably usable if you want, but feels very gimmicky, even for off-meta players.
 
@@ -110,6 +114,8 @@ Also, I'd be remiss to not mention the absurdity of his base skill. He has class
 
 **6★ · Welfare**
 
+{{< operator-portrait id="4230_mcnist" name="Mechanist" >}}
+
 As with Raidian, Mechanist is the IS#7 Welfare unit and is raised entirely by playing IS#7. As such, he won't be graded like other units. In fact, his Masteries are even easier to obtain than Raidian's are so there's even less pressure! Still, the skill discussion is useful, so that will still be here.
 
 While his skills are easier to level up than Raidian's, he's actually much more restrained. He's still a good unit, and is especially good in IS#7 (as expected), but isn't nearly as insane as his IS#6 counterpart. The work tends to split between his S2 and his S3 since they excel at different things. His S2 is his "bulk" skill which is valuable because of how it interacts with his Talent 2. This gives him a rare niche of totally negating multiple big hits, which can situationally make him the best tanking option. However, it has a long downtime and relatively poor damage, so isn't as effective if the big hit tanking isn't called for. Meanwhile, his S3 is his primary DPS skill, allowing for long range bombardment for solid damage, and a mini-Ulpianus S3. It's nothing too crazy though, as far as DPS skills go, especially since the interval can be frustratingly long. Last, his S1 is the least useful skill, however thanks to the Sentinel Defender's short interval, it cycles pretty fast so can be a decent laneholding skill, despite only having 3 ammo. It definitely makes it more consistent than his other skills, but that's not useful all that often either. It's a good thing the Mastery is free!
@@ -124,6 +130,8 @@ While his skills are easier to level up than Raidian's, he's actually much more 
 
 **6★ · Limited (Carnival / Summer)**
 
+{{< operator-portrait id="1015_aglna2" name="Angelina the Mellow Wish" >}}
+
 Are we tired of limited 6★ Specialists that are incredibly broken yet (this was written before the P3 Collab units were revealed, lmao)? Apparently the playerbase isn't. Personally, I am completely unshocked that our first 6★ Skyranger is utterly broken. Angelina the Mellow Wish is basically a 6★ Contrail (we don't talk about Tippi), and Contrail is one of the best 4★s in the game. She (Angelina that is, although this applies to Contrail too) does a ton of damage to multiple targets with good control and fast cycles, all while being totally safe from most damage. Then, because she's a limited 6★, she gets to do a bunch of other broken stuff too, like ridiculous sustain (8% is absurd), zooming around the map, and ammo combined with the hover gimmick. And it really is kind of that simple. Angie2 really is that good and has a high likelihood of being the next EX-caliber unit. And she doesn't even have her Module yet!
 
 S3 is her main skill and will be graded S++ for both Story and Advanced. It's rare I say such things in advance. More than once I've had egg on my face from a bad early call, but it's as clear as it gets here. The ammo mechanic on a Skyranger is incredibly powerful since she'll just stay floating if needed, or can be turned off early to time the cycles. It also has an incredible DPH. And if the raw power wasn't enough to justify the grade, she also has strong gains on it too. Meanwhile her S2 is valuable too, but is more situational. It has better control, a faster cycle, and can even have more DPS depending on the number of targets and enemy DEF. On a unit as powerful as Angie2, that's well worth the M6, although her S3 will be the go to most of the time if resources are tight. Probably pass on her S1. The 60s uptime is the highest among her skills, so it might have some use for the maximalists, but S2 only has a 4 second wind-up and both other skills badly out DPS it, which makes her S1 much more situational.
@@ -133,6 +141,8 @@ S3 is her main skill and will be graded S++ for both Story and Advanced. It's ra
 #### Thumpy
 
 **6★ · Standard Gacha**
+
+{{< operator-portrait id="4235_thumpy" name="Thumpy" >}}
 
 Compared to her limited roadtrip partner and banner mate, Thumpy is much more restrained. Of course, like everyone within the last year or so, that does not mean bad. Thumpy is, in fact, great, and that's not just the bunny lover in me coping. However, competing in elements with Tragodia, and after a solid but totally free Defender in Mechanist, puts Thumpy in a tough spot priority-wise. She's ultimately a bit like Yu. She's an extremely bulky lane-holder type unit, with a lot of potential creativity for those who enjoy that sort of gameplay.
 
@@ -146,6 +156,8 @@ tl;dr Well graded M6, but not quite as high as many recent 6★s. Both likely in
 
 **5★ · Standard Gacha**
 
+{{< operator-portrait id="4237_jcinta" name="Jacinta" >}}
+
 A great many 5★s have made me sad over the years. I've long come to accept the B-team just has no idea what they're doing and some of the 5★s will simply be bad. Yet, somehow, they find new ways to overcome my acceptance and make me sad all over again. Jacinta feels like a personal insult. I just cannot fathom the logic behind making a gacha unit on a limited banner and member of a good, but dated, archetype with a dominant 4★, worse than a 2.5 year old WELFARE unit of the same rarity and archetype, Wanqing. And that's just within her own archetype. Matsukiri is also a welfare of the same rarity, and is miles better! And of course this happens when we finally get a full Rim Billiton event! It doesn't just feel bad, it feels cruel.
 
 Anyway, yes, Jacinta is bad. Standard Bearers are one of those archetypes that are usable no matter what though, and that certainly applies to Jacinta here. She'll still be decently graded, as all flags are, however, she's likely to have the lowest grades of all of them. She slightly mixes things up with a longer S2 than the rest, but her numbers are worse in almost all regards, and her utility is nowhere near as good. The one bit of cope here is that her Aerial Sanctuary is actually a respectably high number. That will be an extremely situational thing, but it's at least within the realm of possibility she'll be valuable in some specific events here and there.
@@ -155,6 +167,8 @@ tl;dr Both skills graded, but under Wanqing (low B or C-tier likely). There are 
 #### Timeslot
 
 **5★ · Welfare**
+
+{{< operator-portrait id="4236_tmslot" name="Timeslot" >}}
 
 Timeslot is similar to Jacinta in all of the wrong ways. She's a 5★ in a good archetype, but is worse than the older existing options, including a similar welfare. She's just a racoon instead of a bunny, so it's less personally insulting, but it is still pretty depressing. Timeslot at least attempts to build on a new idea, leaning more into the niche of Mech-Accord Casters where they can continue to attack enemies that walk out of their range, which is surprisingly underrepresented (unless you count global range anyway). She even adds a bit of control too. However, her DPS isn't as good as Rockrock's and her control isn't as good as Kjera's, leaving her in an awkward middle ground. And that's before even considering the low value of 5★ Casters in the first place. Still, like Jacinta,  the archetype is good enough that she'll still end up graded since they’re natively the best non-6★ DPS Casters. With her S2 anyway. Her S1 is a generic ATK up skill, which is something she oddly shares in common with Rockrock and Kjera, and is just as useless.
 
@@ -168,6 +182,8 @@ tl;dr S2 graded under Kjera (mid-B or C). Avoid S1.
 
 **6★ · Collab Gacha**
 
+{{< operator-portrait id="4217_makoto" name="Makoto Yuki" >}}
+
 Makoto is yet another absurdly powerful limited 6★. What a shocker. This time, he comes in the form of an enemy DPS check. He gets two dolls instead of one, but the dolls are both on the same timer, meaning an enemy has to chew through three HP bars, two of them in a 20 second window, to actually kill him. All while he does some pretty crazy DPS. The second doll has strong sustain too just to make him even more unkillable. He's a very strong and easy to use unit for Story players, and also one of the best stallers in the game for Advanced play. Those unkillable dolls can largely be toggled at will, a factor that has already proven very valuable in the VB#3!
 
 However, he's not quite as insane as many people regard him. This is, of course, a relative statement with how absurd the game is, but there are a few flaws here. His total damage isn't quite as cracked as some recent units since it's restricted by the doll timer. Being unkillable isn't exactly new either, and the limited right before him, Angie2, is shockingly similar, but has far better total damage! Meanwhile, the stall will make him a must pull for Advanced players, but it often requires a lot of micromanagement that many players will find unpalatable. I still regard him as a must pull for all players, particularly since he's a collab unit, but these could be something to consider if you're suffering from meta fatigue by this point.
@@ -179,6 +195,8 @@ tl;dr S3 a high S-tier skill. Pass on his others, although that may edge out som
 #### Aegis
 
 **5★ · Collab Gacha**
+
+{{< operator-portrait id="4218_aigis" name="Aegis" >}}
 
 I've written a lot recently about how the new 5★s have been in a horrible state starting with the Titi patch, and no one exemplifies it more than Aegis. She's a popular character in a popular collab that could have justifiably been the 6★, yet instead somehow ends up worse than a Welfare that's not even a year old. I mean, for fucks sake she has a self-stun! I thought we were past using that as a drawback! Make it make sense HG¹! I don't even care for Persona and I'm still extremely pissed about it, so I can only imagine the rant if it was a game I actually cared about!
 
@@ -194,6 +212,8 @@ tl;dr S2 low graded, probably C-tier. Pass entirely on S1.
 
 **5★ · Collab Gacha**
 
+{{< operator-portrait id="4219_yukari" name="Yukari Takeba" >}}
+
 HG doesn't seem to value buffing especially highly. Or maybe they value it too high so they undertune it. The result is the same, which makes me very curious how the 6★ Supportive Ranger will look, because so far, the two 5★s are very underwhelming. Which is sadly predictable, even with how the trend of the rarity has gone. The values are just not high enough to matter! And that's Yukari's problem. While it is usable, if you want, 30% more Arts damage for 15 seconds really just doesn't matter. It wouldn't have been enough to matter years ago since there's plentiful buffer options that are better, who also have more utility, but now against modern DPS, it looks even worse. The upshot is that Arts Charge applies to final damage, meaning it isn't as potentially "diluted" as +ATK buffs are, but it still comes well short of someone like Warfarin, a launch unit. It's likely her S2 will end up graded, especially since the gains are fairly strong, but it's going to be down in those niche and gimmick B or C-tiers. Pass on her S1 which wouldn't even be good at half the SP. However, unlike Aegis, it will have value if you are a big Persona fan and plan to use Yukari as much as possible, since there's a lot of places where her S2 won't be doing anything at all.
 
 tl;dr S2 low graded, S1 ungraded and waifu-only.
@@ -205,6 +225,8 @@ tl;dr S2 low graded, S1 ungraded and waifu-only.
 #### Clementia
 
 **6★ · Standard Gacha**
+
+{{< operator-portrait id="4231_clemnt" name="Clementia" >}}
 
 I've run out of ways to describe ultra powerful characters, and Clementia is yet another one. She's not quite *as* insane as some of the other recent ones, but that's a very high bar, and she's still ridiculous herself. Fundamentally, she's a DPS Guard, and does about everything you'd want a DPS Guard to do. Her damage is great. She has ways to work around DEF/RES walls. She has range. She even has some unique utility for the creative-play crowd. All-in-all, she's just a solid general DPS unit with some good ceiling too. She's just not quite as broken as the EX-tier we're getting used to.
 
@@ -220,6 +242,8 @@ tl;dr S2 and S3 both S-tier grades. S2 will be the higher of the two, and S3 may
 
 **5★ · Standard Gacha**
 
+{{< operator-portrait id="393_toledo" name="de Toledo" >}}
+
 De Toledo is better than the recent average for the rarity, but that isn't a particularly high compliment. She's a unit that I find myself thinking "she's fine, I guess." Not exactly bad, with a couple unique things going for her, but nothing particularly great either, and isn't even better than the classic 5★s Hexers. If you're willing to put in the resources, her total Fragile is actually a solid 42%, which is high, even outside the rarity. However, in niche clears, the blocking requirement is a tough one, and in non-niche clears, it isn't necessary in the first place. Meanwhile, her free blocker has some solid stats and a good Fear uptime, but is ultimately doomed by her 50 second cycle time. It's usable, and Beeswax's version of it has had some niche use over the years, but isn't particularly special either. Pass on her S1, which is much much worse than Shamare's S2 and is saddled with a massive SP cost.
 
 tl;dr S2 C-tier or ungraded. Pass on S1.
@@ -227,6 +251,8 @@ tl;dr S2 C-tier or ungraded. Pass on S1.
 #### Homebound
 
 **5★ · Welfare**
+
+{{< operator-portrait id="4232_hbound" name="Homebound" >}}
 
 Homebound is a pleasant surprise, and is the first good 5★ since Cairn (or Ukusik if you're an IS sweat, but I digress). He has some great utility, and really solid total AoE damage thanks to his long lasting Alchemical Unit. Of course, by meta-standards, his damage is still low, but for 5★ niche standards, his total damage of ~36k-ish Arts is superb. Then he gets a strong snare effect. And it only has a 10 second downtime! Then he gets a conditionless hit-rate debuff too! Which all makes him a very solid niche unit that should have some decent viability for those who favor the lower rarities. The downside is that it only works on heavier units (well, weight 3 minimum, which isn't actually heavy), and there are times where that will matter (although you can use his S1 instead if you really want), but generally that's a perfectly fine trade off. Plus he has the only, as of his release, base skill for the new facility and doesn't even need E2 to access it! He's a very pleasant breath of fresh air at a rapidly dying rarity!
 

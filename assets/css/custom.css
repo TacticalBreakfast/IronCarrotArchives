@@ -774,3 +774,15 @@ html.dark .eff-pack-badge--live { background-color: rgba(var(--eff-pack-green), 
    centre it; the credit caption sits small and centred beneath. */
 .post-portrait { max-height: 70vh; width: auto; margin-inline: auto; }
 .post-portrait-figure figcaption { text-align: center; font-size: 0.75rem; }
+
+/* Lookahead portraits (operator-portrait shortcode, added by
+   tools/build_lookahead_variant.py under each entry's rarity/pool line). */
+.operator-portrait {
+  text-align: center;
+}
+.prose .operator-portrait img {
+  display: inline-block;
+  width: 140px;
+  height: auto;
+  margin: 0.25rem auto 0.75rem;
+}

@@ -37,6 +37,10 @@ Refreshes three things:
     mastery-table shortcodes use, so the lookahead shows the same pool
     labels as the main guide. Add an upcoming unit to operator_pools.yaml
     before running; one that isn't there gets only "**6★**" and a WARNING.
+    Under it goes the unit's portrait (an operator-portrait shortcode with
+    the id resolved from the heading, so nothing to type by hand); one not
+    in assets/game_img/charavatars/ yet gets a WARNING but shows up by
+    itself once the image syncs.
 
 Usage:
     python3 tools/build_lookahead_variant.py path/to/202609-zima2-raw.md
@@ -141,6 +145,17 @@ def resolve_info_line(operator_id: str, character_table: dict, operator_pools: d
 
 # A body's leading "**6★ · Collab Gacha**" / "**5★**" line.
 INFO_LINE_RE = re.compile(r"^\*\*[^*\n]*★[^*\n]*\*\*[ \t]*(?:\n|$)")
+# The portrait line written under the info line (operator-portrait shortcode).
+# Replaced on every run, so reruns never stack them.
+PORTRAIT_LINE_RE = re.compile(r"^\{\{<\s*operator-portrait\b[^\n]*>\}\}[ \t]*(?:\n|$)")
+CHARAVATARS_DIR = bav.REPO_ROOT / "assets" / "game_img" / "charavatars"
+
+
+def portrait_line(operator_id: str, name: str) -> str:
+    """The operator-portrait shortcode for an entry. Written even when the
+    image hasn't synced yet: the shortcode then renders nothing until it has."""
+    short_id = bav.strip_char_prefix(operator_id)
+    return f'{{{{< operator-portrait id="{short_id}" name="{name.replace(chr(34), "")}" >}}}}'
 
 
 def refresh_info_lines(
@@ -149,13 +164,18 @@ def refresh_info_lines(
     """Rebuilds every entry's info line from the data (replacing the existing
     one, or adding one if the entry has none).
 
-    Returns (events, unresolved, missing_pool):
-      unresolved    headings that matched no single operator (left untouched)
-      missing_pool  [(heading, id), ...] with no pool in operator_pools.yaml
+    Each resolved entry also gets its portrait line (operator-portrait
+    shortcode) right after the info line, replacing any earlier one.
+
+    Returns (events, unresolved, missing_pool, missing_portrait):
+      unresolved        headings that matched no single operator (left untouched)
+      missing_pool      [(heading, id), ...] with no pool in operator_pools.yaml
+      missing_portrait  [(heading, id), ...] with no image in charavatars/ yet
     """
     name_index = build_name_index(character_table)
     unresolved: list[str] = []
     missing_pool: list[tuple[str, str]] = []
+    missing_portrait: list[tuple[str, str]] = []
     out = []
     for ev in events:
         entries = []
@@ -168,10 +188,15 @@ def refresh_info_lines(
             info_line, has_pool = resolve_info_line(op_id, character_table, operator_pools, pools)
             if not has_pool:
                 missing_pool.append((name, op_id))
-            rest = INFO_LINE_RE.sub("", body, count=1).strip()
-            entries.append((name, f"{info_line}\n\n{rest}" if info_line else rest))
+            rest = INFO_LINE_RE.sub("", body.strip(), count=1).strip()
+            rest = PORTRAIT_LINE_RE.sub("", rest, count=1).strip()
+            if not (CHARAVATARS_DIR / f"{op_id}.png").is_file():
+                missing_portrait.append((name, op_id))
+            head = [info_line] if info_line else []
+            head.append(portrait_line(op_id, name))
+            entries.append((name, "\n\n".join(head + ([rest] if rest else []))))
         out.append({**ev, "entries": entries})
-    return out, unresolved, missing_pool
+    return out, unresolved, missing_pool, missing_portrait
 
 
 def extract_pull_priority_raw(article_sections: list[tuple[str, str]]) -> tuple[str, str]:
@@ -404,9 +429,10 @@ def build_unit_lookaheads_section(
     if new_event:
         events.append(new_event)
 
-    events, unresolved, missing_pool = refresh_info_lines(events, character_table, operator_pools, pools)
+    events, unresolved, missing_pool, missing_portrait = refresh_info_lines(
+        events, character_table, operator_pools, pools)
     if report is not None:
-        report.update(unresolved=unresolved, missing_pool=missing_pool)
+        report.update(unresolved=unresolved, missing_pool=missing_pool, missing_portrait=missing_portrait)
 
     return "## Unit & Masteries Lookaheads\n\n" + render_events(events)
 
@@ -417,7 +443,8 @@ def build_lookahead_output(
 ) -> str:
     """`report`, if given, is filled with what the removal step did —
     'removed', 'dropped_events' and 'unmatched' (see remove_covered_operators)
-    — with 'unresolved' and 'missing_pool' (see refresh_info_lines), and
+    — with 'unresolved', 'missing_pool' and 'missing_portrait' (see
+    refresh_info_lines), and
     with 'suspect_rows' (see SUSPECT_ROW_RE)."""
     prefix = extract_prefix(lookahead_text)
     existing_notes = extract_existing_notes(lookahead_text)
@@ -487,6 +514,16 @@ def print_pool_report(report: dict) -> None:
             f"so their line shows only the rarity:\n"
             + "".join(f"  - {name}   (add \"{bav.strip_char_prefix(op_id)}\")\n" for name, op_id in missing)
             + "         Add them (keys in data/pools.yaml) and rerun.",
+            file=sys.stderr,
+        )
+    no_portrait = report.get("missing_portrait", [])
+    if no_portrait:
+        print(
+            f"\nWARNING: {len(no_portrait)} lookahead operator(s) have no portrait in "
+            f"assets/game_img/charavatars/ yet:\n"
+            + "".join(f"  - {name}   ({op_id}.png)\n" for name, op_id in no_portrait)
+            + "         Their portrait line was written anyway and shows nothing until the image "
+            "arrives with an assets update; no rerun needed.",
             file=sys.stderr,
         )
     unresolved = report.get("unresolved", [])
