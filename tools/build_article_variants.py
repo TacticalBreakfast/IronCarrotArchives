@@ -287,6 +287,30 @@ def grades_merge(story: str, advanced: str) -> bool:
     return story.lower() in ("none", "breakpoint")
 
 
+def prts_link_override(operator_id: str, character_table: dict) -> tuple[str | None, str | None]:
+    """(cn_link, warning) for an operator whose English name another operator
+    shares. The mastery table builds its PRTS link from the English name,
+    which PRTS redirects to the unit's Chinese page -- unless that name
+    belongs to someone else there too: prts.wiki/w/Mechanist is the old
+    Garrison Protocol unit (char_610_acfend, CN name "Mechanist"), not
+    char_4230_mcnist (机械师). A clash with another char_ entry's English or
+    Chinese name gets an explicit link to the unit's own Chinese page, which
+    is right whether or not PRTS would have redirected correctly. If the
+    Chinese name is shared too (e.g. Shalem, 暮落), no link can be derived:
+    (None, warning)."""
+    entry = character_table.get(operator_id) or {}
+    en_name, cn_name = entry.get("appellation"), entry.get("name")
+    if not en_name or not cn_name:
+        return None, None
+    others = [(k, v) for k, v in character_table.items() if k.startswith("char_") and k != operator_id]
+    if not any(en_name in (v.get("appellation"), v.get("name")) for _, v in others):
+        return None, None
+    if any(cn_name in (v.get("appellation"), v.get("name")) for _, v in others):
+        return None, (f"'{en_name}' ({operator_id}) shares its English and Chinese names with another "
+                      f"operator, so its PRTS link can't be derived; add cn_link= by hand.")
+    return f"https://prts.wiki/w/{urllib.parse.quote(cn_name)}", None
+
+
 def render_sections_verbatim(sections: list[tuple[str, str]]) -> str:
     parts = []
     for heading, content in sections:
@@ -296,7 +320,9 @@ def render_sections_verbatim(sections: list[tuple[str, str]]) -> str:
 
 # ── ICA (Hugo, TOML frontmatter) ─────────────────────────────────────────
 
-def build_ica(article: Article, pool: str | None) -> str:
+def build_ica(article: Article, pool: str | None, character_table: dict,
+              notes: list[str] | None = None) -> str:
+    """`notes`, if given, collects what was added automatically (or couldn't be)."""
     date_iso = article.date.strftime("%Y-%m-%dT00:00:00-04:00")
     last_updated = article.date.strftime("%Y-%m-%d")
     operator_names = [op.name for op in article.operators]
@@ -340,7 +366,14 @@ def build_ica(article: Article, pool: str | None) -> str:
         lines.append(f"### {op.name}")
         lines.append("")
         pool_attr = f' pool="{pool}"' if pool else ""
-        lines.append(f'{{{{< mastery-table-enhanced id="{strip_char_prefix(op.operator_id)}" rows="{rows}"{pool_attr} >}}}}')
+        cn_link, warning = prts_link_override(op.operator_id, character_table)
+        link_attr = f' cn_link="{cn_link}"' if cn_link else ""
+        if notes is not None:
+            if cn_link:
+                notes.append(f"{op.name}: English name shared with another operator; added cn_link={cn_link}")
+            if warning:
+                notes.append(f"WARNING: {warning}")
+        lines.append(f'{{{{< mastery-table-enhanced id="{strip_char_prefix(op.operator_id)}" rows="{rows}"{pool_attr}{link_attr} >}}}}')
         for para in op.prose:
             lines.append("")
             lines.append(para)
@@ -551,8 +584,9 @@ def main() -> None:
 
     ld_content, ld_links = build_ld(article, banner_alt)
     ld_path = out_dir / f"{slug}-ld-markdown.md"
+    ica_notes: list[str] = []
     outputs = {
-        f"{slug}-ica-markdown.md": build_ica(article, args.pool),
+        f"{slug}-ica-markdown.md": build_ica(article, args.pool, character_table, ica_notes),
         f"{slug}-ld-markdown.md": ld_content,
         f"{slug}-sg-markdown.mdx": build_sg(article),
         f"{slug}-reddit-markdown.md": build_reddit(article),
@@ -562,6 +596,9 @@ def main() -> None:
         out_path = out_dir / filename
         out_path.write_text(content, encoding="utf-8")
         print(f"wrote {out_path}")
+
+    for note in ica_notes:
+        print(f"\n{note}", file=sys.stderr if note.startswith("WARNING") else sys.stdout)
 
     if todos:
         todo_path = out_dir / f"{slug}-TODO.txt"
