@@ -50,7 +50,8 @@
   <div class="mastery-stars {{ $starClass }}">{{ $stars }}</div>
   {{- end }}
 
-  {{- if $charEntry }}
+  {{- /* "unknown" = the EN data has no name for this archetype yet (new archetype, published early); show nothing rather than that. */ -}}
+  {{- if and $charEntry (ne $charEntry.sub_profession_name "unknown") }}
   <div class="mastery-profession">{{ $charEntry.sub_profession_name }}</div>
   {{- end }}
 

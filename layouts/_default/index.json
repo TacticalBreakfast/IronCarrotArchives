@@ -114,7 +114,9 @@
           {{- if and (eq $pendingLevel 3) $op -}}
             {{- $kind = "operator" -}}
             {{- with index $chars (printf "char_%s" (index (index $op 0) 1)) -}}
-              {{- $summary = delimit (slice .stars .sub_profession_name) " · " -}}
+              {{- $summary = .stars -}}
+              {{- /* "unknown": no EN name for a new archetype yet, as in the mastery tables. */ -}}
+              {{- if ne .sub_profession_name "unknown" }}{{ $summary = delimit (slice .stars .sub_profession_name) " · " }}{{ end -}}
             {{- end -}}
           {{- else if and (eq $pendingLevel 4) $bold -}}
             {{- $kind = "lookahead" -}}
