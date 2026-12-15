@@ -334,6 +334,7 @@ def build_ica(article: Article, pool: str | None, character_table: dict,
 
     lines = []
     lines.append("+++")
+    lines.append("excludeFromRSS = true")  # each patch is announced by its content/articles/ redirect page
     lines.append("draft = false")
     lines.append(f"date = {date_iso}")
     lines.append(f"title = 'Most Recent Update - {article.patch_name}'")

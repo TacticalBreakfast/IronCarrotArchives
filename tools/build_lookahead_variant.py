@@ -253,12 +253,16 @@ def extract_prefix(lookahead_text: str) -> str:
 
 
 def extract_existing_notes(lookahead_text: str) -> str:
-    """Pulls the numbered footnote list at the end of 'Overall Pull
-    Priority' — left untouched by this script."""
-    m = re.search(r"^A few important notes regarding this list:\n(?:^\d+\).*\n?)+", lookahead_text, re.M)
+    """Pulls the notes at the end of 'Overall Pull Priority' — left
+    untouched by this script: everything from the "A few important notes
+    regarding this list:" line up to the next "## " heading, verbatim. So
+    whatever is written there carries over (the numbered rules, a temporary
+    note above them, blank lines) and editing it needs no change here."""
+    m = re.search(r"^A few important notes regarding this list:[ \t]*\n.*?(?=^## |\Z)", lookahead_text, re.M | re.S)
     if not m:
-        raise ValueError("Could not find the numbered notes list under 'Overall Pull Priority' in lookahead.md.")
-    return m.group(0).rstrip("\n")
+        raise ValueError("Could not find the 'A few important notes regarding this list:' line under "
+                         "'Overall Pull Priority' in lookahead.md.")
+    return m.group(0).rstrip()
 
 
 def build_overall_pull_priority(blurb_paragraphs: list[str], tier_rows: list[tuple[str, str]], existing_notes: str) -> str:

@@ -8,11 +8,11 @@ I now apparently have a Discord. A few other AK site admins and I got together t
 
 ## Most Recent Content
 
-New Update - [Thunder in the Azure Dream - Monster Hunter 2](masteries/mostrecent)
+New Update - [Bolivar Diagnosed](masteries/mostrecent)
 
-New Article - [Thunder in the Azure Dream - Monster Hunter 2](https://sanitygone.help/en/guides/mastery-mh2/)
+New Article - [Bolivar Diagnosed](https://sanitygone.help/en/guides/mastery-bolivar/)
 
-Tier List Update - [Thunder in the Azure Dream - Monster Hunter 2](https://docs.google.com/spreadsheets/d/1E7HmgKWiV8pKpJpvpVzziYxnaQTP01Vtw_PXEdL7XPA/)
+Tier List Update - [Bolivar Diagnosed](https://docs.google.com/spreadsheets/d/1E7HmgKWiV8pKpJpvpVzziYxnaQTP01Vtw_PXEdL7XPA/)
 
 Updated - [Sanity Efficiency Guide](guides/efficiency) - New and updated efficiency guide. Replaces the old Sheets version.
 

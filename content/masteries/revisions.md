@@ -20,6 +20,10 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 ## 2026
 
+**December 15, 2026**
+
+Added the Bolivar Diagnosed units and moved the MH2 units to the main guide. Updated the lookaheads. Also added missing gacha pools for Dur-Nar and Gavial.
+
 **December 10, 2026**
 
 Small fix to Sankta Miksaparato to specify which Module is being talked about (now that he has two). Also added portraits to the lookaheads on the webpage.

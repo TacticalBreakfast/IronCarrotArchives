@@ -19,20 +19,29 @@ tags = ['Mastery', 'Future Content', 'Arknights', 'Guide', 'Skill Priority']
 
 ## Overall Pull Priority
 
-November update: New this update are the Yet Another Wave units. I'll admit, I have no idea where to rank Clementia. She is extremely strong and pretty much everything I want out of a DPS Guard. But at the same time, she's a non-limited, there's Elemental competition, and a limited unit in the exact same archetype is coming right after. Further complicating matters, [name redacted] may not even be better! So for now, I'm slotting Clementia into Lean Pull, but the update after this will test how I balance limited-FOMO vs power. And right now, I don't have a good answer to that.
+December update: I'll be doing some unusual things this update. This is because of Morpheus and how absurdly strong the upcoming stretch is. Unfortunately, there's just not a viable way to do the upcoming stretch with my current list because frankly everyone is so absurdly strong.
 
-Another update, and the first time in a depressingly long time, but a 5★, Homebound, has finally joined the value list! It's only in the niche-value list (I'll honestly be shocked if there is ever a meta-value one), but considering how awful the last 8-ish months of the rarity have been, I'll gladly take it. In fact, I'm not even sure he would have qualified on this list a year ago, but the bar is on the floor lately on the rarity, so I'll take what I can get. In any case, he's another solid 5★ Alchemist with some pretty great total damage and control. Not too bad!
+First, I'm adding Morpheus early. I will be waiting to do her lookahead until the next update, as normal, but for the pull priority she's about as clear a "Strong Pull" as they come. Adding Talulah and Toska is already a major issue, so I figure it's best to tackle it now rather than overthink an interim ranking.
+
+Second, I’m renaming the “Lean Skip” tier to “Poverty Line” as a temporary measure (hopefully temporary anyway). This change, which is intentionally glib in its name, reflects that the units in it really aren’t a “skip” at all. Since everyone is some sort of pull, this tier will be the ones you skip if you're broke and have no choice. It’s where you make the hard decisions, if you have to. “Strong Skip” will remain though, for now, but it’s on the edge of getting cut as well. For now, it remains because of Aphrissa, and next update will add the Nasti rerun to it. So there’s still *someone* to put in it.
+
+I don't like this in the slightest. I look at this list, and frown. Even the phrase “lean pull” doesn’t sound right. But frankly, I'm not sure I have a choice. The upcoming six months is ridiculous, and it's been ridiculous for months already. I've said before that I can't just put everyone in Strong Pull or the list is pointless, so this is just my attempt to make the best of a bad situation.
+
+As for the adjustments part of the blurb that’s usually here, this is already quite long and there are more changes than usual, so I'll skip it for now. Check the blurbs below for specific points worth acknowledging. However, I’ll specifically note here that the line between “Lean Pull” and “Strong Pull” is extremely thin. These are ultimately my opinions, but I’ve seen lots of people I respect who have various ones swapped. You should probably not treat this as definitive!
 
 | Tier | Units |
 |:---|:---|
-| **Strong Pull** | Angelina the Mellow Wish (limited), Tragodia (rerun), Makoto Yuki (collab limited) |
-| **Lean Pull** | Violet Mizutsune Orchid (collab limited), Kirin R Yato (collab limited, rerun), Clementia |
-| **Lean Skip** | Thumpy |
+| **Strong Pull** | Angelina the Mellow Wish, Makoto Yuki, Talulah, Morpheus |
+| **Lean Pull** | Tragodia, Toska |
+| **Poverty Line** | Thumpy, Clementia |
 | **Strong Skip** | Aphrissa |
 | **Meta-value 4-5★s** | None |
-| **Niche-value 4-5★s** | Homebound |
+| **Niche-value 4-5★s** | Homebound, Roland |
 
 A few important notes regarding this list:
+
+*Temporary Note: Due to the extreme powercreep, the "Lean Skip" tier has been renamed to "Poverty Line". Everyone is so good that putting any sort of 'skip' next to them wasn't really appropriate since it didn't really describe things accurately. Since almost everyone is some sort of pull, this tier will be the ones you skip if you're broke and have no choice. It’s where you make the hard decisions, if you have to.*
+
 1) This list is *relative* value for the next six months. Almost all modern units are good enough to pull for in an absolute sense. Rather, this list is intended to help allocate pull resources for maximum return. A low ranking here does NOT mean the unit is bad, it means they're less valuable than other upcoming units.
 2) Units are listed in expected release order. Order within a tier does NOT imply priority.
 3) Non-solo rate-up and non-limited banners such as Joint Operation, Orienteering, or Standard/Kernel banners should generally NOT be pulled on. They are not on this list because they often differ between the servers, but they also almost always give lower value than new units or reruns. On rare occasions they may be worth pulling on, however those are the exception and impossible to predict for a list like this. JO/JA banners are especially dangerous. Pull with extreme caution!
@@ -44,27 +53,31 @@ A few important notes regarding this list:
 
 **Angelina the Mellow Wish**
 
-Angelina’s alter is yet our most recent of an ever growing list of absurdly broken limited units. She’s really fuckin’ good. However, unlike many of them, Angie is quite straightforward. She’s everything that makes Contrail good, but turned up to 11. Crazy good DPS against multiple-targets, and can fly making her functionally immune to most danger and mechanics. She’s not quite a Wang-tier of broken, but is definitely a can’t miss meta unit.
-
-**Tragodia**
-
-In his release article, I wrote that the design of his kit meant Tragodia was the kind of unit that would be hard to ever powercreep. And so far that looks pretty accurate. While the last year of extreme power has lowered the value of other EX units like Wiš'adel and even Exu2, Tragodia is still the best or second best unit in the game. His control is incredibly powerful, and multilayered. If you missed him the first time, don’t miss his rerun, unless you plan to buy him on the paid selector or value limited FOMO more.
+Angelina’s alter is yet another in an ever growing list of absurdly broken limited units. She’s really fuckin’ good. However, unlike many of them, Angie is quite straightforward. She’s everything that makes Contrail good, but turned up to 11. Crazy good DPS against multiple-targets, and can fly making her functionally immune to most danger and mechanics. She’s not quite a Wang-tier of broken, but is definitely a can’t miss meta unit.
 
 **Makoto Yuki**
 
 Gee Makoto, why does your mom let you have two dolls? Wait, I've already made that joke before. Anyway, Makoto has two dolls on his S3, which share the same cycle, one of which also blocks and heals, effectively meaning he's damn near impossible to kill and a great staller. He also does some incredible DPS against multiple-targets, which makes him an extremely strong general purpose unit too. However, his uptime is tied to the first doll, which makes for inconsistent and often short uptime, and while that can be micromanaged to an extent, it takes a lot of effort to reach a good uptime, which can’t even be done in all cases. The stall portion often requires even more micromanagement, so a little caution is warranted.
 
-**Violet Mizutsune Orchid**
+**Talulah**
 
-Orchid2 is a Fast-Redeploy Sniper that ends up being quite flexible. She can be deployed to melee tiles, and has a pretty big range and multiple-targets. Considering that Snipers have tended to struggle in Advanced content, this flexibility has actually given Orchid2 a leg up, especially in IS#7. In some strange (i.e. Advanced) ways, she could actually be the best Sniper! However, that says more about the state of Snipers than it does about Orchid2. Although she’s great, her DPS isn’t as crazy and we’ve gotten used to, and many other upcoming units will be more valuable. Despite that, as a collab unit, you probably don’t want to miss out on her.
+Talulah is a shockingly simple unit. She wipes the map with her fireballs on only 45 SP of downtime. That's it. Simple, but also extremely powerful. We've never had a wipe like this, and she puts other global units to shame. In fact, I've tended to use "wave-clear" in the past, but Talulah is far more than that! However, while that's extremely powerful, and will solo a lot of maps, she's far from the only unit who can functionally do the same things. Talulah doesn't have a lot of flex value either. She is a hyper powerful unit, and as a limited will be high on many people's lists, but in the current sea of powercreep, some nitpicking is required. IS players may even prefer the non-limited Clementia before her, who performs better at E1!
 
-**Kirin R Yato**
+**Morpheus**
 
-In years past, Yato2 has shown the problem with meta units being in collabs. She is by far the best FRD in the game, but was forever locked to new players. FRDs tend to retain some of their value (relatively) even as the power increases and Yato2 is still a top-tier unit. Her DPS has waned a bit, but her utility more than makes up for it still to this day. If you don’t already have her, you probably don’t want to miss your chance to pick her up!
+Morpheus is yet another absurdly broken unit. She has ridiculous damage, stall, and is virtually unkillable, all in one. Those are key features of the other top pull units, but she has all of them! She's the sort of unit that will basically solo the game, if you want the path of least resistance, and any "flaws" she has are on the negligible side. She may well be the strongest unit ahead of us, despite being a standard unit! If you value meta play, she's about as must pull as they come.
+
+**Tragodia**
+
+In his release article, I wrote that the design of his kit meant Tragodia was the kind of unit that would be hard to ever powercreep. And so far that looks pretty accurate. While the last year of extreme power has lowered the value of other EX units like Wisadel and even Exu2, Tragodia is still the best or second best unit in the game. His control is incredibly powerful, and multilayered. However, the absurd powercreep and number of limiteds complicate the pull suggestion. Despite all his power, the fact he's a non-limited unit, available on paid selectors, and will be in the gold shop in around a year, means he could be a place to trim the fat from pull plans.
+
+**Toska**
+
+As far as priorities go, Toska is a tricky one. He's very powerful with the best buffing in the game, some of which is almost certain to be a part of the highest level clears. However, the absurd power level of the game right now means a lot of players won't really appreciate what he does. With a dozen or more units now who can practically solo the game, what does 20 SP and an ATK buff actually matter? So his exact priority is going to depend on what your goals are. For some, he'll be a Strong Pull and for others, he'll be a skip, so his placement in "Lean Pull" is something of a compromise. It just depends what your goals are and what gameplay you prefer.
 
 **Clementia**
 
-Clem is almost my ideal DPS Guard. She has great DPS, she has range, she has a way of working around DEF/RES, and she has some unique and amazing utility that's fun to use. Personally, I love her! However, she's also a non-limited unit coming after a long string of limited units and just before yet another one. Guards are also the most crowded class by far. So while I think she could be one the best Guards right now (toss up with her, Chen3, and Ulpi), she's still probably going to end up being a skip for most f2p players, although she can absolutely justify the pulls if you don't care for limited FOMO.
+Clementia is an incredibly good DPS Guard. She has great DPS, enhanced by the fact she deals Corrosion as a flat value (meaning it bypasses enemy DEF/RES, and even ATK down debuffs). She also has some unique utility, plus a pseudo-AFK skill, meaning she'll be useful to all kinds of players too. She also performs great at E1 as well, making her one of the best IS Guard picks. In fact, for many, she very well may be more appealing than the limited Primal Guard that comes right after her, despite a significant difference in pull priorities here! However, she's a non-limited right before a powerful limited banner, and her range is somewhat restricted compared to many Guards as well. If pulls are tight and you're a more casual player, she's a more logical skip than Talulah is.
 
 **Thumpy**
 
@@ -75,52 +88,6 @@ Thumpy brings a strong combination of bulk and quality damage, which makes her a
 Aphrissa is a decent unit and a creative twist on the Blast Caster archetype. I personally love her kit design! However, the archetype is also innately underpowered. Her S3 has the numbers behind it to keep up, but is still pretty far behind the top Casters, and her other two skills don’t have the numbers, which kills a lot of potential flexibility.
 
 ## Unit & Masteries Lookaheads
-
-### Bolivar Diagnosed
-
-*Estimated Release: December*
-
-#### Aphrissa
-
-**6★ · Standard Gacha**
-
-{{< operator-portrait id="4229_aphris" name="Aphrissa" >}}
-
-Blast Casters are a funny archetype. In the early going, Ifrit was one of the best Casters in the game, because there were only two, and it took a long time for another reasonable Caster to come out. Ifrit also retained some of her value as time went on because she had a huge amount of RES-shred. That all hid the fact that, at their core, Blast Casters actually suck. Their long attack interval meant low DPS, and their restrictive range caused more problems than it solved. Of course, the Blast Casters after were 5★s during a time when almost all 5★s sucked so it wasn't too shocking, but now we have another 6★ Blast Caster who just shows those assumptions are unfortunately true. A Blast Caster sucks unless they have some really pumped up numbers or some really great utility.
-
-That whole digression is for a point, because that summarizes the skill selection for Aphrissa. Only her S3 has the numbers or utility to actually be useful. And it's actually a good skill so will be decently graded! It does solid DPS and expands her device usage that can lead to some really creative play. I'm actually a big fan of the design! However, her S1 and S2, despite having some utility, just don't have the numbers to back them, and they feel really bad to use, especially by modern DPS standards.
-
-In total, she herself is just alright. She's not bad, because the game power level is extremely high right now (no one is bad right now), but as of her release, she does seem like the weakest 6★ ahead of us on global. However, I will say that I actually really love her kit design. I’m surprised the whole device-changing-direction thing got some pushback because I think it’s a really creative exploration of the archetype!
-
-*tl;dr S3 is her main skill and should get a decent grade (low-S). S1 and S2 may be useful to simps, but are pretty weak DPS-wise, and will probably be ungraded, or low-graded at best.*
-
-#### Pedro
-
-**5★ · Standard Gacha**
-
-{{< operator-portrait id="4234_pedro" name="Pedro" >}}
-
-Pedro is yet another disappointing iteration of the recent 5★s. He teases a brand new archetype that one can imagine on a busted 6★ in a few months, but is unimpressive himself. For whatever reason, HG just undertunes the rarity, especially recently, and the result is yet another entirely skippable 5★. The idea behind the archetype is that it adds an effect to the target. The effect itself does nothing initially but lasts until some sort of trigger happens, and when it does, the effect finally happens. In Pedro's case, his S1 does some additional damage when an enemy takes Arts damage, and his S2 heals when the friendly falls below 50% HP. He actually has some decent numbers here, but it's a situation where why would you bother when other units do the same thing (or better), even at his own rarity, without the extra hoops to jump through? The result is a unit who is probably usable if you want, but feels very gimmicky, even for off-meta players.
-
-Also, I'd be remiss to not mention the absurdity of his base skill. He has class specific training. Yet he's the first and only one, and he can't well train himself. And even when there are more in the future, it still won't be better than Logos or Irene. And requires an expensive 5★ E2 promotion on an otherwise mediocre unit. I know not every unit can have a great base skill, but come on HG!
-
-*tl;dr Very likely ungraded. Both skills are options since they have differing roles but similar considerations (are both bad). S2 will be better though since S1 is just bad conditional DPS.*
-
-### IS#7
-
-*Estimated Release: December*
-
-#### Mechanist
-
-**6★ · Welfare**
-
-{{< operator-portrait id="4230_mcnist" name="Mechanist" >}}
-
-As with Raidian, Mechanist is the IS#7 Welfare unit and is raised entirely by playing IS#7. As such, he won't be graded like other units. In fact, his Masteries are even easier to obtain than Raidian's are so there's even less pressure! Still, the skill discussion is useful, so that will still be here.
-
-While his skills are easier to level up than Raidian's, he's actually much more restrained. He's still a good unit, and is especially good in IS#7 (as expected), but isn't nearly as insane as his IS#6 counterpart. The work tends to split between his S2 and his S3 since they excel at different things. His S2 is his "bulk" skill which is valuable because of how it interacts with his Talent 2. This gives him a rare niche of totally negating multiple big hits, which can situationally make him the best tanking option. However, it has a long downtime and relatively poor damage, so isn't as effective if the big hit tanking isn't called for. Meanwhile, his S3 is his primary DPS skill, allowing for long range bombardment for solid damage, and a mini-Ulpianus S3. It's nothing too crazy though, as far as DPS skills go, especially since the interval can be frustratingly long. Last, his S1 is the least useful skill, however thanks to the Sentinel Defender's short interval, it cycles pretty fast so can be a decent laneholding skill, despite only having 3 ammo. It definitely makes it more consistent than his other skills, but that's not useful all that often either. It's a good thing the Mastery is free!
-
-*tl;dr Mechanist won't be graded since he's raised through playing IS#7. However, his main skills are split use between S2 and S3, with occasional S1 use.*
 
 ### Till the Lands Become an Orange
 
@@ -259,3 +226,79 @@ Homebound is a pleasant surprise, and is the first good 5★ since Cairn (or Uku
 The skill that does all that is his S2 which will be his primary skill and should grab a pretty decent grade, especially since it has reasonably strong gains. His S1 meanwhile may have some use for the husbando players. Interestingly, it's nearly the same skill, but with lower numbers and without the weight requirement. That means it'll be useful at times he needs to deal with 0-2 weight swarms, but for most players, it'll be better to just use someone else in those cases.
 
 tl;dr S2 decently graded for the rarity, probably B-tier. S1 ungraded, but an option.
+
+### Vremva, v Put'!
+
+*Estimated Release: April*
+
+#### Talulah
+
+**6★ · Limited (Celebration / Anniversary)**
+
+{{< operator-portrait id="4247_oxi" name="Talulah" >}}
+
+Talulah is a powerful unit who has more than shown the angst surrounding her before release was a nothingburger. As with Clementia the patch prior, Talulah is a "new wave" Primal Guard, meaning she's not reliant on a Burn applicator. In fact, she barely has synergy at all with Yu (a good thing)! She has two good skills that give her two differing roles, but far and away the more valuable one is her S3. It's a wave clear skill to the extreme, so much so that "wave clear" isn't even correct. It's a map clear that's basically a global range DPS skill on steroids. Whereas someone like Lapp2 or GG is stuck on a single target at a time, Talulah hits (almost) every row/column at once, in a splash area, while also dealing lots of extra damage to low-medium RES enemies. It's a very powerful thing! She does struggle slightly against high-RES bosses, although it's a vastly overstated problem. Tal's Burn has no way to penetrate RES and bosses take twice as much to trigger the burst. People overrate this issue though. For one, most bosses have nowhere near enough RES to be an actual problem, for two, 95% of the game (or more) doesn't involve bosses, and for three, it's not what she's good at anyway. I guess we could call that balance, but she's so absurdly good at wiping the map that it's little more than a token gesture.
+
+Anyway, as for skills, she's a very straightforward M3, and a tricky M6. Her S3 is the clear winner and will be an S++ graded skill. It's one of the best in the game, and is the kind of skill that will carry a lot of the game on its own. Tal is a straightforward unit! Press button, wipe map, win game. S++. Her S2 though, gets a bit trickier to judge. It's really powerful, but it's the kind of skill many people won't want to use, especially compared to her flashy and satisfying S3. She's nearly immune to one shots with it, as well as having a powerful global reflect ability. It's the kind of skill Advanced players will love, and she'll be a strong M6 for those sorts. It's great for Story players too, but if you're the sort of player who prefers the simple but flashy gameplay of "red button maek thing die", it can be a rather unsatisfying skill for such a headline character. Pass on her S1 though. While the effect isn't bad, the 8 SP cost doesn't give it a lot of room to breathe over her S2 which is far better.
+
+tl;dr S3 is an easy S++ skill. S2 gets more nuanced. Likely S-tier skill for some players, but others won't use it at all. Pass on S1.
+
+#### Тоска / Toska
+
+**6★ · Standard Gacha**
+
+{{< operator-portrait id="4244_tocka" name="Тоска / Toska" >}}
+
+Shall I make a joke about Rhodes Island collecting heads of state? Or shall I make a joke that a sheltered former tsar, who is a Supporter mind you, somehow hits as hard as a trained and experienced knight of Kazimierz? If you couldn't tell, I don't love Toska being a playable operator, but on the scale of story sins, it's a fairly forgivable one at least. As a unit, he is, of course, busted as fuck, but as a buffer he can be somewhat deceptive to the casual viewer. After all, he's rarely going to be the highlight on his own, and with every 6★ being some new level of utterly absurd, it can be harder to appreciate buffing, even at its most powerful. That means he's a unit who will be rated very highly, but one that some people will get mad at me about when he doesn't solo a stage on his own (like his banner mate)!
+
+He's a strong M6 candidate, and you should plan to do both his S2 and his S3, but if you're the kind of player who can only afford one, the selection can get a bit nuanced and will largely depend on what you want out of him. You'll have to forgive me for being brief here, because he's the sort of unit where the details would be worth an entire article on their own (unlike Talulah). Generally, people tend to gravitate towards his S2 (because of course they do), and although I'd love to hate on AFK gameplay, it brings a lot of other value too which absolutely makes it a great skill. However, even setting aside that aspect, I do strongly favor his S3. It's the best SP buffing skill in the game which is going to be invaluable in CC-type content, not to mention potentially does some really strong damage and a massive ATK buff on a giga-fast cycle. The gains on it are also extremely strong, while S2's are on the more muted side.
+
+tl;dr S3 > S2, although some may favor S2 more. Both will be highly graded.
+
+#### Территория / Territoriya
+
+**6★ · Welfare**
+
+{{< operator-portrait id="4246_dminon" name="Территория / Territoriya" >}}
+
+There's a lore reason why he's here, but that doesn't make it any less weird having an Emperor's Blade as an Operator. It feels like something I could write a rant about in terms of the importance of theme, but everyone mostly loves this patch so maybe I don't want to go down that route. Oh, right, this is supposed to be about skills. Dominion / Territoriya / Территория (or whatever he gets localized as), although he's very cool looking with a mildly interesting kit, isn't a unit you'll probably want to raise. The 6★ promotion costs are extreme, and his kit wouldn't be especially strong even at lower costs. Worse, he's competing with one of the strongest 4★s in the game, Ethan, not to mention Ascalon and Mizuki.
+
+If you choose to raise him anyway, his better skill will depend on why you're raising him. In most cases, S3 is the better one. It has better range, better damage, and much stronger gains. However, his S2 will appeal to AFK players, and has some actual utility¹. It's not strong utility though, and Mastery on it is mixed. It doesn't need Mastery to access the dodge-removal, but it does make a pretty significant difference to the wind-up which matters on infinite duration skills. Pass on his S1, which is just generally a poor skill that also has poor Mastery gains. It has no value compared to his other two, so pursuing it is just for showing off.
+
+¹ It's strange to say, but his utility, despite utterly powercreeping Pozy, isn't that good anymore and hasn't been good in years.
+
+tl;dr S3 low-graded or ungraded. S2 noted, but probably ungraded.
+
+#### Ольга / Olga
+
+**5★ · Standard Gacha**
+
+{{< operator-portrait id="4245_alga" name="Ольга / Olga" >}}
+
+Olga is actually a decent unit by the standards of 5★ Instructors (or even all Instructors, sorry Pallas). That's not a high bar though, and she's still not a good unit, but there's enough there that she can be kinda decent. At least if you squint hard enough and play in niches. She is absolutely not a good unit in a meta context! However, for us niche players she has a few notable things going for her. Her ATK buff is unconditional besides the range, and her Talent + S2 results in a solid targeting-priority utility, plus some great targeted control. That's the same sort of value as Toddifon's S1, which is ungraded in the guide, but has found occasional use now and then. That's more than a lot of 5★s get! If you're the kind of player who likes to Kroos2-buff-army (me), Olga is a reasonable addition. Of course though, there's a whole raft of issues, and Olga is definitely still a "bad" unit. We take what we can get these days. In terms of priority, she'll probably be ungraded like the rest of the Instructors, but favor her S2 if you plan to raise her, which has all the features you might actually want to use her for. S1 is just a ST DPS skill so will only be useful for extreme maximalists.
+
+tl;dr Favor S2, but it's likely to be ungraded, or at best C if Platybus talks me into it.
+
+#### Caleido
+
+**5★ · Red Certificate Shop**
+
+{{< operator-portrait id="4169_caledo" name="Caleido" >}}
+
+If I had a nickel for every 5★ Primal Protector Sarkaz in the Red Certificate shop... Caleido brings friendly Frenzy burst to the table (enemy Frenzy was added in IS#7), and it's actually a really interesting mechanic compared to Necrosis/Burn/Corrosion. Caleido brings this a step further with a mixed interaction between friendly and enemy bursts, with considerations for how and when to apply it! She isn't the most powerful 5★ by any means, but she is one of the more interesting ones in recent memory. Frenzy deals a lot of Elemental Damage as a DoT, but grants an ASPD buff, which is a trade-off. Caleido herself then adds an incentive to trigger it on herself due to her Talent, which keeps her alive both against the DoT and the enemy ASPD buffs, although this must be carefully applied! For off-meta players, she's a very interesting unit and a reasonably powerful one, although as expected, none of this matters at all in a meta-context. But I’m very curious how they’ll implement the 6★ Frenzy Operator!
+
+Her main skill is her S2, which will be decently graded (still well under Cairn, however, who remains the queen of 5★ Elemental bursts) since her S1 doesn't especially gel with the intention of her kit. Her S2 has a mildly long cycle, but allows her to inflict self-Frenzy and supercharges her Talent (via increased HP), which is how she mitigates the increased enemy ASPD. Her kit is basically built around it! Meanwhile, her S1 *could* have some value to waifu maximalists and it has some especially strong Mastery gains, but without a self-Frenzy infliction, she's more likely to just die when using it without excessive support (in which case, just use someone else). Maybe worse though, she requires 3 activations to trigger the enemy burst, even at S1M3, which is a high cost on a Defensive Recovery skill. And any benefit of Defensive Recovery vs increased ASPD is also lost due to the burst cooldown.
+
+tl;dr S2 decently graded, likely mid B or possibly low A. Pass on S1 unless waifu.
+
+#### Herdbells
+
+**4★ · Red Certificate Shop**
+
+{{< operator-portrait id="4170_hdbell" name="Herdbells" >}}
+
+Herdbells, aside from finally giving the furries something to look forward to, introduces a new archetype which can basically be described as "Physical Blast Casters". That's not an especially good thing since by modern standards, the range is restrictive and the DPS isn't great. Although I'm sure the 6★ will be absurdly good anyway¹. In any case, Herdbells is a decent enough unit if you're a 4★ niche player, or a furry. The range is still a relatively rare thing at the lower rarities, particularly the 4★s, and while her DPS isn't especially notable, her DPH is quite high which does give her some value to off-meta players. However, that's also all she does aside from some minor Shifting, so she isn't broadly valuable to most people. If you are such a low-rarity player, favor her S2 which does quite a bit more in total. Her S1 could be a consideration due to its in-built Shift at range, but the Auto Activation means it isn't controllable. The Shift also doesn't improve over Mastery, so the extra investment doesn't add a lot either since her S2 is better for damage.
+
+¹ And I'm equally sure the 5★ will be awful.
+
+tl;dr S2 a low-graded niche skill (B or C-tier). S1 ungraded.

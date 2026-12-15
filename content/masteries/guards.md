@@ -536,6 +536,20 @@ Finally, his S1 is not generally worth considering, but may have some value if y
 
 ## 5★ Guards
 
+### Zinogre S Catapult
+
+{{< mastery-table-enhanced id="1049_catap2" rows="S2M3,C-,C|S1M3,None,None" >}}
+
+While Violet Mizutsune Orchid explores a relatively unused niche, her 5★ counterpart is a far weaker showing, illustrating little of the potential behind the Mercenary archetype. DP is an underutilized resource, but it's not free either, and Zinogre S Catapult simply doesn't do enough to justify that drain. She provides only damage, and fairly weak damage at that, and there are many 5★ Guards out there who will do more without the drawback, ultimately meaning few should consider raising her at all. However, if you're one of the few who isn't traumatized by her base version’s 3★ recruit line (it didn't use to be as fast, and took forever to get through on every recruit), she does enough to at least be functional.
+
+If that's you, there's really not a standout skill, and you should probably plan to do both, or pick based on your planned use. Her S2 is the more unique one, with the greater potential to do something unique. Meanwhile, her S1 will probably be the better "daily-driver" type, but it's much less interesting too, with a much lower ceiling since it only offers some fairly minor hit-count utility, which the rarity already has in abundance. For that reason, the grades here give a slight favor to her S2.
+
+Starting with that, the key feature worth noting is that it can be spammed. That's a use that's easy to miss since a lot of her kit revolves around powering up with additional charges (which S2 does as well), but the best use here is actually that you can activate it after only 2 SP, then immediately do the equipment activation for the big burst. Supposing you can spare 15 DP each time at least. That restriction is a daunting one, since skill spam by its nature will drain your DP very fast. Still, there are a handful of places it can be used to great effect, and the rarity doesn't have many units who can do anything similar. For the strength of gains themselves, they're slightly above average. It's a decent DPS gain, but not a crazy one either.
+
+Her S1 meanwhile is only really useful with the extended duration her charges give. The 20 DP cost for a single activation is staggering, and the default duration of only 4 seconds is not worth the effect. However, with a full (or near full) complement of charges, it can output some decent DPS against multiple targets, with a more reasonable, although still relatively short, duration. If you like Catapult enough to regularly use her, this will make for a passable everyday skill, and the transition to Arts damage even resolves DPH issues. However, the cost is still staggering and the DPS is overall nothing special. Again, the gains here are slightly above average but not crazy. They're worthwhile if you actually intend to use her.
+
+{{< last-updated "2026-11-12" >}}
+
 ### Varkáris
 
 {{< mastery-table-enhanced id="4166_varkis" rows="S2M3,C,C" en_link="https://sanitygone.help/en/operators/varkaris/" >}}
