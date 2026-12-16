@@ -8,12 +8,19 @@ Usage:
 Writes four files next to the input (or into --output-dir if given), named
 by swapping the "-raw" suffix for "-ica-markdown", "-ld-markdown",
 "-sg-markdown" (.mdx) and "-reddit-markdown".
+
+Also adds the patch currently on Most Recent (the one the new article replaces,
+by then with its final article links) to the top of data/article_archive.yaml,
+which the Article Archive page renders. Safe to rerun: a patch already in the
+archive, or Most Recent already holding the new patch, is skipped. --no-archive
+turns this off.
 """
 
 from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import csv
 import json
 import re
 import sys
@@ -560,6 +567,109 @@ def build_reddit(article: Article) -> str:
 
 # ── CLI ────────────────────────────────────────────────────────────────
 
+# ── Article archive (data/article_archive.yaml) ──────────────────────────
+
+DEFAULT_MOSTRECENT_MD = REPO_ROOT / "content" / "masteries" / "mostrecent.md"
+DEFAULT_ARCHIVE_YAML = REPO_ROOT / "data" / "article_archive.yaml"
+RELEASE_LOG_CSV = REPO_ROOT / "assets" / "game_img" / "processed" / "release_log.csv"
+
+MOSTRECENT_PATCH_RE = re.compile(r"^## Masteries for (.+?)\s*$", re.M)
+MOSTRECENT_LINKS_RE = re.compile(r"\{\{<\s*article-links\s+(.*?)\s*>\}\}")
+SHORTCODE_ATTR_RE = re.compile(r'(\w+)="([^"]*)"')
+MOSTRECENT_ID_RE = re.compile(r'\{\{<\s*mastery-table-(?:enhanced|is)\s+id="([^"]+)"')
+MOSTRECENT_DATE_RE = re.compile(r"^date\s*=\s*(\d{4}-\d{2})", re.M)
+
+
+def outgoing_patch_month(mostrecent_text: str, notes: list[str]) -> str | None:
+    """EN patch month ("yyyy-mm") of the patch on Most Recent: the most common
+    EN release month of its units in release_log.csv. Falls back to the page's
+    date (its publish date, usually a few days before the patch), with a note."""
+    ids = {f"char_{i}" for i in MOSTRECENT_ID_RE.findall(mostrecent_text)}
+    months: dict[str, int] = {}
+    if RELEASE_LOG_CSV.exists():
+        with RELEASE_LOG_CSV.open(encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row["char_id"] in ids and row.get("en_first_seen"):
+                    month = row["en_first_seen"][:7]
+                    months[month] = months.get(month, 0) + 1
+    if months:
+        return max(months, key=months.get)
+    m = MOSTRECENT_DATE_RE.search(mostrecent_text)
+    if m:
+        notes.append(f"NOTE: no EN release date in release_log.csv for the outgoing units, so the archive entry "
+                     f"uses Most Recent's page date ({m.group(1)}). Check it's the patch month.")
+        return m.group(1)
+    return None
+
+
+def yaml_scalar(value: str) -> str:
+    """`value` as a YAML scalar: plain if it reads back unchanged, else double-quoted."""
+    try:
+        if yaml.safe_load(f"k: {value}") == {"k": value}:
+            return value
+    except yaml.YAMLError:
+        pass
+    return json.dumps(value, ensure_ascii=False)
+
+
+def archive_outgoing_patch(new_patch_name: str, mostrecent_path: Path, archive_path: Path) -> list[str]:
+    """Adds the patch currently on Most Recent (the one this article replaces)
+    to the top of data/article_archive.yaml, with its final article links.
+
+    Skipped, with a note, when Most Recent already holds the new patch (a rerun
+    after pasting) or the patch is already in the archive (matched by title or
+    any link), so running the script again never adds a duplicate. "TBD" links
+    are left out of the entry and reported. Returns the notes to print."""
+    notes: list[str] = []
+    text = mostrecent_path.read_text(encoding="utf-8")
+
+    m = MOSTRECENT_PATCH_RE.search(text)
+    if not m:
+        return [f"WARNING: no '## Masteries for …' heading in {mostrecent_path}; the archive was not updated."]
+    patch = m.group(1)
+    if patch == new_patch_name:
+        return [f"Archive: Most Recent already holds {patch}, so there's nothing to archive."]
+
+    links_m = MOSTRECENT_LINKS_RE.search(text)
+    attrs = dict(SHORTCODE_ATTR_RE.findall(links_m.group(1))) if links_m else {}
+    links, missing = {}, []
+    for key in ("sg", "ld", "reddit"):
+        value = attrs.get(key, "").strip()
+        if value and value.upper() != "TBD":
+            links[key] = value
+        else:
+            missing.append(key)
+
+    entries = yaml.safe_load(archive_path.read_text(encoding="utf-8")) or []
+    for entry in entries:
+        if entry.get("title") == patch or any(entry.get(k) == v for k, v in links.items()):
+            return [f"Archive: {patch} is already in {archive_path.name} (as \"{entry.get('title')}\"); not added again."]
+
+    month = outgoing_patch_month(text, notes)
+    if month is None:
+        return [f"WARNING: couldn't work out a date for {patch}; the archive was not updated."]
+
+    block = [f"- title: {yaml_scalar(patch)}", f'  date: "{month}"']
+    block += [f"  {k}: {v}" for k, v in links.items()]
+    lines = archive_path.read_text(encoding="utf-8").splitlines(keepends=True)
+    first = next((i for i, line in enumerate(lines) if line.startswith("- ")), len(lines))
+    insert = "\n".join(block) + "\n"
+    if first < len(lines):
+        insert += "\n"
+    elif lines and lines[-1].strip():
+        insert = "\n" + insert
+    lines[first:first] = [insert]
+    archive_path.write_text("".join(lines), encoding="utf-8")
+
+    notes.append(f"Archive: added {patch} ({month}) to the top of {archive_path}. "
+                 f"Edit its title there if you want a different label (e.g. a short name in brackets).")
+    if missing:
+        notes.append(f"WARNING: the outgoing patch ({patch}) has no link for {', '.join(missing)} on Most Recent "
+                     f"(missing or TBD), so its archive entry has none either. Add it to {archive_path.name} by hand "
+                     f"if it gets published.")
+    return notes
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("raw_file", type=Path, help="Path to the raw article markdown (e.g. 202607-wang-raw.md)")
@@ -569,6 +679,9 @@ def main() -> None:
     parser.add_argument("--banner-alt", default=None, help="Alt text for the LD banner image (default: first word of the patch name, lowercased)")
     parser.add_argument("--skip-link-check", action="store_true", help="Don't verify the LD output's wiki.gg image links are reachable")
     parser.add_argument("--link-check-timeout", type=float, default=8.0, help="Timeout in seconds per link check request (default: 8.0)")
+    parser.add_argument("--no-archive", action="store_true", help="Don't add the patch currently on Most Recent to data/article_archive.yaml (e.g. for a test run)")
+    parser.add_argument("--mostrecent-md", type=Path, default=DEFAULT_MOSTRECENT_MD, help=argparse.SUPPRESS)
+    parser.add_argument("--archive-yaml", type=Path, default=DEFAULT_ARCHIVE_YAML, help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     raw_text = args.raw_file.read_text(encoding="utf-8")
@@ -597,6 +710,9 @@ def main() -> None:
         out_path = out_dir / filename
         out_path.write_text(content, encoding="utf-8")
         print(f"wrote {out_path}")
+
+    if not args.no_archive:
+        ica_notes += archive_outgoing_patch(article.patch_name, args.mostrecent_md, args.archive_yaml)
 
     for note in ica_notes:
         print(f"\n{note}", file=sys.stderr if note.startswith("WARNING") else sys.stdout)

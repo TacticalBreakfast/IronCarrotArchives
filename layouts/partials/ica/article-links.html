@@ -1,0 +1,21 @@
+{{- /* Row of buttons linking to one patch's article on each site. Context: a dict
+     with any of sg / ld / reddit. A missing or empty one gets no button, and so
+     does the "TBD" placeholder the article builder writes before a link exists.
+     Shared by the article-links shortcode (Most Recent) and article-archive. */ -}}
+{{- $links := dict -}}
+{{- range $key := slice "sg" "ld" "reddit" -}}
+  {{- with index $ $key -}}
+    {{- if ne (upper (trim . " ")) "TBD" }}{{ $links = merge $links (dict $key .) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<div class="article-links-row">
+  {{- with $links.sg }}
+  <a href="{{ . }}" target="_blank" rel="noopener" class="article-link-btn">Sanity;Gone</a>
+  {{- end }}
+  {{- with $links.ld }}
+  <a href="{{ . }}" target="_blank" rel="noopener" class="article-link-btn">Lungmen Dragons</a>
+  {{- end }}
+  {{- with $links.reddit }}
+  <a href="{{ . }}" target="_blank" rel="noopener" class="article-link-btn">Reddit</a>
+  {{- end }}
+</div>

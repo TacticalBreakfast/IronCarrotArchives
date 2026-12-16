@@ -13,7 +13,8 @@ hugo server                 # local dev at :1313
 hugo server -F              # include future-dated pages (see "Future dates" below)
 hugo build --gc --minify    # production-equivalent build; use to verify template changes
 
-# Generate the four publishable variants (ICA / LD / SG / Reddit) of a guide article
+# Generate the four publishable variants (ICA / LD / SG / Reddit) of a guide article;
+# also archives the outgoing patch (see "Article archive"; --no-archive for test runs)
 python3 tools/build_article_variants.py path/to/202607-wang-raw.md
 
 git submodule update --remote assets/game_img   # manual game-asset refresh (normally automatic, see Submodules)
@@ -80,13 +81,22 @@ From the `id` (e.g. `2027_wang`) they resolve, without further parameters:
 | `<id>` | `data/operator_pools.yaml` → `data/pools.yaml` | banner/pool name |
 | `<id>`, skill number | `assets/game_img/charavatars/`, `skills/` | portrait, skill icons |
 
-Missing lookups degrade rather than fail: no `characters.yml` entry means no stars/sub-profession; no `operator_pools.yaml` entry renders "Gacha pool not set (oops)".
+Missing lookups degrade rather than fail: no `characters.yml` entry means no stars/sub-profession, and a sub-profession of `"unknown"` (a new archetype EN has no name for yet, e.g. a unit published before its EN patch) shows no class line — the search index's operator subtitle drops it the same way; no `operator_pools.yaml` entry renders "Gacha pool not set (oops)".
 
 Upcoming CN units go into `operator_pools.yaml` when they enter the lookahead, not at release: `tools/build_lookahead_variant.py` rebuilds every lookahead entry's `**6★ · Pool**` line from it on each run (same lookup as the shortcodes, so the labels match the guide) and warns about any unit missing from it.
 
 Optional parameters exist for the cases the conventions don't cover: `en_link`/`cn_link` (required for alternate forms like Amiya Guard `1001_amiya2` and Amiya Medic `1037_amiya3`, whose auto-generated links would be wrong), `icons` (pipe-separated per-row icon filename overrides, empty segment = default), and `pool`.
 
 See `docs/adding-new-operators.md` for the full operator-addition procedure.
+
+## Article archive (`content/masteries/archive.md`)
+
+Every past patch's article links (SG / LD / Reddit), replacing a hand-maintained Reddit post. The page is just `{{% article-archive %}}` under the maintainer's intro; the entries live in `data/article_archive.yaml`.
+
+- **Newest first, in file order — never re-sort.** `date` is the EN patch *month* (`"yyyy-mm"`, quoted), and some months have two patches, so the order can't be derived from it. The shortcode emits Markdown (`## <year>`, `### <event>`) so both reach the TOC — hence `{{% %}}`.
+- **The current patch is not in it** — it's on `mostrecent.md`. `build_article_variants.py` adds it when the *next* article is built, reading the live `mostrecent.md` (by then with its final links): title from `## Masteries for …`, links from its `article-links`, month from the units' `en_first_seen` in `release_log.csv` (fallback: the page's publish month, with a note). Missing or `TBD` links are left out with a warning. Rerunning never duplicates: it skips when Most Recent already holds the new patch, or the patch is already archived (by title or any link). Short labels like "(MH2)" are added by hand.
+- **`article-links` and the archive share `partials/ica/article-links.html`**, which skips `TBD` values (the builder's placeholder), so a not-yet-published site shows no button rather than a dead one.
+- Menu entry is under Other Content (front matter, `weight = 50`), deliberately not with the guide pages.
 
 ## Search
 

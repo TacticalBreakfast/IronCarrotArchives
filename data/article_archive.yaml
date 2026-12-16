@@ -1,0 +1,162 @@
+# Past Mastery Priority articles, newest first: one entry per patch.
+#
+# The current patch is NOT listed here: it lives in content/masteries/mostrecent.md.
+# When the next patch's article is built, the outgoing patch (with its final
+# article links) is added to the top of this list.
+#
+# date  = month of the EN patch ("yyyy-mm", quoted so YAML keeps it a string).
+#         Older entries were backfilled from EN game data: each event's start in
+#         activity_table.json, cross-checked against the units' EN release in
+#         processed/release_log.csv.
+# sg / ld / reddit = article links; leave out any site the article wasn't posted to.
+
+- title: Thunder in the Azure Dream (MH2)
+  date: "2026-11"
+  sg: https://sanitygone.help/en/guides/mastery-mh2/
+  ld: https://lungmendragons.com/guides/mh2-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1xurcr1/a_mastery_priority_guide_should_you_pull_thunder/
+
+- title: Episode 17 - Critical Phase Transition
+  date: "2026-10"
+  sg: https://sanitygone.help/en/guides/mastery-ep17/
+  ld: https://lungmendragons.com/guides/ep17-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1x4fxm2/a_mastery_priority_guide_should_you_pull_episode/
+
+- title: People, A People
+  date: "2026-09"
+  sg: https://sanitygone.help/en/guides/mastery-people/
+  ld: https://lungmendragons.com/guides/people-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1weq14o/a_mastery_priority_guide_should_you_pull_people_a/
+
+- title: Crossing
+  date: "2026-08"
+  sg: https://sanitygone.help/en/guides/mastery-crossing/
+  ld: https://lungmendragons.com/guides/crossing-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1vmu3ps/a_mastery_priority_guide_should_you_pull_crossing/
+
+- title: First of A Thousand Autumns
+  date: "2026-07"
+  sg: https://sanitygone.help/en/guides/mastery-first/
+  ld: https://lungmendragons.com/guides/first-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1uv86jb/a_mastery_priority_guide_should_you_pull_first_of/
+
+- title: Medjehtiqedti Bound
+  date: "2026-06"
+  sg: https://sanitygone.help/en/guides/mastery-bound/
+  ld: https://lungmendragons.com/guides/mb-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1u9ych8/a_mastery_priority_guide_should_you_pull/
+
+- title: Unrealized Realities
+  date: "2026-05"
+  sg: https://sanitygone.help/en/guides/mastery-unrealized/
+  ld: https://lungmendragons.com/guides/ur-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1tf73ey/a_mastery_priority_guide_should_you_pull/
+
+- title: Retracing Our Steps
+  date: "2026-04"
+  sg: https://sanitygone.help/en/guides/mastery-retracing/
+  ld: https://lungmendragons.com/guides/steps-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1sixuv4/a_mastery_priority_guide_should_you_pull/
+
+- title: Episode 16 - Abnormal Spectrum
+  date: "2026-03"
+  sg: https://sanitygone.help/en/guides/mastery-ch16/
+  ld: https://lungmendragons.com/guides/ep16-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1rwl0ov/a_mastery_priority_guide_should_you_pull_episode/
+
+- title: Somniloquium Serenum (Ave Mujica)
+  date: "2026-02"
+  sg: https://sanitygone.help/en/guides/mastery-avemujica/
+  ld: https://lungmendragons.com/guides/ave-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1qxxhrp/a_mastery_priority_guide_should_you_pull/
+
+- title: Ato
+  date: "2026-01"
+  sg: https://sanitygone.help/en/guides/mastery-ato
+  ld: https://lungmendragons.com/guides/ato-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1qc7r16/a_mastery_priority_guide_should_you_pull_ato/
+
+- title: Fantasy in the Mirage
+  date: "2025-12"
+  ld: https://lungmendragons.com/guides/fantasy-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1phtqmo/a_mastery_priority_guide_should_you_pull_fantasy/
+
+- title: Act or Die
+  date: "2025-11"
+  ld: https://lungmendragons.com/guides/act-or-die-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1otu92k/a_mastery_priority_guide_should_you_pull_act_or/
+
+- title: The Masses' Travels
+  date: "2025-10"
+  ld: https://lungmendragons.com/guides/masses-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1o2j8ro/a_mastery_priority_guide_should_you_pull_the/
+
+- title: Episode 15 - Dissociative Recombination
+  date: "2025-09"
+  ld: https://lungmendragons.com/guides/ep15-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1nfgo4j/a_mastery_priority_guide_should_you_pull_episode/
+
+- title: When Elegies Are Ashes
+  date: "2025-08"
+  ld: https://lungmendragons.com/guides/elegies-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1n040qc/a_mastery_priority_guide_should_you_pull_when/
+
+- title: See You Soon
+  date: "2025-08"
+  ld: https://lungmendragons.com/guides/see-you-soon-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1mikkeh/a_mastery_priority_guide_should_you_pull_see_you/
+
+- title: Such is the Joy of Our Reunion
+  date: "2025-07"
+  ld: https://lungmendragons.com/guides/reunion-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1lzk7k5/a_mastery_priority_guide_should_you_pull_such_is/
+
+- title: Exodus from the Pale Sea
+  date: "2025-06"
+  ld: https://lungmendragons.com/guides/exodus-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1l1ujq2/a_mastery_priority_guide_should_you_pull_exodus/
+
+- title: I Portatori dei Velluti
+  date: "2025-04"
+  ld: https://lungmendragons.com/guides/portatori-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1k4r87z/a_mastery_priority_guide_should_you_pull_i/
+
+- title: Ending a Grand Overture
+  date: "2025-04"
+  ld: https://lungmendragons.com/guides/grand-overture-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1jroeso/a_mastery_priority_guide_should_you_pull_ending_a/
+
+- title: Delicious on Terra
+  date: "2025-03"
+  ld: https://lungmendragons.com/guides/dunmeshi-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1j4hzqh/a_mastery_priority_guide_should_you_pull/
+
+- title: A Kazdelian Rescue
+  date: "2025-02"
+  ld: https://lungmendragons.com/guides/a-kazdelian-rescue-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1ihvny0/a_mastery_priority_guide_should_you_pull_a/
+
+- title: Inudi Harek, Horakhet
+  date: "2025-01"
+  ld: https://lungmendragons.com/guides/inudi-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1i0rl10/a_mastery_priority_guide_should_you_pull/
+
+- title: Path of Life
+  date: "2024-12"
+  ld: https://lungmendragons.com/guides/path-of-life-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1h4tq57/a_mastery_priority_guide_should_you_pull_path_of/
+
+- title: Episode 14 - Absolved Will Be the Seekers
+  date: "2024-10"
+  ld: https://www.lungmendragons.com/guides/episode-14-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1ge082p/a_mastery_priority_guide_should_you_pull_episode/
+
+- title: Babel
+  date: "2024-10"
+  ld: https://www.lungmendragons.com/guides/babel-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1fy5tus/a_mastery_priority_guide_should_you_pull_babel/
+
+- title: Operation Lucent Arrowhead
+  date: "2024-09"
+  ld: https://www.lungmendragons.com/guides/lucent-arrowhead-mastery
+  reddit: https://www.reddit.com/r/arknights/comments/1f74fsv/a_mastery_priority_guide_should_you_pull/

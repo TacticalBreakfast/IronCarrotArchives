@@ -1,0 +1,21 @@
+{{- /* Every past patch's article links, from data/article_archive.yaml, in the
+     file's order (newest first; several patches can share a month, so never
+     re-sort by date). Use as {{% article-archive %}}: it emits Markdown
+     headings — "## <year>" and "### <event>" — so they reach the page's TOC.
+     The current patch isn't in the data file; it's on Most Recent. */ -}}
+{{- $year := "" -}}
+{{- range hugo.Data.article_archive -}}
+  {{- $y := substr .date 0 4 -}}
+  {{- if ne $y $year -}}
+    {{- $year = $y }}
+
+## {{ $y }}
+  {{- end }}
+
+### {{ .title }}
+
+<div class="article-archive-entry">
+<p class="article-archive-date">{{ time.AsTime (printf "%s-01" .date) | time.Format "January 2006" }}</p>
+{{ partial "ica/article-links.html" . }}
+</div>
+{{- end }}

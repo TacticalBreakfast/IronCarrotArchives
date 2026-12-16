@@ -22,7 +22,7 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 **December 15, 2026**
 
-Added the Bolivar Diagnosed units and moved the MH2 units to the main guide. Updated the lookaheads. Also added missing gacha pools for Dur-Nar and Gavial.
+Added the Bolivar Diagnosed units and moved the MH2 units to the main guide. Updated the lookaheads. Also added missing gacha pools for Dur-Nar and Gavial. Added an "Article Archive" listing.
 
 **December 10, 2026**
 
