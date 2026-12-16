@@ -18,7 +18,7 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 ### Full Articles
 
-{{< article-links sg="https://sanitygone.help/en/guides/mastery-bolivar/" ld="https://lungmendragons.com/guides/bolivar-mastery" reddit="TBD" >}}
+{{< article-links sg="https://sanitygone.help/en/guides/mastery-bolivar/" ld="https://lungmendragons.com/guides/bolivar-mastery" reddit="https://www.reddit.com/r/arknights/comments/1ylvma8/a_mastery_priority_guide_should_you_pull_bolivar/" >}}
 
 ### Aphrissa
 
