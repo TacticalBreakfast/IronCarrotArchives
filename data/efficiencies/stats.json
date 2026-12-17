@@ -2,22 +2,22 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/value_rules.yaml and rerun the script instead.",
-  "assets_commit": "255df3d",
+  "assets_commit": "ab57f3f",
   "inputs": {
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "assets/game_img/processed/item_efficiency.json": "4b248e9789e34f31",
    "assets/game_img/excel-cn/item_table.json": "84f8e26250e12141",
    "assets/game_img/excel-cn/building_data.json": "5b855ac5c121e1c0",
-   "assets/game_img/processed/release_log.csv": "85d83a2705013468",
+   "assets/game_img/processed/release_log.csv": "3fc4b32ca9f90da5",
    "tools/build_item_values.py": "ccbaf6a0ee5b50c2",
    "assets/game_img/excel-cn/character_table.json": "ad7c439cb6938c5e",
    "assets/game_img/excel-cn/char_patch_table.json": "850461611b142d06",
    "assets/game_img/excel-cn/skill_table.json": "90c232db674f5bd6",
    "assets/game_img/excel-cn/uniequip_table.json": "b379eb9bcaebfe80",
-   "assets/game_img/excel-en/character_table.json": "0c384268500517a0",
-   "assets/game_img/excel-en/char_patch_table.json": "13ff6b20df840706",
-   "assets/game_img/excel-en/skill_table.json": "e402fb2ff070c3d3",
-   "assets/game_img/excel-en/uniequip_table.json": "9b3341331d2d0152",
+   "assets/game_img/excel-en/character_table.json": "547e8f21f4c21e3d",
+   "assets/game_img/excel-en/char_patch_table.json": "3653b797f60622fb",
+   "assets/game_img/excel-en/skill_table.json": "e8451b2528a00d50",
+   "assets/game_img/excel-en/uniequip_table.json": "97f734fd2f4675f3",
    "assets/game_img/excel-cn/gamedata_const.json": "5f6eaea4e8ce41a5",
    "assets/game_img/excel-cn/special_operator_table.json": "ba02b66b5d8283a6"
   }
@@ -240,7 +240,7 @@
      {
       "id": "char_4229_aphris",
       "skill": 2,
-      "skill_name": "临界瞬爆",
+      "skill_name": "Prompt Criticality",
       "value": 4216.87
      },
      {
@@ -2837,37 +2837,25 @@
     "id": "30165",
     "tier": 5,
     "direct": {
-     "promotion": 12,
-     "mastery": 68,
-     "module": 15,
-     "total": 95
+     "promotion": 8,
+     "mastery": 58,
+     "module": 12,
+     "total": 78
     },
-    "crafted": 95,
-    "sanity": 33562.09
+    "crafted": 78,
+    "sanity": 27556.25
    },
    {
     "id": "30145",
     "tier": 5,
     "direct": {
      "promotion": 8,
-     "mastery": 64,
-     "module": 9,
-     "total": 81
+     "mastery": 58,
+     "module": 7,
+     "total": 73
     },
-    "crafted": 81,
-    "sanity": 24491.27
-   },
-   {
-    "id": "30115",
-    "tier": 5,
-    "direct": {
-     "promotion": 8,
-     "mastery": 66,
-     "module": 15,
-     "total": 89
-    },
-    "crafted": 89,
-    "sanity": 21193.8
+    "crafted": 73,
+    "sanity": 22072.38
    },
    {
     "id": "30155",
@@ -2882,196 +2870,184 @@
     "sanity": 19935.11
    },
    {
+    "id": "30115",
+    "tier": 5,
+    "direct": {
+     "promotion": 8,
+     "mastery": 56,
+     "module": 11,
+     "total": 75
+    },
+    "crafted": 75,
+    "sanity": 17859.94
+   },
+   {
     "id": "31094",
     "tier": 4,
     "direct": {
      "promotion": 10,
-     "mastery": 84,
+     "mastery": 75,
      "module": 12,
-     "total": 106
+     "total": 97
     },
-    "crafted": 296,
-    "sanity": 9310.7
+    "crafted": 253,
+    "sanity": 8520.17
    },
    {
     "id": "30044",
     "tier": 4,
     "direct": {
      "promotion": 7,
-     "mastery": 62,
+     "mastery": 58,
      "module": 8,
-     "total": 77
+     "total": 73
     },
-    "crafted": 166,
-    "sanity": 8405.77
+    "crafted": 148,
+    "sanity": 7969.1
    },
    {
     "id": "31074",
     "tier": 4,
     "direct": {
      "promotion": 9,
-     "mastery": 75,
+     "mastery": 67,
      "module": 7,
-     "total": 91
+     "total": 83
     },
-    "crafted": 186,
-    "sanity": 8285.59
+    "crafted": 161,
+    "sanity": 7557.18
    },
    {
     "id": "31104",
     "tier": 4,
     "direct": {
-     "promotion": 11,
-     "mastery": 67,
+     "promotion": 9,
+     "mastery": 63,
      "module": 9,
-     "total": 87
+     "total": 81
     },
-    "crafted": 87,
-    "sanity": 7904.75
-   },
-   {
-    "id": "30014",
-    "tier": 4,
-    "direct": {
-     "promotion": 19,
-     "mastery": 86,
-     "module": 8,
-     "total": 113
-    },
-    "crafted": 202,
-    "sanity": 7385.43
+    "crafted": 81,
+    "sanity": 7359.6
    },
    {
     "id": "31064",
     "tier": 4,
     "direct": {
      "promotion": 6,
-     "mastery": 71,
+     "mastery": 67,
      "module": 7,
-     "total": 84
+     "total": 80
     },
-    "crafted": 154,
-    "sanity": 7046.26
+    "crafted": 150,
+    "sanity": 6710.72
    },
    {
-    "id": "31084",
+    "id": "30014",
     "tier": 4,
     "direct": {
-     "promotion": 7,
-     "mastery": 53,
-     "module": 9,
-     "total": 69
+     "promotion": 19,
+     "mastery": 69,
+     "module": 8,
+     "total": 96
     },
-    "crafted": 164,
-    "sanity": 6888.39
+    "crafted": 171,
+    "sanity": 6274.35
    },
    {
     "id": "31034",
     "tier": 4,
     "direct": {
      "promotion": 2,
-     "mastery": 58,
+     "mastery": 53,
      "module": 5,
-     "total": 65
+     "total": 60
     },
-    "crafted": 146,
-    "sanity": 5967.08
+    "crafted": 133,
+    "sanity": 5508.07
    },
    {
     "id": "31114",
     "tier": 4,
     "direct": {
      "promotion": 9,
-     "mastery": 37,
+     "mastery": 34,
      "module": 9,
-     "total": 55
+     "total": 52
     },
-    "crafted": 55,
-    "sanity": 5595.14
+    "crafted": 52,
+    "sanity": 5289.95
    },
    {
-    "id": "31044",
+    "id": "31084",
     "tier": 4,
     "direct": {
-     "promotion": 7,
-     "mastery": 45,
-     "module": 7,
-     "total": 59
+     "promotion": 0,
+     "mastery": 43,
+     "module": 9,
+     "total": 52
     },
-    "crafted": 199,
-    "sanity": 4989.46
+    "crafted": 130,
+    "sanity": 5191.25
    },
    {
     "id": "31014",
     "tier": 4,
     "direct": {
      "promotion": 9,
-     "mastery": 39,
+     "mastery": 36,
      "module": 12,
-     "total": 60
+     "total": 57
     },
-    "crafted": 222,
-    "sanity": 4842.16
+    "crafted": 203,
+    "sanity": 4600.05
+   },
+   {
+    "id": "31044",
+    "tier": 4,
+    "direct": {
+     "promotion": 7,
+     "mastery": 37,
+     "module": 7,
+     "total": 51
+    },
+    "crafted": 191,
+    "sanity": 4312.92
    },
    {
     "id": "30054",
     "tier": 4,
     "direct": {
      "promotion": 2,
-     "mastery": 47,
+     "mastery": 46,
      "module": 3,
-     "total": 52
+     "total": 51
     },
-    "crafted": 141,
-    "sanity": 3997.73
+    "crafted": 126,
+    "sanity": 3920.85
    },
    {
     "id": "31024",
     "tier": 4,
     "direct": {
      "promotion": 10,
-     "mastery": 47,
+     "mastery": 43,
      "module": 4,
-     "total": 61
+     "total": 57
     },
-    "crafted": 142,
-    "sanity": 3807.93
+    "crafted": 130,
+    "sanity": 3558.23
    },
    {
     "id": "31054",
     "tier": 4,
     "direct": {
      "promotion": 8,
-     "mastery": 45,
+     "mastery": 38,
      "module": 8,
-     "total": 61
+     "total": 54
     },
-    "crafted": 131,
-    "sanity": 2747.42
-   },
-   {
-    "id": "30043",
-    "tier": 3,
-    "direct": {
-     "promotion": 13,
-     "mastery": 20,
-     "module": 0,
-     "total": 33
-    },
-    "crafted": 587,
-    "sanity": 890.34
-   },
-   {
-    "id": "31073",
-    "tier": 3,
-    "direct": {
-     "promotion": 13,
-     "mastery": 13,
-     "module": 0,
-     "total": 26
-    },
-    "crafted": 376,
-    "sanity": 856.44
+    "crafted": 124,
+    "sanity": 2432.14
    },
    {
     "id": "31013",
@@ -3082,8 +3058,32 @@
      "module": 0,
      "total": 26
     },
-    "crafted": 593,
+    "crafted": 553,
     "sanity": 788.66
+   },
+   {
+    "id": "31073",
+    "tier": 3,
+    "direct": {
+     "promotion": 13,
+     "mastery": 10,
+     "module": 0,
+     "total": 23
+    },
+    "crafted": 314,
+    "sanity": 757.62
+   },
+   {
+    "id": "30043",
+    "tier": 3,
+    "direct": {
+     "promotion": 13,
+     "mastery": 14,
+     "module": 0,
+     "total": 27
+    },
+    "crafted": 526,
+    "sanity": 728.46
    },
    {
     "id": "31023",
@@ -3094,7 +3094,7 @@
      "module": 0,
      "total": 27
     },
-    "crafted": 537,
+    "crafted": 493,
     "sanity": 726.37
    },
    {
@@ -3106,7 +3106,7 @@
      "module": 0,
      "total": 19
     },
-    "crafted": 382,
+    "crafted": 349,
     "sanity": 693.8
    },
    {
@@ -3118,7 +3118,7 @@
      "module": 0,
      "total": 31
     },
-    "crafted": 569,
+    "crafted": 501,
     "sanity": 688.29
    },
    {
@@ -3130,20 +3130,8 @@
      "module": 0,
      "total": 18
     },
-    "crafted": 478,
+    "crafted": 401,
     "sanity": 668.48
-   },
-   {
-    "id": "31053",
-    "tier": 3,
-    "direct": {
-     "promotion": 11,
-     "mastery": 11,
-     "module": 0,
-     "total": 22
-    },
-    "crafted": 352,
-    "sanity": 585.94
    },
    {
     "id": "30013",
@@ -3154,7 +3142,7 @@
      "module": 0,
      "total": 34
     },
-    "crafted": 1028,
+    "crafted": 879,
     "sanity": 585.41
    },
    {
@@ -3166,7 +3154,7 @@
      "module": 0,
      "total": 16
     },
-    "crafted": 334,
+    "crafted": 296,
     "sanity": 532.27
    },
    {
@@ -3178,7 +3166,7 @@
      "module": 0,
      "total": 16
     },
-    "crafted": 71,
+    "crafted": 68,
     "sanity": 530.54
    },
    {
@@ -3190,7 +3178,7 @@
      "module": 0,
      "total": 16
     },
-    "crafted": 369,
+    "crafted": 357,
     "sanity": 497.82
    },
    {
@@ -3198,24 +3186,36 @@
     "tier": 3,
     "direct": {
      "promotion": 0,
-     "mastery": 16,
+     "mastery": 13,
      "module": 0,
-     "total": 16
+     "total": 13
     },
-    "crafted": 385,
-    "sanity": 441.73
+    "crafted": 346,
+    "sanity": 358.91
+   },
+   {
+    "id": "31053",
+    "tier": 3,
+    "direct": {
+     "promotion": 0,
+     "mastery": 11,
+     "module": 0,
+     "total": 11
+    },
+    "crafted": 326,
+    "sanity": 292.97
    },
    {
     "id": "31033",
     "tier": 3,
     "direct": {
      "promotion": 0,
-     "mastery": 17,
+     "mastery": 14,
      "module": 0,
-     "total": 17
+     "total": 14
     },
-    "crafted": 440,
-    "sanity": 323.67
+    "crafted": 404,
+    "sanity": 266.55
    },
    {
     "id": "31093",
@@ -3226,7 +3226,7 @@
      "module": 0,
      "total": 8
     },
-    "crafted": 391,
+    "crafted": 342,
     "sanity": 249.57
    },
    {
@@ -3238,7 +3238,7 @@
      "module": 0,
      "total": 6
     },
-    "crafted": 148,
+    "crafted": 139,
     "sanity": 213.41
    },
    {
@@ -3250,20 +3250,8 @@
      "module": 0,
      "total": 7
     },
-    "crafted": 598,
+    "crafted": 536,
     "sanity": 161.11
-   },
-   {
-    "id": "30083",
-    "tier": 3,
-    "direct": {
-     "promotion": 14,
-     "mastery": 9,
-     "module": 0,
-     "total": 23
-    },
-    "crafted": 164,
-    "sanity": 49.68
    },
    {
     "id": "30073",
@@ -3278,6 +3266,18 @@
     "sanity": 41.4
    },
    {
+    "id": "30083",
+    "tier": 3,
+    "direct": {
+     "promotion": 14,
+     "mastery": 2,
+     "module": 0,
+     "total": 16
+    },
+    "crafted": 142,
+    "sanity": 34.56
+   },
+   {
     "id": "30093",
     "tier": 3,
     "direct": {
@@ -3286,7 +3286,7 @@
      "module": 0,
      "total": 4
     },
-    "crafted": 146,
+    "crafted": 134,
     "sanity": 10.08
    },
    {
@@ -3298,7 +3298,7 @@
      "module": 0,
      "total": 3
     },
-    "crafted": 134,
+    "crafted": 127,
     "sanity": 8.64
    },
    {
@@ -3420,10 +3420,8 @@
   "char_4217_makoto",
   "char_4218_aigis",
   "char_4219_yukari",
-  "char_4229_aphris",
   "char_4231_clemnt",
   "char_4232_hbound",
-  "char_4234_pedro",
   "char_4235_thumpy",
   "char_4236_tmslot",
   "char_4237_jcinta",
