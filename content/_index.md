@@ -16,6 +16,8 @@ Tier List Update - [Bolivar Diagnosed](https://docs.google.com/spreadsheets/d/1E
 
 Updated - [Sanity Efficiency Guide](guides/efficiency) - New and updated efficiency guide. Replaces the old Sheets version.
 
+Updated - [Future Farming Stages](guides/farming-stages) are now available.
+
 New Guide - [Paid 6★ Selector Recommendations](guides/selector/)
 
 Blog Post - [Yostar Sucks at Scheduling](posts/yostarscheduling)
