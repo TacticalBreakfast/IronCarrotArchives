@@ -1,0 +1,65 @@
+{{- /*
+  efficiency-farming — the farm stages of current and upcoming events, in CN
+  order, with the key above them (data/efficiencies/farming_stages.json, from
+  tools/build_farming_stages.py).
+  Usage: {{< efficiency-farming >}}
+
+  An event is shown until its EN run ends, decided here at build time and
+  again in the reader's browser (assets/js/efficiency.js, "Farming stages"),
+  since the site isn't rebuilt the moment an event ends.
+
+  After the name: how long the event runs (`days`, from the generator).
+
+  Materials in the infinite shop (value_rules.yaml → infinite_shop) get a red
+  border. Chapters (`all`) show "ALL" instead of stages.
+
+  Images are optional: a missing one leaves the name, with a build warning.
+    items/<icon>      material icons
+    event_art/<art>   side stories: the story archive's collage (~420x500). Its
+                      main picture is always in the same place, so a fixed
+                      356x115 strip of it is cut out. Chapters: the home
+                      banner (~467x239), cut above its "now open" text.
+*/ -}}
+{{- $D := hugo.Data.efficiencies.farming_stages -}}
+{{- $now := now -}}
+<ul class="eff-legend eff-farm-key">
+<li><span class="eff-key__swatch eff-farm-swatch"></span> Red = Do not farm. These materials are available in the infinite shop.</li>
+</ul>
+<div class="eff-farm not-prose">
+{{- range $e := $D.events -}}
+  {{- if not (and $e.en_end ((time.AsTime $e.en_end).Before $now)) }}
+<section class="eff-farm__event" aria-label="{{ $e.name }}"{{ with $e.en_end }} data-farm-end="{{ . }}"{{ end }}>
+<div class="eff-farm__banner">
+    {{- with resources.Get (printf "game_img/event_art/%s" $e.art) -}}
+      {{- $strip := "" -}}
+      {{- if $e.all -}}
+        {{- $strip = (.Crop "440x132 TopLeft").Crop "418x132 Right webp" -}}
+      {{- else -}}
+        {{- $strip = (.Crop "386x258 TopLeft").Crop "356x115 BottomRight webp" -}}
+      {{- end -}}
+      <img class="eff-farm__art nozoom" src="{{ $strip.RelPermalink }}" width="{{ $strip.Width }}" height="{{ $strip.Height }}" alt="" loading="lazy" decoding="async">
+    {{- else -}}
+      {{- warnf "efficiency-farming: no picture assets/game_img/event_art/%s for %s" $e.art $e.name -}}
+    {{- end -}}
+    <span class="eff-farm__name">{{ $e.name }} - {{ int $e.days }}&nbsp;Days</span></div>
+    {{- if $e.all }}
+<div class="eff-farm__all">ALL</div>
+    {{- else }}
+<ul class="eff-farm__stages">
+      {{- range $e.stages -}}
+        {{- $item := index $D.items .item }}
+<li class="eff-farm__stage{{ if $item.infinite_shop }} eff-farm__stage--shop{{ end }}"><span class="eff-farm__code">{{ .code }}</span><span class="eff-farm__icon">
+        {{- with resources.Get (printf "game_img/items/%s" $item.icon) -}}
+          {{- $i := .Fit "128x128 webp" -}}
+          <img class="nozoom" src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="" loading="lazy" decoding="async">
+        {{- else -}}
+          {{- warnf "efficiency-farming: no icon assets/game_img/items/%s for %s" $item.icon $item.name -}}
+        {{- end -}}
+        </span><span class="eff-farm__item">{{ $item.name }}{{ if $item.infinite_shop }}<span class="sr-only"> (infinite shop, do not farm)</span>{{ end }}</span></li>
+      {{- end }}
+</ul>
+    {{- end }}
+</section>
+  {{- end -}}
+{{- end }}
+</div>

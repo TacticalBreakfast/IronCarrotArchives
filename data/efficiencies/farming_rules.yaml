@@ -1,0 +1,33 @@
+# Hand-edited exceptions for the farming stages page. The rest is automatic:
+# tools/build_farming_stages.py finds each CN side story's farm stages (the
+# ones that regularly drop a Tier 3 material) in the game data. Edit this file,
+# then rerun tools/build_item_values.py; never hand-edit the generated JSON.
+#
+# Which materials get the red border is not set here: it's the infinite_shop
+# list in value_rules.yaml. EN event names are in data/event_names.yaml.
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Events to leave out, by activity type (`type` in activity_table.json). Every
+# event of the type is skipped, future ones and reruns included.
+# ─────────────────────────────────────────────────────────────────────────────
+exclude_types:
+  - MINISTORY        # vignettes: they drop Tier 3 materials, but at poor rates
+  - TYPE_ACT24SIDE   # Monster Hunter collabs: stages drop hunting parts instead
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Single events to leave out, by event id. Example:
+#   - act99side      # why
+# ─────────────────────────────────────────────────────────────────────────────
+exclude: []
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Stages to show instead of the detected ones, by event id, for an event the
+# game data describes misleadingly. `all: true` shows the "ALL" indicator that
+# main story chapters get. Examples:
+#   act99side:
+#     stages:
+#       - {code: XX-6, item: "30013"}    # item id, as in value_rules.yaml
+#   act98side:
+#     all: true
+# ─────────────────────────────────────────────────────────────────────────────
+overrides: {}

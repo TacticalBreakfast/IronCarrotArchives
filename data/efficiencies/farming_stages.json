@@ -1,0 +1,575 @@
+{
+ "_generated": {
+  "by": "tools/build_item_values.py",
+  "note": "Generated file -- edit data/efficiencies/farming_rules.yaml and rerun tools/build_item_values.py.",
+  "assets_commit": "1434fd8",
+  "inputs": {
+   "data/efficiencies/farming_rules.yaml": "3c839e43ec2cfbad",
+   "data/efficiencies/value_rules.yaml": "fdface95258ab978",
+   "data/event_names.yaml": "cf8f3654e4c64d49",
+   "tools/event_names.py": "6eb0c5d711e50c7b",
+   "assets/game_img/excel-cn/activity_table.json": "aa4ee344623b85e6",
+   "assets/game_img/excel-cn/stage_table.json": "4d9db50e64173c06",
+   "assets/game_img/excel-cn/item_table.json": "1ac04a85baa4c36c",
+   "assets/game_img/excel-en/activity_table.json": "ec86ab927469c290",
+   "assets/game_img/excel-en/stage_table.json": "424cb067d9743112",
+   "assets/game_img/excel-en/item_table.json": "d538b9b32c517938",
+   "tools/build_farming_stages.py": "ad5389e98f8efc21"
+  }
+ },
+ "events": [
+  {
+   "id": "act47side",
+   "name": "Unrealized Realities",
+   "name_source": "en",
+   "cn_name": "未许之地",
+   "cn_start": "2025-12-05T07:00:00+08:00",
+   "en_start": "2026-05-21T15:00:00Z",
+   "en_end": "2026-06-04T10:59:59Z",
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act47side.png",
+   "stages": [
+    {
+     "code": "UR-6",
+     "item": "30033"
+    },
+    {
+     "code": "UR-7",
+     "item": "31023"
+    },
+    {
+     "code": "UR-8",
+     "item": "31033"
+    }
+   ]
+  },
+  {
+   "id": "act39sre",
+   "name": "Exodus from the Pale Sea - Rerun",
+   "name_source": "en",
+   "cn_name": "出苍白海·复刻",
+   "cn_start": "2025-12-19T04:00:00+08:00",
+   "en_start": "2026-06-05T11:00:00Z",
+   "en_end": "2026-06-15T10:59:59Z",
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act39side.png",
+   "stages": [
+    {
+     "code": "EP-6",
+     "item": "30023"
+    },
+    {
+     "code": "EP-7",
+     "item": "30053"
+    },
+    {
+     "code": "EP-8",
+     "item": "30093"
+    }
+   ]
+  },
+  {
+   "id": "act48side",
+   "name": "Medjehtiqedti Bound",
+   "name_source": "en",
+   "cn_name": "雅赛努斯复仇记",
+   "cn_start": "2026-01-09T07:00:00+08:00",
+   "en_start": "2026-06-22T12:00:00Z",
+   "en_end": "2026-07-06T10:59:59Z",
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act48side.png",
+   "stages": [
+    {
+     "code": "ME-6",
+     "item": "30013"
+    },
+    {
+     "code": "ME-7",
+     "item": "30043"
+    },
+    {
+     "code": "ME-8",
+     "item": "31093"
+    }
+   ]
+  },
+  {
+   "id": "act40sre",
+   "name": "Such is the Joy of Our Reunion - Rerun",
+   "name_source": "en",
+   "cn_name": "相见欢·复刻",
+   "cn_start": "2026-01-27T04:00:00+08:00",
+   "en_start": "2026-07-06T15:00:00Z",
+   "en_end": "2026-07-16T10:59:59Z",
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act40side.png",
+   "stages": [
+    {
+     "code": "OR-7",
+     "item": "30063"
+    },
+    {
+     "code": "OR-8",
+     "item": "31023"
+    },
+    {
+     "code": "OR-9",
+     "item": "31063"
+    }
+   ]
+  },
+  {
+   "id": "act49side",
+   "name": "First of A Thousand Autumns",
+   "name_source": "en",
+   "cn_name": "辞岁行",
+   "cn_start": "2026-02-10T07:00:00+08:00",
+   "en_start": "2026-07-16T15:00:00Z",
+   "en_end": "2026-08-06T10:59:59Z",
+   "days": 21,
+   "all": false,
+   "art": "storyentrypic_act49side.png",
+   "stages": [
+    {
+     "code": "TA-7",
+     "item": "31013"
+    },
+    {
+     "code": "TA-8",
+     "item": "31073"
+    },
+    {
+     "code": "TA-9",
+     "item": "31083"
+    }
+   ]
+  },
+  {
+   "id": "act41sre",
+   "name": "When Elegies Are Ashes - Rerun",
+   "name_source": "en",
+   "cn_name": "挽歌燃烧殆尽·复刻",
+   "cn_start": "2026-03-27T16:00:00+08:00",
+   "en_start": "2026-08-27T11:00:00Z",
+   "en_end": "2026-09-06T10:59:59Z",
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act41side.png",
+   "stages": [
+    {
+     "code": "EA-6",
+     "item": "30093"
+    },
+    {
+     "code": "EA-7",
+     "item": "31043"
+    },
+    {
+     "code": "EA-8",
+     "item": "31073"
+    }
+   ]
+  },
+  {
+   "id": "act51side",
+   "name": "People, A People",
+   "name_source": "en",
+   "cn_name": "人们，我们",
+   "cn_start": "2026-04-07T07:00:00+08:00",
+   "en_start": "2026-09-16T15:00:00Z",
+   "en_end": "2026-09-30T10:59:59Z",
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act51side.png",
+   "stages": [
+    {
+     "code": "PA-6",
+     "item": "30023"
+    },
+    {
+     "code": "PA-7",
+     "item": "30053"
+    },
+    {
+     "code": "PA-8",
+     "item": "31033"
+    }
+   ]
+  },
+  {
+   "id": "act4mainss",
+   "name": "Critical Phase Transition",
+   "name_source": "en",
+   "cn_name": "相变临界",
+   "cn_start": "2026-05-01T07:00:00+08:00",
+   "en_start": "2026-10-14T12:00:00Z",
+   "en_end": "2026-10-28T10:59:59Z",
+   "days": 14,
+   "all": true,
+   "art": "act4mainss_zone1.png",
+   "stages": []
+  },
+  {
+   "id": "act42sre",
+   "name": "The Masses' Travels - Rerun",
+   "name_source": "en",
+   "cn_name": "众生行记·复刻",
+   "cn_start": "2026-05-22T16:00:00+08:00",
+   "en_start": "2026-11-05T15:00:00Z",
+   "en_end": "2026-11-15T10:59:59Z",
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act42side.png",
+   "stages": [
+    {
+     "code": "MT-8",
+     "item": "30053"
+    },
+    {
+     "code": "MT-9",
+     "item": "30093"
+    },
+    {
+     "code": "MT-10",
+     "item": "31053"
+    }
+   ]
+  },
+  {
+   "id": "act43sre",
+   "name": "Act or Die - Rerun",
+   "name_source": "en",
+   "cn_name": "红丝绒·复刻",
+   "cn_start": "2026-07-20T04:00:00+08:00",
+   "en_start": "2026-12-26T11:00:00Z",
+   "en_end": "2027-01-05T10:59:59Z",
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act43side.png",
+   "stages": [
+    {
+     "code": "AD-6",
+     "item": "30063"
+    },
+    {
+     "code": "AD-7",
+     "item": "30033"
+    },
+    {
+     "code": "AD-8",
+     "item": "31023"
+    }
+   ]
+  },
+  {
+   "id": "act53side",
+   "name": "Till the Lands Become an Orange",
+   "name_source": "yaml",
+   "cn_name": "直到大地变成一颗酸橙",
+   "cn_start": "2026-08-01T07:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 21,
+   "all": false,
+   "art": "storyentrypic_act53side.png",
+   "stages": [
+    {
+     "code": "TO-7",
+     "item": "30023"
+    },
+    {
+     "code": "TO-8",
+     "item": "31013"
+    },
+    {
+     "code": "TO-9",
+     "item": "31033"
+    }
+   ]
+  },
+  {
+   "id": "act44sre",
+   "name": "Ato - Rerun",
+   "name_source": "rerun",
+   "cn_name": "墟·复刻",
+   "cn_start": "2026-08-22T04:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act44side.png",
+   "stages": [
+    {
+     "code": "AT-6",
+     "item": "30013"
+    },
+    {
+     "code": "AT-7",
+     "item": "30053"
+    },
+    {
+     "code": "AT-8",
+     "item": "31093"
+    }
+   ]
+  },
+  {
+   "id": "act54side",
+   "name": "Sur le lac lune vivante",
+   "name_source": "yaml",
+   "cn_name": "月行水上",
+   "cn_start": "2026-09-04T07:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act54side.png",
+   "stages": [
+    {
+     "code": "SR-6",
+     "item": "31073"
+    },
+    {
+     "code": "SR-7",
+     "item": "31053"
+    },
+    {
+     "code": "SR-8",
+     "item": "30043"
+    }
+   ]
+  },
+  {
+   "id": "act52side",
+   "name": "Yet Another Wave",
+   "name_source": "yaml",
+   "cn_name": "昨日海",
+   "cn_start": "2026-10-09T07:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act52side.png",
+   "stages": [
+    {
+     "code": "YW-6",
+     "item": "30063"
+    },
+    {
+     "code": "YW-7",
+     "item": "31063"
+    },
+    {
+     "code": "YW-8",
+     "item": "31103"
+    }
+   ]
+  },
+  {
+   "id": "act55side",
+   "name": "Vremva, v Put'!",
+   "name_source": "yaml",
+   "cn_name": "时间啊，向前！",
+   "cn_start": "2026-11-01T07:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 21,
+   "all": false,
+   "art": "storyentrypic_act55side.png",
+   "stages": [
+    {
+     "code": "TL-7",
+     "item": "31043"
+    },
+    {
+     "code": "TL-8",
+     "item": "31083"
+    },
+    {
+     "code": "TL-9",
+     "item": "31113"
+    }
+   ]
+  },
+  {
+   "id": "act46sre",
+   "name": "Retracing Our Steps - Rerun",
+   "name_source": "rerun",
+   "cn_name": "雪山降临1101",
+   "cn_start": "2026-11-22T04:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act46side.png",
+   "stages": [
+    {
+     "code": "OS-7",
+     "item": "30023"
+    },
+    {
+     "code": "OS-8",
+     "item": "30103"
+    },
+    {
+     "code": "OS-9",
+     "item": "31053"
+    }
+   ]
+  },
+  {
+   "id": "act56side",
+   "name": "Stars Don't Sleep",
+   "name_source": "yaml",
+   "cn_name": "星星不愿入睡",
+   "cn_start": "2026-12-02T07:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 14,
+   "all": false,
+   "art": "storyentrypic_act56side.png",
+   "stages": [
+    {
+     "code": "DS-6",
+     "item": "30053"
+    },
+    {
+     "code": "DS-7",
+     "item": "31013"
+    },
+    {
+     "code": "DS-8",
+     "item": "31093"
+    }
+   ]
+  },
+  {
+   "id": "act47sre",
+   "name": "Unrealized Realities - Rerun",
+   "name_source": "rerun",
+   "cn_name": "未许之地·复刻",
+   "cn_start": "2026-12-16T04:00:00+08:00",
+   "en_start": null,
+   "en_end": null,
+   "days": 10,
+   "all": false,
+   "art": "storyentrypic_act47side.png",
+   "stages": [
+    {
+     "code": "UR-6",
+     "item": "30033"
+    },
+    {
+     "code": "UR-7",
+     "item": "31023"
+    },
+    {
+     "code": "UR-8",
+     "item": "31033"
+    }
+   ]
+  }
+ ],
+ "items": {
+  "30013": {
+   "name": "Orirock Cluster",
+   "icon": "mtl_sl_g3.png",
+   "infinite_shop": false
+  },
+  "30023": {
+   "name": "Sugar Pack",
+   "icon": "mtl_sl_strg3.png",
+   "infinite_shop": false
+  },
+  "30033": {
+   "name": "Polyester Pack",
+   "icon": "mtl_sl_rush3.png",
+   "infinite_shop": false
+  },
+  "30043": {
+   "name": "Oriron Cluster",
+   "icon": "mtl_sl_iron3.png",
+   "infinite_shop": false
+  },
+  "30053": {
+   "name": "Aketon",
+   "icon": "mtl_sl_ketone3.png",
+   "infinite_shop": false
+  },
+  "30063": {
+   "name": "Integrated Device",
+   "icon": "mtl_sl_boss3.png",
+   "infinite_shop": false
+  },
+  "30093": {
+   "name": "Grindstone",
+   "icon": "mtl_sl_pg1.png",
+   "infinite_shop": true
+  },
+  "30103": {
+   "name": "RMA70-12",
+   "icon": "mtl_sl_rma7012.png",
+   "infinite_shop": true
+  },
+  "31013": {
+   "name": "Coagulating Gel",
+   "icon": "mtl_sl_pgel3.png",
+   "infinite_shop": false
+  },
+  "31023": {
+   "name": "Incandescent Alloy",
+   "icon": "mtl_sl_iam3.png",
+   "infinite_shop": false
+  },
+  "31033": {
+   "name": "Crystalline Component",
+   "icon": "mtl_sl_oc3.png",
+   "infinite_shop": false
+  },
+  "31043": {
+   "name": "Semi-Synthetic Solvent",
+   "icon": "mtl_sl_ss.png",
+   "infinite_shop": false
+  },
+  "31053": {
+   "name": "Compound Cutting Fluid",
+   "icon": "mtl_sl_ccf.png",
+   "infinite_shop": false
+  },
+  "31063": {
+   "name": "Transmuted Salt",
+   "icon": "mtl_sl_zy.png",
+   "infinite_shop": false
+  },
+  "31073": {
+   "name": "Fuscous Fiber",
+   "icon": "mtl_sl_xw.png",
+   "infinite_shop": false
+  },
+  "31083": {
+   "name": "Aggregate Cyclicene",
+   "icon": "mtl_sl_ht.png",
+   "infinite_shop": false
+  },
+  "31093": {
+   "name": "Coagulative Nodule",
+   "icon": "mtl_sl_jh.png",
+   "infinite_shop": false
+  },
+  "31103": {
+   "name": "Liquefied High-Energy Gas",
+   "icon": "mtl_sl_yht.png",
+   "infinite_shop": false
+  },
+  "31113": {
+   "name": "Electrode Unit",
+   "icon": "mtl_sl_dj.png",
+   "infinite_shop": false
+  }
+ },
+ "attention": []
+}

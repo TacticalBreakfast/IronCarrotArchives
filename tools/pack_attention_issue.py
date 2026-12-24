@@ -28,7 +28,7 @@ Entries are compared with any leading count dropped ("3 upcoming pack(s) ..."
 and "4 upcoming pack(s) ..." are the same entry), so a count changing alone
 doesn't send an email.
 
-Fixed entries (overrides, event_names, ...) drop out on their own, and the
+Fixed entries (overrides, event_names.yaml, ...) drop out on their own, and the
 issue closes itself once the list is empty.
 
   python3 tools/pack_attention_issue.py            # sync the issue

@@ -10,6 +10,9 @@
   data/efficiencies/pack_values.json      shop pack valuations -- built last by
                                           tools/build_pack_values.py (see its
                                           docstring), from data/efficiencies/packs.yaml
+  data/efficiencies/farming_stages.json   side stories' farm stages -- built by
+                                          tools/build_farming_stages.py (see its
+                                          docstring)
 
 Inputs:
   data/efficiencies/value_rules.yaml               hand-edited rules (eras, packs)
@@ -947,11 +950,13 @@ def main() -> None:
     # Shop packs last: they're valued with the packs profile just written.
     import build_pack_values
     pack_lines = build_pack_values.build(args.force)
+    import build_farming_stages
+    farming_lines = build_farming_stages.build(args.force)
 
-    if args.summary and (lines is not None or pack_lines is not None):
-        body = (lines or []) + (pack_lines or [])
-        if lines is None and not pack_lines:
-            body = ["Regenerated shop packs; no changes worth listing (provenance only)."]
+    if args.summary and any(part is not None for part in (lines, pack_lines, farming_lines)):
+        body = (lines or []) + (pack_lines or []) + (farming_lines or [])
+        if not body:
+            body = ["Regenerated shop packs / farming stages; no changes worth listing (provenance only)."]
         args.summary.write_text("Regenerate efficiency data\n\n" + "\n".join(body) + "\n", encoding="utf-8")
         print("\n".join(body))
 

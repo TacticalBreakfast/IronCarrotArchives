@@ -104,26 +104,6 @@ event_dates:
   act7fun: 2027-04-01
 
 # ─────────────────────────────────────────────────────────────────────────────
-# EN event names, by CN event id, for events EN game data doesn't have yet (the
-# EN name is usually announced before the update that adds it). Once EN data
-# has the event, its name wins and the line can be deleted.
-# ─────────────────────────────────────────────────────────────────────────────
-event_names:
-  act50side: Thunder in the Azure Dream             # 泡影苍霆
-  act24sre: A Flurry to the Flame Rerun             # 落叶逐火·复刻
-  crisis_v2_season_5_1: CCBP#5 - Obliteration       # 涤墨作战
-  act21mini: Bolívar Diagnosed                      # 丛林症结
-  act53side: Till the Lands Become an Orange        # 直到大地变成一颗酸橙
-  act54side: Sur le lac lune vivante                # 月行水上
-  act3break: "Vector Breakthrough #3"               # 矢量突破#3 拟生态
-  act52side: Yet Another Wave                       # 昨日海
-  act9switch: My Little Pony Collab
-  act7fun: April Fools
-  act55side: Vremva, v Put'!
-  act3autochess: "Stronghold Protocol: Regulation"
-  act56side: "Stars Don't Sleep"
-
-# ─────────────────────────────────────────────────────────────────────────────
 # The order packs are listed in within an event: by group, then price, high to
 # low. The generator puts each pack in a group from its contents, ignoring
 # Originite Prime, LMD and cosmetics:

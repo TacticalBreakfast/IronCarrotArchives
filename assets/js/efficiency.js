@@ -7,7 +7,7 @@
  * (one JSON file, URL in data-eff-src) and rewrites the cells that carry
  * data-eff-* attributes. No sums are done here -- values come precomputed
  * from tools/build_item_values.py. Also: roster sorting and filters, and the
- * shop packs page's live/ended status.
+ * shop packs page's live/ended status, and hiding ended farming events.
  *
  * Highlights (recent page only) must match
  * layouts/partials/ica/efficiency/level.html: cells inside
@@ -211,6 +211,11 @@
       badge.textContent = live ? event.dataset.labelLive : event.dataset.labelUpcoming;
       badge.classList.toggle("eff-pack-badge--live", live);
     }
+  });
+
+  /* ---- Farming stages: hide events that have ended on EN ---------------- */
+  document.querySelectorAll("[data-farm-end]").forEach(function (event) {
+    if (Date.parse(event.dataset.farmEnd) < Date.now()) event.hidden = true;
   });
 
   /* ---- Links to a row inside the full list's scroll box (#op-…) --------- */

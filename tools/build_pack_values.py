@@ -6,6 +6,8 @@ Run by tools/build_item_values.py (after it has written item_values.json, whose
 Inputs:
   data/efficiencies/packs.yaml                    hand-edited rules, overrides and
                                                   the packs not in the scrape
+  data/event_names.yaml                           EN names EN data lacks (shared;
+                                                  see tools/event_names.py)
   data/efficiencies/item_values.json              packs profile (current era)
   assets/game_img/processed/shop_packs.json       CN packs, scraped from prts.wiki
   assets/game_img/excel-en/shop_client_table.json EN names, sale windows, prices
@@ -17,10 +19,11 @@ pack_values.json (generated -- never hand-edit):
   _generated   provenance + input fingerprints
   lag_days     typical days between an event's CN and EN start (median of the
                five most recent events on both servers); orders upcoming events
-  events       [{id, name, name_source (en | yaml | cn), cn_name, cn_start, en_start,
+  events       [{id, name, name_source (en | yaml | rerun | cn), cn_name, cn_start, en_start,
                en_end, expected_en_start, order_date, packs: [pack keys]}], in
-               expected EN order. name = EN game data, else packs.yaml
-               event_names (announced names, before EN data has them), else CN.
+               expected EN order. name = EN game data, else
+               data/event_names.yaml (announced names, before EN data has
+               them), else a rerun's original + " - Rerun", else CN.
                en_* = the event's own EN dates (null until EN has it);
                expected_en_start = packs.yaml event_dates; order_date = EN
                start, else expected, else CN start + lag_days.
@@ -37,7 +40,7 @@ pack_values.json (generated -- never hand-edit):
   attention    [str]: what needs a look (also printed and put in the CI commit
                message). Relative to when it ran: packs whose EN sale had
                already ended are left out. Also lists shown events with no
-               EN name (add one to event_names). Copied contents of chip
+               EN name (add one to data/event_names.yaml). Copied contents of chip
                packs aren't listed: those packs are regular and predictable.
 
 A pack:
@@ -91,6 +94,7 @@ import yaml
 
 from build_item_values import ASSETS, ROOT, OUTPUT as VALUES_OUTPUT, fingerprint, generated, load_json, \
     up_to_date, write_json
+from event_names import EVENT_NAME_INPUTS, event_name, load_event_names
 
 PACK_RULES = ROOT / "data/efficiencies/packs.yaml"
 VALUE_RULES = ROOT / "data/efficiencies/value_rules.yaml"
@@ -103,7 +107,7 @@ EN_SANDBOX = ASSETS / "excel-en/sandbox_perm_table.json"
 EN_ITEMS = ASSETS / "excel-en/item_table.json"
 CN_ITEMS = ASSETS / "excel-cn/item_table.json"
 PACK_INPUTS = [PACK_RULES, VALUE_RULES, VALUES_OUTPUT, SHOP_PACKS, EN_SHOP, EN_ACTIVITY, EN_CRISIS,
-               EN_SANDBOX, EN_ITEMS, CN_ITEMS]
+               EN_SANDBOX, EN_ITEMS, CN_ITEMS, *EVENT_NAME_INPUTS]
 
 OP, ORUNDUM, LMD = "4002", "4003", "4001"
 OP_SANITY = 135
@@ -425,7 +429,8 @@ def build(force: bool = False):
     overrides = rules.get("overrides") or {}
     price_map = {int(k): v for k, v in (rules.get("price_map") or {}).items()}
     event_dates = {k: str(v) for k, v in (rules.get("event_dates") or {}).items()}
-    event_names = rules.get("event_names") or {}
+    event_names = load_event_names()
+    en_event_names = {k: e["name"] for k, e in en_events.items()}
     type_names = rules["pulls"].get("item_type_names") or {}
     group_rank = {g: i for i, g in enumerate(rules.get("pack_groups") or [])}
     attention = []
@@ -509,11 +514,10 @@ def build(force: bool = False):
         valuer.finish(pack, over.get("notes"))
         packs[key] = pack
 
-        en_event_name = (ev or {}).get("name")
+        shown_name, shown_source = event_name(event["id"], event["name"], en_event_names, event_names)
         e = events.setdefault(event_id, {
             "id": event_id, "cn_name": event["name"],
-            "name": en_event_name or event_names.get(event["id"]) or event["name"],
-            "name_source": "en" if en_event_name else "yaml" if event["id"] in event_names else "cn",
+            "name": shown_name, "name_source": shown_source,
             "cn_start": raw["startDate"], "en_start": iso_utc(ev["start"]) if ev else None,
             "en_end": iso_utc(ev["end"]) if ev else None,
             "expected_en_start": event_dates.get(event["id"]), "packs": [],
@@ -567,13 +571,13 @@ def build(force: bool = False):
             attention.append(f"{label}: EN ran the event but lists no sale for this pack -- using the event's dates")
         if p["window_source"] and p["name_source"] in ("scrape", "mtl", "cn"):
             attention.append(f"{label}: on EN, but no EN name from game data")
-    # Events the page shows under their CN name: add the EN name to packs.yaml
-    # event_names (EN game data replaces it once EN has the event).
+    # Events the page shows under their CN name: add the EN name to
+    # data/event_names.yaml (EN game data replaces it once EN has the event).
     for e in ordered:
         shown = [k for k in e["packs"] if not packs[k]["hidden"]
                  and not (packs[k]["en_end"] and parse(packs[k]["en_end"]) < now)]
         if shown and e["name_source"] == "cn" and e["id"] != "_none":
-            attention.append(f"Event {e['cn_name']} [{e['id']}]: no EN name -- add one to packs.yaml event_names")
+            attention.append(f"Event {e['cn_name']} [{e['id']}]: no EN name -- add one to data/event_names.yaml")
     if estimated:
         # Normal for upcoming packs (mostly cosmetic ones at ¥12/¥78), so one line, not one each.
         tiers = sorted({p["price_cny"] for p in estimated})

@@ -1,0 +1,23 @@
+# EN event names, by CN event id, for events EN game data doesn't have yet (the
+# EN name is usually announced before the update that adds it). Shared by every
+# feature that lists events: the shop packs page and the farming stages page.
+#
+# Once EN data has the event, its name wins and the line can be deleted.
+# A rerun (act56sre) doesn't need a line: it uses the original's name (act56side)
+# plus " - Rerun", as EN names them. The lookup is tools/event_names.py.
+#
+# After editing, rerun tools/build_item_values.py (or just push: the site
+# workflow does it).
+act50side: Thunder in the Azure Dream             # 泡影苍霆
+act24sre: A Flurry to the Flame Rerun             # 落叶逐火·复刻
+crisis_v2_season_5_1: CCBP#5 - Obliteration       # 涤墨作战
+act21mini: Bolívar Diagnosed                      # 丛林症结
+act53side: Till the Lands Become an Orange        # 直到大地变成一颗酸橙
+act54side: Sur le lac lune vivante                # 月行水上
+act3break: "Vector Breakthrough #3"               # 矢量突破#3 拟生态
+act52side: Yet Another Wave                       # 昨日海
+act9switch: My Little Pony Collab
+act7fun: April Fools
+act55side: Vremva, v Put'!
+act3autochess: "Stronghold Protocol: Regulation"
+act56side: "Stars Don't Sleep"

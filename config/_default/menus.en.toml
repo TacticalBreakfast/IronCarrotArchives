@@ -83,7 +83,8 @@
 
 [[main]]
   # Entries are in the front matter of each page under content/guides/
-  # (efficiency, promotion-costs, recent-promotion-costs, promotion-stats, shop-packs).
+  # (efficiency, promotion-costs, recent-promotion-costs, promotion-stats, shop-packs,
+  # farming-stages).
   name = "Efficiency"
   weight = 15
 

@@ -781,6 +781,46 @@ html.dark .eff-pack-badge--live { background-color: rgba(var(--eff-pack-green), 
 .eff-pack-notes li[id] { scroll-margin-top: 150px; } /* clear the fixed header, as heading anchors do */
 .eff-packs-op { width: auto !important; min-width: 20rem; }
 
+/* Farming stages page — shortcode efficiency-farming. One row per event: a
+   picture strip with the name over it, then its stages; on phones the strip
+   goes above the stages. Red ring = in the infinite shop. */
+.eff-farm { display: grid; gap: 0.75rem; margin: 1rem 0 1.5rem; }
+.eff-farm__event {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 0.75rem;
+    padding: 0.5rem; border-radius: 0.5rem; background-color: rgba(var(--color-neutral-100), 1);
+}
+.eff-farm__event[hidden] { display: none; }
+html.dark .eff-farm__event { background-color: rgba(var(--color-neutral-700), 0.4); }
+.eff-farm__banner {
+    position: relative; overflow: hidden; height: 7.5rem; border-radius: 0.35rem;
+    background-color: rgb(38, 38, 38);
+}
+/* Shows the upper part of the strip when it is wider than the picture: faces are there. */
+.eff-farm__art { width: 100%; height: 100%; margin: 0 !important; object-fit: cover; object-position: 50% 10%; }
+.eff-farm__name {
+    position: absolute; inset: auto 0 0 0; padding: 1.5rem 0.6rem 0.4rem;
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.55) 60%, transparent);
+    color: #fff; font-weight: 700; line-height: 1.2;
+}
+.eff-farm__stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
+.eff-farm__stage { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.2; }
+.eff-farm__code { font-size: 0.8rem; font-weight: 700; }
+.eff-farm__icon {
+    display: flex; align-items: center; justify-content: center; width: 4rem; height: 4rem; margin: 0.2rem 0;
+    border: 3px solid rgba(var(--color-neutral-400), 1); border-radius: 50%;
+    background-color: rgba(var(--color-neutral-300), 0.5);
+}
+html.dark .eff-farm__icon { border-color: rgba(var(--color-neutral-500), 1); background-color: rgba(var(--color-neutral-800), 1); }
+.eff-farm__icon img { width: auto; height: 3rem; margin: 0 !important; }
+.eff-farm__stage--shop .eff-farm__icon, html.dark .eff-farm__stage--shop .eff-farm__icon { border-color: rgb(239, 68, 68); }
+.eff-farm__item { font-size: 0.75rem; }
+.eff-farm__all { text-align: center; font-size: 1.75rem; font-weight: 800; letter-spacing: 0.1em; }
+.eff-farm-swatch { border: 3px solid rgb(239, 68, 68); border-radius: 50%; }
+@media (max-width: 640px) {
+    .eff-farm__event { grid-template-columns: minmax(0, 1fr); }
+    .eff-farm__banner { height: 6.5rem; }
+}
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */

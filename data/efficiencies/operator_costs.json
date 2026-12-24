@@ -2,9 +2,9 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- rerun the script after the game data changes.",
-  "assets_commit": "929ae67",
+  "assets_commit": "72a3a18",
   "inputs": {
-   "tools/build_item_values.py": "ccbaf6a0ee5b50c2",
+   "tools/build_item_values.py": "31eaf61387a7bbe1",
    "assets/game_img/excel-cn/character_table.json": "ad7c439cb6938c5e",
    "assets/game_img/excel-cn/char_patch_table.json": "850461611b142d06",
    "assets/game_img/excel-cn/skill_table.json": "90c232db674f5bd6",
