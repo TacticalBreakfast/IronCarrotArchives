@@ -22,6 +22,6 @@ showAuthor = false
 
 This page lists the material farming stages of current and upcoming events. Events are listed in the order they ran on CN, so the order on Global may differ slightly.
 
-Avoid farming Vignette / Story Collection events, which have below-average efficiency. Additionally, be cautious before farming Orirock Clusters, Crystalline Components, and Compound Cutting Fluids. These are cheaper per drop during events, but overall less efficient than the best regular story stages when including sub-drops. Check [PeterYR's videos](https://www.youtube.com/c/PeterYR/videos) for exact efficiencies.
+Avoid farming Vignette / Story Collection events, which have below-average efficiency. Additionally, be cautious before farming Orirock Clusters, Crystalline Components, and Compound Cutting Fluids. These are cheaper per drop during events, but overall less efficient than the best regular story stages when including sub-drops. They may or may not make sense to farm, depending on your needs, but always ensure you clear the event shop. Check [PeterYR's videos](https://www.youtube.com/c/PeterYR/videos) for exact efficiencies.
 
 {{< efficiency-farming >}}
