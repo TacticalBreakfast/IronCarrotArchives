@@ -154,7 +154,7 @@ A final note on her S1. Do NOT fall into the trap of thinking her AFK skill is b
 
 ### Vina Victoria
 
-{{< mastery-table-enhanced id="1019_siege2" rows="S3M3,S,S-|S2M3,C+,C" >}}
+{{< mastery-table-enhanced id="1019_siege2" rows="S3M3,S-,A+|S2M3,C+,C" >}}
 
 True Damage is a powerful mechanic which can just straight bypass many mechanics. While it's fairly plentiful these days thanks to Elemental Damage, Vina Victoria is still a powerful take on it thanks to her ability to do good DPS against multiple targets.
 
@@ -169,7 +169,7 @@ Finally, we do have to at least acknowledge her S1. It doesn't do enough damage 
 
 ### Pepe
 
-{{< mastery-table-enhanced id="4058_pepe" rows="S3M3,S-,S-|S2M3,C+,C+" >}}
+{{< mastery-table-enhanced id="4058_pepe" rows="S3M3,A+,A|S2M3,C+,C+" >}}
 
 Pepe is a powerful unit featuring strong DPH and good control. However, she ends up being a bit off-meta for a few reasons. One is just competition. There is a host of hyper-powerful Guards ahead of her in value. She also lacks the survivability of other high-end melee DPS. Except for her S3’s Stun (which has a fairly long downtime) she has no sustain, DEF improvement, or other debuff so she ends up being more of a glass cannon when compared to her competition. Her level of DPS still means she is quite valuable, but she ultimately ends up graded a bit lower than the top-tiers.
 
@@ -201,7 +201,7 @@ Finally, his S1 is worth a note, but not worth Mastery. A Shift skill on a Guard
 
 ### Zuo Le
 
-{{< mastery-table-enhanced id="4121_zuole" rows="S3M3,S+,S,Breakpoint - S3M2|S2M3,C,C" >}}
+{{< mastery-table-enhanced id="4121_zuole" rows="S3M3,S,S,Breakpoint - S3M2|S2M3,C,C" >}}
 
 Since near launch, Soloblades have had it rough. While not necessarily an awful archetype, their kits haven't exactly blended well. Their dueling capacity increases at lower HP, but that in turn raises their HP back up, meaning they very rarely operate at their peak performance. Along with no control, 1-block, and being unhealable, it leaves a fairly narrow range of targets that Soloblade’s are effective against. Zuo Le solves almost all of that and brings new life to an otherwise dead end archetype!
 
@@ -220,7 +220,7 @@ A secondary skill is unnecessary with Zuo Le. His value is almost entirely in hi
 
 When it comes to meta units, there tends to be two kinds. There's the complex ones that have multiple skills and lots of nuance. Then there's the dead simple ones. Press the button and win the game. Degenbrecher is the latter. Every 30 seconds you activate her S3 and nearly everything in range will die. Her S3 is one of the best burst skills in the game and that's really all there is to it. It should be one of your highest priorities when it comes to Masteries which represent a significant increase to damage on an already top-tier skill.
 
-Along that line of thinking, there's really no need to pursue a secondary skill on Degenbrecher. If you particularly like her, then both of her other skills are reasonable and she could justify the M9 consideration. However, her S3 is just so powerful that it's rare that it isn't the best choice. In terms of return on investment, you should look to her Module over any secondary Mastery! If you do favor Degenbrecher enough for the extra investment, though, the choice between S1 and S2 is mostly preference. S1 has better DPS and is good for AFK-clears, while S2 has a reliable Frighten trigger which may have some ancillary value.
+Along that line of thinking, there's really no need to pursue a secondary skill on Degenbrecher. If you particularly like her, then both of her other skills are reasonable and she could justify the M9 consideration. However, her S3 is just so powerful that it's rare that it isn't the best choice. In terms of return on investment, you should look to her SWO-X Module over any secondary Mastery! If you do favor Degenbrecher enough for the extra investment, though, the choice between S1 and S2 is mostly preference. S1 has better DPS and is good for AFK-clears, while S2 has a reliable Frighten trigger which may have some ancillary value.
 
 It isn’t noted in the grades since her S3 is just so dominant to her kit, however do note that if her off skills interest you, S1 has a valuable M1 breakpoint.
 
@@ -235,7 +235,7 @@ Finally, it's worth noting Degenbrecher isn't quite as valuable in high difficul
 
 {{< mastery-table-enhanced id="4098_vvana" rows="S3M3,S- *,A+ *" >}}
 
-\* *Note that Viviana’s S3 is graded assuming she has her AFT-Δ Module at level 3. If you do not plan to get this Module fully upgraded, treat the priority of this skill significantly lower*.
+\* *Note that Viviana’s S3 is graded assuming she has her AFT-Δ Module at level 3. If you do not plan to get this Module fully upgraded, treat the priority of this skill significantly lower.*
 
 The beautiful moose, who was much maligned on her release, picked up a powerful Delta Module that gives her some new life. While DPS was never really her core problem, her new Module adds even more of it, but more importantly, the Burn now helps her work around enemy RES to a degree. Given her kit is centered around dueling Elites and Bosses, who almost universally have at least some measure of RES, this ends up being a sizable upgrade to her viability, and she happens to do enough Burn to be able to proc it reliably too!
 
@@ -282,7 +282,7 @@ Hoederer justifies some special attention when it comes to IS. He is unusually v
 
 ### Executor the Ex Foedere
 
-{{< mastery-table-enhanced id="1032_excu2" rows="S3M3,S+,S-,Breakpoint - S3M1" >}}
+{{< mastery-table-enhanced id="1032_excu2" rows="S3M3,S-,A+,Breakpoint - S3M1" >}}
 
 Executor the Ex Foedere can be tricky to evaluate. He has a ton of potential between his super strong self sustain and incredible theoretical DPS which is True-AOE, high-hit Physical, and from a Melee tile - all very valuable attributes. But those benefits come with hefty drawbacks which complicate the overall picture. He has a high Attack Recovery cost, inconsistent RNG, and can't be healed. Those are all potentially big problems!
 
@@ -318,7 +318,7 @@ Previous iterations of this guide also suggested S2. It is a decently strong ski
 
 ### Chongyue
 
-{{< mastery-table-enhanced id="2024_chyue" rows="S3M3,S+,S-" >}}
+{{< mastery-table-enhanced id="2024_chyue" rows="S3M3,S-,A+" >}}
 
 Chongyue is a good consistent DPS unit, but one that ultimately plays more similar to a laneholder rather than one of the high ceiling DPS units. This means he's a very solid investment choice, particularly in story-oriented content, but is a few steps off of the high-bar Physical Guards need to reach.
 
@@ -427,7 +427,7 @@ Last, pass entirely on his S1. Given the ultra short-windup of his S2, it will b
 
 ### Surtr
 
-{{< mastery-table-enhanced id="350_surtr" rows="S3M3,S+,S" >}}
+{{< mastery-table-enhanced id="350_surtr" rows="S3M3,S,A+" >}}
 
 Surtr is an interesting unit in the history of Arknights powercreep because she was the first unit that really made people go ‘WTF’. Few Operators can claim a catchphrase as common and simple as ‘Just Surtr it’, something that is still kinda true even five years (as of this writing) after her release. Of course, with so many giga-powerful units in the meta these days, she's no longer as special as she used to be, but her mix of invulnerability, RES-shred, super short wind-up, and strong Arts damage all makes for one of the few kernel 6★s still relevant in the modern game.
 
@@ -455,7 +455,7 @@ This guide does not overtly discourage using Thorns at all, but it does suggest 
 
 ### Blaze
 
-{{< mastery-table-enhanced id="017_huang" rows="S2M3,A,A-" >}}
+{{< mastery-table-enhanced id="017_huang" rows="S2M3,B+,B" >}}
 
 The original version of Blaze is an interesting unit in the history of the game. She marks the turning point in post-launch Operators where they actually started to be good and was the first "must-pull" type of unit. She was also our first true 6★ laneholder, on top of being pretty popular! Of course, these days, she's pretty far from that must-pull quality, and laneholders are generally not the meta strategy. She's not even particularly special among the many laneholders we have in the current game! Nevertheless, she is still a solid and easy to use 6★, although do keep in mind she lacks upside, so be cautious if your roster is already well rounded.
 
@@ -517,7 +517,7 @@ However, AH teams don't tend to have a lot of depth, so both DRE-Y and S3 still 
 
 ### SilverAsh
 
-{{< mastery-table-enhanced id="172_svrash" rows="S3M3,S+,S|S2M3,None,C" >}}
+{{< mastery-table-enhanced id="172_svrash" rows="S3M3,A+,A-|S2M3,None,C" >}}
 
 At this point in the life of the game, basically all launch 6★s have been severely powercrept. However, among them SilverAsh has maintained the most general value. He's one of the OG burst DPS units, but thanks to a great Module, both his burst and his utility remain relevant enough for high priority consideration.
 
@@ -627,9 +627,9 @@ His S1 may be something to consider as well, but as mentioned, is very situation
 
 ### Highmore
 
-{{< mastery-table-enhanced id="4066_highmo" rows="S1M3,B,None" >}}
+{{< mastery-table-is id="4066_highmo" rows="S1M3,B,B,B+ *" >}}
 
-\* Note Highmore's IS grade is specific to IS#3 due to her iteration specific Talent. She does not have special value in the other iterations.
+\* *Note Highmore's IS grade is specific to IS#3 due to her iteration specific Talent. She does not have special value in the other iterations.*
 
 The comparison to La Pluma is a fairly natural one for Highmore. They have very similar kits and identical S1s after all. And indeed, Highmore has been valuable herself at times. However her role is quite different, and is also now quite dated. She is certainly not bad as a general laneholder, but since she lacks La Pluma's offensive Talent, she isn't nearly as good at it. At least in *most* of the game.
 

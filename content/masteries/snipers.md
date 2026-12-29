@@ -27,7 +27,7 @@ tags = ['Mastery', 'Snipers', 'Arknights', 'Guide', 'Skill Priority']
 
 Amid the sea of hyper-meta units that have been the norm of late, Violet Mizutsune Orchid is a somewhat more novel unit. The non-Specialist FRD space is an underutilized one that HG rarely treads on (April was SIX years ago!). That makes Orchid2 one of the more unique units in recent memory, and the flexibility she brings, both in terms of where she can be deployed and how fast, makes her a great tool to have on your roster. This comes at a small cost to her DPS, which tends not to be as crazy as other recent units, however the flexibility she brings allows that DPS to be better placed exactly where it's needed, meaning she's still an exceptionally powerful unit, albeit one that requires a bit more effort.
 
-Before diving into her Masteries, you should actually first start with her base Module. Although some of it comes from her Talent, which separates her from the other ARC-X users, the 25 seconds of redeployment time her mod1 provides is vitally important to her flexibility. However, her upgrades, although still powerful and you should plan to get them, are less vital, so can be saved for after primary Mastery, which is itself important.
+Before diving into her Masteries, you should actually first start with her base ARC-X Module. Although some of it comes from her Talent, which separates her from the other ARC-X users, the 25 seconds of redeployment time her mod1 provides is vitally important to her flexibility. However, her upgrades, although still powerful and you should plan to get them, are less vital, so can be saved for after primary Mastery, which is itself important.
 
 With her base ARC-X in hand, her primary Mastery, and only for many, will be her S2 which plays best with her reduced redeployment. With it, she Takes-Off, where she becomes immune to most damage and targeting, leaving her safe to rain down a hail of arrows over a wide area. Don't be fooled by the reference to firing X number of arrows which to many would imply a single-target. It's actually a True-AoE (don't ask me how that works) with the number of arrows representing the instances of damage. Importantly, she gets a free activation that triggers immediately, after which her second charge is usually ready, allowing for a very fast burst of damage.
 
@@ -51,7 +51,7 @@ Meanwhile, S2 is focused more on single target sniping. It's better at that task
 
 To sum up the choice if you can’t afford both, lean towards S3 if you want to maximize your use of her. If you always want her on your team, you’ll get much more use out of it since most maps don’t require her S2’s ceiling. However, if you’re only going to pull her out for those scenarios where you only need that one specific thing absolutely dead, lean towards S2 instead, since S3’s lower ST ceiling could cause problems.
 
-Finally, her S1 may be something to consider for angel maximalists. It's nowhere near as impactful as her other two skills, but as far as AFK skills go, it's a fairly strong one. Her Module effect means it cycles very fast, and it is actually a pretty powerful skill in that niche. But *only* in that niche. For the general player, you give up a huge amount to use it, so should be a fringe consideration only.
+Finally, her S1 may be something to consider for angel maximalists. It's nowhere near as impactful as her other two skills, but as far as AFK skills go, it's a fairly strong one. Her DEA-Y Module effect means it cycles very fast, and it is actually a pretty powerful skill in that niche. But *only* in that niche. For the general player, you give up a huge amount to use it, so should be a fringe consideration only.
 
 {{< last-updated "2025-10-09" >}}
 
@@ -60,28 +60,24 @@ Finally, her S1 may be something to consider for angel maximalists. It's nowhere
 
 {{< mastery-table-enhanced id="4138_narant" rows="S3M3,S,S|S1M3,A-,B|S2M3,B,B" >}}
 
-So first of all, Loopshooters can get really complex. There's a lot of detail in Narantuya's kit that I simply can't cover in these writeups (even for as much as I like to yap). The detail is totally not necessary to enjoy her either, but if you're interested in a lot of the mechanical aspects, I would recommend [this video by DragonGJY](https://www.youtube.com/watch?v=FPfugcoQ46Q).
+Narantuya is a strong general purpose Sniper. She doesn’t necessarily excel at any one task, so tends not to be the "irreplaceable" sort, like many of the other top picks, but her strong DPS, good range, and high survivability (which is fairly rare in the class) make her an excellent unit that’s well worth raising. Loopshooters can get quite complex mechanically though, and this guide remains a high level view of Masteries. If the intricacies interest you, I’d highly recommend [this video by DragonGJY](https://www.youtube.com/watch?v=FPfugcoQ46Q).
 
-That out of the way, Narantuya is (yet another) powerful Sniper. It's a pretty crowded space, but she manages to carve herself out a solid niche thanks to her strong DPS which can flex in a variety of roles as well as her survivability up close that most ranged units lack. While she's not quite the "irreplacable" sort of good, she's a generally solid high tier unit that's very worthy of investment.
+For Masteries, Narantuya can be an expensive unit. All of her skills are solid, and there’s some interesting debate and nuance between her S3 and S2, as well as her Modules. But this does not mean you need them all either! It just depends how much you want to use Narantuya, and for what. The general flow most people follow is her S3 with the LPS-X Module, followed by S1, with S2 and LPS-Y being optional. In the past, there was a small but notable crowd who favored her S2 as the primary instead, but that’s waned a bit with time, largely due to the effectiveness of her LPS-X which favors S3 instead.
 
-As far as Masteries, Narantuya can be a pretty expensive unit since she has three very good skills. However, there is nuance there so that investment will depend on how much you want to use her. The general flow will be her S3, followed by S1 if you want her strong AFK skill, followed by S2 if you want to maximize your use of her. Some players may find her S2 to be more valuable than her S3, but with her upcoming Module¹, it's a relatively clear order now favoring her S3.
+Starting with her S3, it generally is stronger up close. That’s mainly for reasons related to what S2 does, but S3’s triple projectiles when paired with the short Loopshooter interval up close mean a very high DPS. The additional 8-tile damage stacks on even more, and she stacks her Steal much faster too, vital for her up close survivability, which is further enhanced by her LPS-X upgrades. That up close damage is what Loopshooters are best at, and the Auto Recovery makes it more reliable as well. Masteries on her S3 are solid, although not transformative. They offer a good-sized improvement to her DPS and a reasonable improvement to her cycle. It’s nothing crazy, but those are important upgrades on a DPS-forward unit.
 
-Starting with her S3, it generally is stronger up close. That's mainly for reasons related to what S2 does, but S3's triple projectiles when paired with the super short Loopshooter interval up close means a very high DPS. The additional 8-tile damage stacks on even more, and she stacks her Steal much faster too, vital for her up close survability. That up close damage is what Loopshooters are best at, and the Auto Recovery makes it more reliable as well. As we'll get into in a moment, her S2 was a very competitive if not better choice in some cases, but her upcoming Module plays much more strongly for this up close feature. Masteries on S3 are modest, but important thanks mostly to a good-sized improvement to her DPS. The improvement to her cycle is more modest, but still valuable.
+After that, most people will probably prefer her S1 rather than a second burst skill. It’s a low-SP cost toggle skill which gives pretty solid DPS against multiple targets on a permanent uptime. It certainly lacks the ceiling of her other two skills, so this guide favors S3 strongly for that reason, but it’s one of the better options in this realm if that sort of playstyle appeals to you.
 
-After that, most people will probably prefer her S1 rather than a second burst skill. It's a low-SP cost toggle skill, similar to Mountain's S2. It's a good skill with pretty solid DPS against multiple targets. It certainly lacks the ceiling of her other two skills, so this guide favors S3 strongly for that reason, but it's one of the better options in this realm if that sort of playstyle appeals to you.
+Last is her S2, which is a burst style skill similar to her S3, but offers a handful of alternative benefits. It has a higher DPH, is an AoE (instead of Multi-Target), and will tend to perform better at range. Since the S2 projectile has an additional and set travel-time as it pierces the enemies, it “loses less” on targets outside of her immediate range. Before her LPS-X, this was a strong alternative use-case. However, LPS-X strongly boosted her S3’s close range value, which has devalued her S2. It’s still strong, but now tends to fall into the “alternative use” category, where you pursue it because you specifically want to use Narantuya more. So her S2 Masteries now tend to be a luxury promotion, and last in line among her skills. However, it’s still a solid skill if you love Narantuya, and has some strong Masteries to boot.
 
-Last is her S2 which is her AoE skill. It tends to work better at range. This is largely because it expands her AoE coverage. The AoE hits over the entire length of the return at a 1-tile radius, even behind her. That's notable, although not her best use case either. The Attack Recovery on it can be either a blessing or a curse as well since it can seem very short when she can hit targets up close or excruciatingly long at the further ranges it's supposedly better in. That gap in usage to her S3 looked a lot smaller, but with her Module favoring that up close DPS, her S2 looks like a luxury in comparison.
-
-¹ Note Narantuya's Module comes out with the Ch16 patch, expected sometime this spring on global.
-
-{{< last-updated "2025-10-13" >}}
+{{< last-updated "2026-12-29" >}}
 
 
 ### Wiš'adel
 
 {{< mastery-table-is id="1035_wisdel" rows="S3M3,S++,S++,S++|S2M3,None,None,S" en_link="https://sanitygone.help/en/operators/wisadel/" >}}
 
-Wiš'adel is an insane unit. There's no other way to describe it. She is insane even with just E2 but then has ridiculous Mastery gains and a ridiculous Module on top. Everything about her is so ridiculous that she breaks existing ranking systems, including these Masteries grades. She has the highest grade in this guide, but know if there were higher grades available, she would have whatever the top is.
+Wiš'adel is an insane unit. There's no other way to describe it. She is insane even with just E2 but then has ridiculous Mastery gains and a ridiculous BOM-X Module on top. Everything about her is so ridiculous that she breaks existing ranking systems, including these Masteries grades. She has the highest grade in this guide, but know if there were higher grades available, she would have whatever the top is.
 
 This actually makes Wiš'adel really easy to evaluate in terms of priority. She is the best unit in the game, so you should treat her main skill with the highest priority, and it's so ridiculous that there is little reason to consider a secondary Mastery in most cases! Easy peasy.
 
@@ -98,7 +94,7 @@ Her S1 brings up the rear, although it too is worth acknowledging. However, it w
 
 ### Ray
 
-{{< mastery-table-enhanced id="4117_ray" rows="S3M3,S+,S+|S1M3,None,C+|S2M3,None,None" >}}
+{{< mastery-table-enhanced id="4117_ray" rows="S3M3,S,S|S1M3,None,C+|S2M3,None,None" >}}
 
 True to her archetype, Ray excels in hunting down single targets. Her main value comes in her incredibly high damage-per-hit (DPH) and strong control, both of which are focused into a single target you really want dead. Her S3 is the key to that value and is one of the best Physical ST skills in the game. Mastery doesn't influence the control and only has a minor impact on the cycle time, but it has a huge impact on Ray's damage. That's vitally important for Ray who is all about her DPH, so her S3 will be something you definitely want to maximize.
 
@@ -113,7 +109,7 @@ Meanwhile, her S2 allows for nearly continuous uptime from the Hunter ammo mecha
 
 ### Typhon
 
-{{< mastery-table-enhanced id="2012_typhon" rows="S3M3,S-,A+,Breakpoint - S3M1|S2M3,A+,A" >}}
+{{< mastery-table-enhanced id="2012_typhon" rows="S3M3,A+,A,Breakpoint - S3M1|S2M3,A,A-" >}}
 
 \* *Note that Typhon has a specialized IS Module, however unlike many with these Modules, the impact of it on Typhon doesn't change her evaluation. She is solid already, and the Module is of a similar power level, so special consideration for IS is not needed.*
 
@@ -130,7 +126,7 @@ However, it is the easier skill to replace as well. If you have plentiful other 
 
 ### Pozëmka / Позёмка / Pozyomka
 
-{{< mastery-table-enhanced id="4055_bgsnow" rows="S3M3,A+,A|S2M3,C,C+" en_link="https://sanitygone.help/en/operators/pozyomka/" cn_link="https://prts.wiki/w/%E9%B8%BF%E9%9B%AA" >}}
+{{< mastery-table-enhanced id="4055_bgsnow" rows="S3M3,A-,A-|S2M3,C,C+" en_link="https://sanitygone.help/en/operators/pozyomka/" cn_link="https://prts.wiki/w/%E9%B8%BF%E9%9B%AA" >}}
 
 OGs may remember a time when Pozëmka was largely considered to be EX-tier. It's a testament to how much powercreep we've had that it now seems like an impossibility she was ever that high (a shame too, she's one of my favorites). She's still a pretty solid unit all around and her Typewriter is some really nice utility, but by modern standards neither her DPS or DPH are that special, and her Typewriter isn't as unique anymore either. If you ever wonder how much of my personal bias seeps into this guide, just know how distressed I am to give Pozëmka the grade she has!
 
@@ -175,7 +171,7 @@ S1 meanwhile is a generic skill. Those are usually skills to avoid, and it's a g
 
 ### Ch'en the Holungday
 
-{{< mastery-table-enhanced id="1013_chen2" rows="S3M3,S-,A+" >}}
+{{< mastery-table-enhanced id="1013_chen2" rows="S3M3,A+,A" en_link="https://sanitygone.help/en/operators/chen-the-holungday/">}}
 
 Ch'en's alter form was perhaps the most controversial character in the game. There were many reasons that go far beyond the scope of this guide, and we don't need to discuss them here, but it's notable how far powercreep has gone that Ch'en the Holungday is no longer considered to be especially top-tier! In any case, while that is definitely true, she's still a powerful DPS unit that's worth fairly high consideration.
 
@@ -273,7 +269,7 @@ Pass on her S1 which is just a generic ATK up skill with little upside. Thankful
 
 {{< mastery-table-enhanced id="340_shwaz" rows="S3M3,A-,A-,Breakpoint - S3M1|S2M3,C,C" >}}
 
-While many of the older Snipers have fallen on hard times amid the recent powercreep, Schwarz has managed to continue to be pretty decent. Of course, she's not particularly special anymore either, but her high DPH, long range, fast cycling, and fast(ish) redeployment through her Module have seen her fare better than most. However, she is mostly a pure DPS unit which are easy to replace, so despite that, her overall priority is still fairly low.
+While many of the older Snipers have fallen on hard times amid the recent powercreep, Schwarz has managed to continue to be pretty decent. Of course, she's not particularly special anymore either, but her high DPH, long range, fast cycling, and fast(ish) redeployment through her ARC-X Module have seen her fare better than most. However, she is mostly a pure DPS unit which are easy to replace, so despite that, her overall priority is still fairly low.
 
 If you think you might get use out of her, S3 is her primary skill which has most of the above pros baked into it. She has one of the more important S3M1 breakpoints in the game, which extends her range by a tile, but further Mastery is also valuable. She gains an above average amount of ATK, which matters for her DPH, and a pretty significant improvement to her cycle.
 

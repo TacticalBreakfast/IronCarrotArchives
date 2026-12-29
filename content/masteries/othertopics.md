@@ -163,7 +163,7 @@ As for the rest, well it’s simply too out of scope to go into all the minutia 
 
 I would suggest sticking with Rope and Shaw for the early going. They’re cheap and sufficient. Later on, look towards Gladiia and Weedy who are both valuable later game units for other reasons beyond basic Shifting. Gladiia in particular is freely available and has a lot of value not related to being a Shifter at all.
 
-If you look to expand that, you should look towards one of the 5★ Pusher S2’s since Shaw’s S2 is one of the very few skills here that doesn’t get a Force improvement and Weedy doesn’t directly cover. Generally, I’d consider Cliffheart (who has a lot of other value) > FEater > Enforcer >>> Snowsant > Almond, with the last three being totally optional. However, since Enforcer is much easier to obtain than FEater is, he’s a perfectly fine replacement with some special value of his own.
+If you look to expand that, you should look towards one of the 5★ Pusher S2’s since Shaw’s S2 is one of the very few skills here that doesn’t get a Force improvement and Weedy doesn’t directly cover. Generally, I’d consider Cliffheart (who has a lot of other value) > FEater > Enforcer >\>\> Snowsant > Almond, with the last three being totally optional. However, since Enforcer is much easier to obtain than FEater is, he’s a perfectly fine replacement with some special value of his own.
 
 Finally, to close out these general suggestions, all of these (except maybe Gladiia) are lower priority than any key role unit such as DPS, healing, vanguards, or tanking! If it wasn’t clear already, Shifters are one of the last things you should be looking to heavily invest into!
 

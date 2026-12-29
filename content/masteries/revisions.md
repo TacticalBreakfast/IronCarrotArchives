@@ -20,6 +20,52 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 ## 2026
 
+**December 29, 2026**
+
+* Updated the following to correctly name a particular Module: Sankta Miksaparato, Eunectes, Degenbrecher, Schwarz, Dorothy, Virtuosa, Lemuen, Thorns the Lodestar, Wiš'adel, Tragodia, and Violet Mizutsune Orchid. 
+* Updated Yu’s write-up slightly for similar reasons, but it also needed a bit more detail on the updated breakpoints. 
+* Overhauled Narantuya’s write-up. This was initially for similar reasons, but it didn’t update as cleanly and was easier to just redo.
+* Overhauled Raidian’s write-up which was out of date and a bit flawed. 
+* Updated the intro sections for Logos, Reed the Flame Shadow, and Lappland the Decadenza to better reflect their place in the current meta.
+* Added a footnote to Crownslayer to be more “technically” accurate on her downtime.
+* Minor updates to the following to reflect the time of events correctly (i.e. old events are no longer new events): Purestream, Waai Fu, and Tin Man.
+* Fixed Highmore's grade table and formatting on the webpage which somehow fell out of sync.
+* Made several grade adjustments down to reflect the rising power ceiling. 
+  * SilverAsh1 S3 (S+/S -> A+/A-)
+  * Vina Victoria S3 (S/S- -> S-/A+)
+  * Pepe S3 (S-/S- -> A+/A)
+  * Zuo Le S3 (S+/S -> S/S)
+  * Executor the Ex Foedere S3 (S+/S- -> S-/A+)
+  * Chongyue S3 (S+/S- -> S-/A+)
+  * Surtr S3 (S+/S -> S/A+)
+  * Blaze1 S2 (A/A- -> B+/B)
+  * Penance S3 (A+/A+ -> B+/B+)
+  * Mudrock S2 (A+/A -> A/A-)
+  * Ray S3 (S+/S+ -> S/S)
+  * Typhon S3 (S-/A+ -> A+/A)
+  * Typhon S2 (A+/A -> A/A-)
+  * Pozemka S3 (A+/A -> A-/A-)
+  * Ch’en2 S3 (S-/A+ -> A+/A)
+  * Lappland2 S3 (S+/S+ -> S/S-)
+  * Nymph S2 (S-/S -> A+/S-)
+  * Marcille S2 (S-/A -> A+/A)
+  * Logos S3 (S++/S++ -> S+/S)
+  * Logos S1 (A+/A -> B+/B)
+  * Goldenglow S3 (S/S -> S-/A)
+  * Ceobe S2 (S-/S -> A+/S-)
+  * Kal’tsit S3 (S+/S -> S/S-)
+  * Mon3tr S3 (S++/S++ -> S+/S+)
+  * Mon3tr S2 (A+/A+ -> A/A+)
+  * Reed2 S2 (S/S- -> S-/A+)
+  * Reed2 S3 (S-/S- -> S-/A+)
+  * Skadi2 S2 (S/A -> A+/A)
+  * Ela S3 (S++/S++ -> S+/S+)
+  * Yato2 S3 (S++/S++ -> S+/S+)
+  * Texas2 S3 (S+/S+ -> S-/S-)
+  * Minor write-up tweaks to the following to reflect the grade changes: Goldenglow, Ela, and Texas the Omertosa.
+* Webpage: Fixed formatting on Ling and Viviana. Fixed incorrect pool for Varkaris. Fixed broken links for Chen2, Kal1, and Kal2. Fixed a minor formatting mistake in the Shifter discussion.
+* Sheet: Fixed a missing name plate for Scavenger which also fixes her links. Fixed an incorrect revision date for Cairn. Fixed a missing PRTS link for Underflow. Fixed the pool for Chilchuck, Gavial, and Dur-Nar. Removed some hidden text that wasn't meant to be there.
+
 **December 15, 2026**
 
 Added the Bolivar Diagnosed units and moved the MH2 units to the main guide. Updated the lookaheads. Also added missing gacha pools for Dur-Nar and Gavial. Added an "Article Archive" listing.

@@ -117,11 +117,11 @@ Last, a small note for the people here looking for skill suggestions. Her S1 had
 
 ### Lappland the Decadenza
 
-{{< mastery-table-enhanced id="1038_whitw2" rows="S3M3,S+,S+|S1M3,B,B-|S2M3,None,None" >}}
+{{< mastery-table-enhanced id="1038_whitw2" rows="S3M3,S,S-|S1M3,B,B-|S2M3,None,None" >}}
 
 Global range is a very powerful mechanic, and Lappland the Decadenza raises the bar established by Goldenglow by piling on strong DPS, control, and manipulatable targeting. It all makes for one of the most powerful general purpose Casters in the game, and a very high priority investment option.
 
-Lappland's main skill is her S3 and it has some extremely valuable Masteries. Due to their drones and Trait scaling, Mech-Accord Casters have a high reliance on their ATK stat, so the ATK improvement alone would make this one of the top Mastery choices. But her gains go a step further, with a Fear extension at M1 (2->3 seconds), a double-dip damage gain at M2 (20% additional Arts damage), and strong control gain to the snare at M3 (40->50% move speed reduction). While Lappland herself isn't quite an EX-caliber unit, the value of her Masteries places it among that tier in terms of priority.
+Lappland's main skill is her S3 and it has some extremely valuable Masteries. Due to their drones and Trait scaling, Mech-Accord Casters have a high reliance on their ATK stat, so the ATK improvement alone would make this one of the top Mastery choices. But her gains go a step further, with a Fear extension at M1 (2->3 seconds), a double-dip damage gain at M2 (20% additional Arts damage), and strong control gain to the snare at M3 (40->50% move speed reduction). While Lappland herself isn't an EX-caliber unit (and has declined a fair bit in the modern meta), the value of her Masteries still make them a high priority.
 
 Lappland's S3 is by far her most impactful, however it does suffer from a rather long downtime compared to other contemporary high-tier units. This gives some space for her other skills to shine, and both are valid options with differing values.
 
@@ -136,7 +136,7 @@ The balance of her S1 vs S2 makes for an interesting question on the better seco
 
 ### Marcille
 
-{{< mastery-table-enhanced id="4141_marcil" rows="S2M3,S-,A|S3M3,B-,B|S1M3,None,None" >}}
+{{< mastery-table-enhanced id="4141_marcil" rows="S2M3,A+,A|S3M3,B-,B|S1M3,None,None" >}}
 
 Marcille is one of those units that's a little tricky to evaluate. She does a lot, much of which is potentially valuable, but also isn't overwhelmingly powerful in any of it.
 
@@ -153,7 +153,7 @@ Advanced players may instead find her S1 to be the more appealing secondary skil
 
 ### Nymph
 
-{{< mastery-table-enhanced id="4146_nymph" rows="S2M3,S-,S|S3M3,B *,B *,Breakpoint - S3M2" >}}
+{{< mastery-table-enhanced id="4146_nymph" rows="S2M3,A+,S-|S3M3,B *,B *,Breakpoint - S3M2" >}}
 
 \* *Note much of the value is Nymph's S3 is tied to having a good source of Necrosis application, such as Virtuosa. Treat the priority lower if you do not have Virtuosa (or similar future OP). This does not apply to her S2. See the rest of the writeup for more detail.*
 
@@ -172,9 +172,9 @@ Finally, although it's common to think her S3 has no value without Virtuosa, tha
 
 ### Logos
 
-{{< mastery-table-enhanced id="4133_logos" rows="S3M3,S++,S++,Breakpoint - S3M1|S1M3,A+,A|S2M3,None,C+" >}}
+{{< mastery-table-enhanced id="4133_logos" rows="S3M3,S+,S,Breakpoint - S3M1|S1M3,B+,B|S2M3,None,C+" >}}
 
-Logos is, as of this writing, the best Caster in the game which is quite remarkable since a whopping seven 6★ Casters have come out between his release and this writing! His burst damage is already insane at base, but then he has not one, but two great Modules that give him even more ceiling and flexibility. If that weren’t enough, he gets a high quality AFK skill too. It all makes Logos one of the highest priority investments available.
+For a long time, Logos was the best Caster in the game, which is remarkable given how many Casters came out after him. His burst damage is already insane at base, but then he has not one, but two great Modules that give him even more ceiling and flexibility. If that weren’t enough, he gets a high quality AFK skill too. However, the powercreep is finally catching up to even him, and while he isn't quite the must-have quantity he once was, he is still very powerful and worth promoting.
 
 While the nuance of his Module selection is beyond the scope of this guide (he’d be the longest write-up here if we dove into it at length), they still need some discussion prior to Mastery. He has two which are both very powerful but in different ways. CCR-Δ gives him Necrosis with tons of extra damage, while CCR-Y supercharges his cycle. There isn’t a clear winner between them, and the decision between them largely depends on playstyle and current roster. Relevant to this guide, while Logos’s Masteries are extremely powerful, CCR-Δ is actually a bigger upgrade than his Masteries. So if you think Δ is to be your choice, prioritize that first. If you think Y is to be your choice, prioritize S3M3 first instead. In either case, one of his Modules should be considered a high priority upgrade in addition to S3M3!
 
@@ -242,9 +242,9 @@ Pass on his S1. All Mystic Casters have a skill similar to this, and it is theor
 
 ### Goldenglow
 
-{{< mastery-table-enhanced id="377_gdglow" rows="S3M3,S,S,Breakpoint - S3M1" >}}
+{{< mastery-table-enhanced id="377_gdglow" rows="S3M3,S-,A,Breakpoint - S3M1" >}}
 
-Goldenglow is one of the longer lasting old units, and for good reason. While she's never been the highest DPS Caster, her global range and solid RES-ignore has seen her value hold fairly steady. Even with direct competition now, it's a role often useful in multiples, not to mention that competition (as of this writing) is a limited unit. It means Goldenglow has held some decent priority for a unit her age, and should continue to do so for quite a while still, albeit declining slightly.
+Goldenglow is one of the longer lasting old units, and for good reason. While she's never been the highest DPS Caster, her global range and solid RES-ignore has seen her value hold fairly steady. Even with direct competition now, it's a role often useful in multiples, not to mention that competition (as of this writing) is a limited unit. It means Goldenglow has held some decent priority for a unit her age, and should continue to do so for quite a while still, albeit with a steady decline as more units push into her niche.
 
 If anything, the powercreep of the modern metagame has made the priority decision with Goldenglow quite easy. Her global range is on her S3, which makes it her primary. If you don't have Lappland the Decadenza, it's a pretty high priority skill since that value is quite rare. And if you do have Lapp2, it's still a reasonable consideration! Meanwhile that powercreep means her secondary skills are desire-only these days. They've always been on the weaker side for different reasons, but now look even worse in comparison.
 
@@ -312,7 +312,7 @@ Last, her ISW-α Module is worth a brief discussion to avoid some confusion, alt
 
 ### Ceobe
 
-{{< mastery-table-enhanced id="2013_cerber" rows="S2M3,S- *,S *" >}}
+{{< mastery-table-enhanced id="2013_cerber" rows="S2M3,A+ *,S- *" >}}
 
 \* *Note that Ceobe’s S2 is graded assuming she has her CCR-X Module at level 3. If you do not plan to get this Module fully upgraded, treat the priority of this skill significantly lower.*
 

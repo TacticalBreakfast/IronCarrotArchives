@@ -23,7 +23,7 @@ tags = ['Mastery', 'Medics', 'Arknights', 'Guide', 'Skill Priority']
 
 ### Kal'tsit Esperanta
 
-{{< mastery-table-enhanced id="1052_kalts2" rows="S2M3,S++,S++|S3M3,A-,S" en_link="https://sanitygone.help/en/operators/kaltsit%C2%B7esperanta/" cn_link="https://prts.wiki/w/%E5%87%AF%E5%B0%94%E5%B8%8C%C2%B7%E6%80%9D%E8%A1%A1%E6%89%98">}}
+{{< mastery-table-enhanced id="1052_kalts2" rows="S2M3,S++,S++|S3M3,A-,S" en_link="https://sanitygone.help/en/operators/kaltsit-esperanta/" cn_link="https://prts.wiki/w/%E5%87%AF%E5%B0%94%E5%B8%8C%C2%B7%E6%80%9D%E8%A1%A1%E6%89%98">}}
 
 Kal'tsit makes her extremely predictable return to Rhodes Island with an annoying non-standard character in her name¹ that isn't on my keyboard and... is still a Medic that does True Damage. I'm not sure what I expected. In any case, her new form is incredibly powerful, albeit in a slightly subtle way. I say subtle because while AoE True Damage isn't exactly subtle itself, the total value of her kit including that True Damage, strong AoE healing, control, permanent Take-Off that makes her immune to most damage and mechanics, and an Advanced flex skill, come together in a very powerful and flexible package that tends to be even more than the sum of the parts. Especially considering Medics tend to be fairly rare, Kal'tsit dot Esperanta should be meta for a good long while.
 
@@ -63,7 +63,7 @@ Last, pass on her S1 which has almost no upside compared to her S3. It's a bit p
 
 ### Mon3tr
 
-{{< mastery-table-enhanced id="4179_monstr" rows="S3M3,S++,S++|S2M3,A+,A+" >}}
+{{< mastery-table-enhanced id="4179_monstr" rows="S3M3,S+,S+|S2M3,A,A+" >}}
 
 Despite the fact Chain Medics seemed like a weak meme with the first two attempts, Mon3tr is a ridiculously powerful unit. Her Reconstruction works around a lot of the problems with the archetype, and she has a massive amount of role compression. Like her predecessor, she is a powerful source of True Damage, but brought up to modern DPS standards. But unlike her predecessor, she also flexes into one of the best buffers in the game, with ridiculous team healing to boot (in both roles)!
 
@@ -97,19 +97,19 @@ Last is her S2. It's not a bad skill, but is too situational to be particularly 
 
 ### Reed the Flame Shadow
 
-{{< mastery-table-enhanced id="1020_reed2" rows="S2M3,S,S-|S3M3,S-,S-" >}}
+{{< mastery-table-enhanced id="1020_reed2" rows="S2M3,S-,A+|S3M3,S-,A+" >}}
 
-Reed the Flame Shadow is one of the most powerful Casters in the game, which is weird since she's here in the Medic section. Her blend of extreme healing and damage is a powerful combination. However, she's also a bit unusual when it comes to priority. She was among the most powerful options on her release, but while she hasn't really been powercrept, she does have more competition, which makes aspects of her kit seem more awkward than on her release. Now to be clear, Reed2 is still an absurdly powerful unit. While there's nuance to convey here, she is still near the top in terms of priority. Instead, she's just not *quite* as absurd as she was on her release.
+Reed the Flame Shadow is one of the most powerful Casters in the game, which is weird since she's here in the Medic section. Her blend of extreme healing and damage is a powerful combination. However, she's seen a continual decline in her value as the power ceiling rises. While she is still a very powerful unit, she has a lot more competition now, which makes aspects of her kit seem a lot more awkward than on her release.
 
-This problem in priority is further shown in her skill selection. Reed2 has two extremely strong skills, both of which have extremely large Mastery gains. This makes her one of the highest graded M6s in the game. However, both skills also have a touch of awkwardness in them, so even the starting point with her isn't straightforward, and you'll have to make a judgement call here based on your own needs and playstyle. The bottom line with Reed2 is to do both skills with a high priority, and the only question comes down to where you start.
+Her priorities are further complicated by her skill selection. Reed2 has two extremely strong skills, and both have extremely large Mastery gains. That has two consequences. First, there’s really no clear choice but to do the expensive M6 with her. While many players prefer to stick to a single skill per unit, you’ll miss out on a lot of Reed2’s power if you do. And second, her strong gains keep her grades a touch higher than a unit of her current power would normally be.
 
-Many people start with her S3. It's her flashiest skill and is probably the one you've seen used in various highlight clips. It's her skill that behaves most like how a "classical" Caster skill should, and also happens to have some ridiculously strong gains over Mastery. The DPS difference between SL7 and S3M3 is over 50% when a more typical value is closer to 15%! However, the "special" part of the skill that makes those highlight clips is the spread, which only tends to work on swarms of weaker enemies. Of course, it's still a great skill against harder targets or it wouldn't be graded in the S-tier of Masteries, but it's also that situation mentioned above where it's not as special as it once was either. There's a lot of skills that do great DPS against hard targets now, often with RES-shred which Reed2 lacks, or more utility than her the inconsistent Incantation Medic healing.
+Many people start with her S3. It's her flashiest skill and is probably the one you've seen used in various highlight clips. It's her skill that behaves most like how a "classical" Caster skill should, and also happens to have some ridiculously strong gains over Mastery. The DPS difference between SL7 and S3M3 is over 50% when a more typical value is closer to 15%! However, the "special" part of the skill that makes those highlight clips is the spread, which only tends to work on swarms of weaker enemies. Of course, it's still a great skill against harder targets or it wouldn't be graded in the S-tier of Masteries, but it's also that situation mentioned above where it's not as special as it once was either. There's a lot of skills that do great DPS against hard targets now, often with RES-shred which Reed2 lacks, or more utility than her inconsistent Incantation Medic healing.
 
 Meanwhile, her S2 has a far higher DPS and HPS ceiling. In ideal circumstances, it can have over double the DPS and HPS of her S3, but it also requires some setup considerations. Those aren't as bad as you might think. Even if there is only one blocker's worth of fireballs, it still has better performance than S3, but some people will find it unpalatable still, and there are cases where it just can't be used at all either, not to mention a more restrictive effective range since the fireballs don't move. Masteries on her S2 aren't as absurd as her S3 are (a "mere" ~25% increase), but are still well above average.
 
 Pass on her S1. While Swift Strike is one of the better generic skills, it doesn't particularly take advantage of anything Reed2 does. Most of Reed2's value is in her skills, so with S1 she's a rather generic unit of no special value. The only reason to Master it is completionism if Reed2 is waifu.
 
-{{< last-updated "2025-11-24" >}}
+{{< last-updated "2026-12-29" >}}
 
 
 ### Lumen
@@ -129,7 +129,7 @@ Probably pass on his S2. While it is potentially useful, the problem is it only 
 
 ### Kal'tsit
 
-{{< mastery-table-enhanced id="003_kalts" rows="S3M3,S+,S|S2M3,B+,B" >}}
+{{< mastery-table-enhanced id="003_kalts" rows="S3M3,S,S-|S2M3,B+,B" en_link="https://sanitygone.help/en/operators/kaltsit/">}}
 
 \* *Note that Kal'tsit has a specialized IS Module, however unlike many with these Modules, the impact of it on Kal'tsit doesn't change her evaluation. She is solid already, and the Module is of a similar power level, so special consideration for IS is not needed.*
 
@@ -352,7 +352,7 @@ S1 meanwhile is her healing skill. These are typically low priority investments,
 
 For low rarity Medic needs, Perfumer and Sussurro will have you covered for a vast majority of the game, and a far lower cost since they work great at just E1 SL7. However, when you become more established and have the ability to expand to more “flex” options, Purestream becomes a great alternative choice. She got a great Module that strongly enhances her healing potential that makes her a very viable option in a variety of circumstances, primarily niches and IS. However, that Module costs resources, as does the E2 promotion to unlock it, which makes Purestream less generally valuable than Perfumer and Sussurro, not to mention those two will also frequently be more effective.
 
-To clarify a few things, Purestream is currently (as of this writing) getting a lot of attention due to the release of IS#6. This is because she counts as a Yan Operator for purposes of passing one of the Sui’s Remnant nodes. For this, she works fine at E1, despite her great Module, so don’t feel pressured to spend those extra resources if that’s your only goal. She is also less generally viable across the other iterations than Sussurro and Perfumer, so should be third in terms of overall 4★ IS Medic priority. However, there are various strategies where Purestream is viable as a promotion, so it’s definitely reasonable to go that extra mile as well.
+To clarify a few things, Purestream got a lot of attention due to the release of IS#6. This is because she counts as a Yan Operator for purposes of passing one of the Sui’s Remnant nodes. For this, she works fine at E1, despite her great Module, so don’t feel pressured to spend those extra resources if that’s your only goal. She is also less generally viable across the other iterations than Sussurro and Perfumer, so should be third in terms of overall 4★ IS Medic priority. However, there are various strategies where Purestream is viable as a promotion, so it’s definitely reasonable to go that extra mile as well.
 
 That out of the way, both of her skills are viable Mastery targets, and the preference largely comes down to gameplay style and why you’re using her. S2 tends to be her favored skill in IS. The burst simply tends to be more useful there, despite the high SP cost. While S1 is also valuable, the relatively high SP cost for that type of skill tends to even things out in regards to S2’s downtime. Meanwhile, if you’re using her in niche clears, S1 tends to be favored. The high insta-heal for everyone in range is a useful tool for handling high burst damage mechanics that the lower rarities can sometimes struggle with, 4★s especially.
 

@@ -44,7 +44,7 @@ Grandpa phoenix is decent enough for a welfare Defender, but not particularly po
 
 However, he's a really cool character and is still plenty usable! If you think he's cool enough to raise, he's a pretty decent M6 consideration thanks to strong gains on both skills, however S3 does stand above.
 
-S3 is his main skill and where you should start Mastery. It has a lot going for it with some pretty serious Mastery gains. The buff to his bulk is notable, it cycles fast, it has a larger range to take advantage of his base Module effect, the extra ammo is an amazing buff to Lemuen if you're running Laterano-teams, and it's pretty decent at killing trash so your DPS can focus on the harder targets. All of those aspects improve over Mastery. It actually has a rare S3M2 breakpoint where his counter-attack interval drops by a large amount, but it isn't labeled as a breakpoint for the grades here since that isn't the key part of his skill and 6★ M2s are still quite expensive. However, before investing, remember that most of these roles are usually better found elsewhere. While these are all useful tools, he's not amazing at any of them either.
+S3 is his main skill and where you should start Mastery. It has a lot going for it with some pretty serious Mastery gains. The buff to his bulk is notable, it cycles fast, it has a larger range to take advantage of his base SPT-X Module effect, the extra ammo is an amazing buff to Lemuen if you're running Laterano-teams, and it's pretty decent at killing trash so your DPS can focus on the harder targets. All of those aspects improve over Mastery. It actually has a rare S3M2 breakpoint where his counter-attack interval drops by a large amount, but it isn't labeled as a breakpoint for the grades here since that isn't the key part of his skill and 6★ M2s are still quite expensive. However, before investing, remember that most of these roles are usually better found elsewhere. While these are all useful tools, he's not amazing at any of them either.
 
 His S2 might have caught your eye thanks to the revive, but it’s really just a gimmick. Revive effects always seem like they should be very powerful, but are rarely useful in practice. In Sankta Miksaparato's case, the high ammo cost, even at S2M3, means planning is needed to actually make use of it, and if you're putting that much planning effort into it just... don't get him killed in the first place. It also has a very long cycle, especially compared to his S3. It rarely sees use, even in niches so it’s pretty much only a husbando skill. However, it does have a higher DEF multiplier than S3 and some pretty strong Mastery gains, so it’s not a garbage-tier skill either.
 
@@ -63,7 +63,7 @@ Yu has two valuable skills, and the main one really depends on the type of playe
 
 That said, the general suggestion for starting Mastery with Yu should still be his S2. The teleport feature on it is what makes Yu special in the meta, but it has more value than just being a gimmick to break stages with. It can stall on a short cooldown or drag enemies into your DPS unit’s range, for just two examples. It’s a highly flexible and powerful utility that no one else can do!
 
-S2 Mastery is fairly valuable too. It doesn’t directly influence the teleport, but it does have a significant influence on how quickly he can trigger Burn, which is quite important since he is frequently teleporting multiple dangerous enemies on top of his own head. With S2M3 at ANY E2 level, he can trigger Burn in 4 seconds. At SL7, he’d need to be E2 77 to reach this breakpoint. And at E2 90 S2M3, he can manage in just 3 seconds. There’s also initial windup to consider, improving from 15 SP at SL7 to a mere 6 at M3.
+S2 Mastery is fairly valuable too. It doesn’t directly influence the teleport, but it does have a significant influence on how quickly he can trigger Burn, which is quite important since he is frequently teleporting multiple dangerous enemies on top of his own head. With S2M3 at ANY E2 level, he can trigger Burn in 4 seconds. At SL7, he’d need to be E2 77 to reach this breakpoint. And at E2 90 S2M3, he can manage in just 3 seconds. These numbers further change with his PRP-X Module, although getting into all the permutations is beyond the scope (and capability) of this guide, since the fundamental point here is that his S2 Masteries are valuable. There’s also initial windup to consider, improving from 15 SP at SL7 to a mere 6 at M3, which is another strong gain.
 
 Now, while this is Yu’s most meta use, it won’t appeal to everyone. An M3 is a fairly high cost for a skill that will sometimes just kill him if you aren’t careful, with a gimmick that is most valuable in advanced gameplay. For many people, the highlight of having Lappland throw flaming wolves from across the map is more in line with what they want. In that case, it’s not unreasonable to start with his S3. It is a rare case where a Caster can actually benefit from the RES reduction Burn gives since they’re the one applying the Burn in the first place through Yu’s firewall. There’s some nice ancillary benefits too since he gets a ton of bulk, global regen for everyone, and the powerful (albeit RNG dependent) effect of removing projectiles.
 
@@ -108,7 +108,7 @@ Her S1 may be worth a look if you really like Jessica or AFK skills. Mastery dro
 
 ### Penance
 
-{{< mastery-table-enhanced id="4065_judge" rows="S3M3,A+,A+" >}}
+{{< mastery-table-enhanced id="4065_judge" rows="S3M3,B+,B+" >}}
 
 I'm not personally the biggest fan of Juggernauts. They're often among the most powerful enmity (unhealable) units, but they also tend to be a bit all or nothing. When they line up well with what you need to do, they're amazing, and when they don't they're just expensive dead-weight. Between the two 6★s, Penance leans more towards the DPS side of things. She uses Barriers instead of healing, which often makes her a war of attrition. If a stage is set up such that she has a steady stream of fodder to maintain her Barrier she can often essentially solo a stage. If not, she looks a lot more like that expensive liability.
 
@@ -136,7 +136,7 @@ So to summarize, the suggestion with Horn is S1M1 followed by either S1M3 or S2M
 
 ### Mudrock
 
-{{< mastery-table-enhanced id="311_mudrok" rows="S2M3,A+,A,Breakpoint - S2M1|S3M3,B,B+" >}}
+{{< mastery-table-enhanced id="311_mudrok" rows="S2M3,A,A-,Breakpoint - S2M1|S3M3,B,B+" >}}
 
 I'm not personally the biggest fan of Juggernauts. They're often among the most powerful enmity (unhealable) units, but they also tend to be a bit all or nothing. When they line up well with what you need to do, they're amazing, and when they don't they're just expensive dead-weight. Between the two 6★s, Mudrock leans more towards the laneholder side of things. Her shields make for both tremendous bulk and sustain, a combination that can often let her solo hold enemies that other laneholders can't.
 
@@ -170,9 +170,9 @@ Back in the day, we used to cope that Eunectes was alright despite her awkward a
 
 This is all to say, Eunectes' Mastery priority is near as low as it gets among the 6★s and the best advice you should take away from this write-up is to look elsewhere. However, if you're looking for something a bit different, she's at least usable with a few niches here and there. The main focus should be on her S3 which has by far the biggest impact. The Mastery gains on it are fairly strong too, particularly ATK which has above average gains, and on the regeneration which doubles between SL7 and M3.
 
-Her other skills just don't have as big of impact as her S3, which makes the choice fairly straightforward. Instead, a Module should be the secondary investment. However, if you're looking to get the absolute maximum out of the sexy snake, look at her S2. It has a long continuous Stun that can occasionally be very useful. However, the Mastery gains on it aren't especially great for that purpose either so it's a very fringe option on an already fringe and expensive 6★.
+Her other skills just don't have as big of impact as her S3, which makes the choice fairly straightforward. Instead, a Module should be the secondary investment (both have value, but probably HES-X). However, if you're looking to get the absolute maximum out of the sexy snake, look at her S2. It has a long continuous Stun that can occasionally be very useful. However, the Mastery gains on it aren't especially great for that purpose either so it's a very fringe option on an already fringe and expensive 6★.
 
-It is worth a minor note that her RA specific Module is decent for that mode. However, it isn’t recommended to spend all the resources on Eune just for that. She's still quite poor elsewhere, and the powerspike leading up to RA3 along with more limited teamspace means her combat-oriented Module isn't even especially good in the most recent iteration anymore.
+It is worth a minor note that her RA specific Module is decent for that mode. However, it isn’t recommended to spend all the resources on Eune just for that. She's still quite poor elsewhere, and the powerspike leading up to RA3 along with more limited teamspace means her combat-oriented RA-α Module isn't even especially good in the most recent iteration anymore.
 
 {{< last-updated "2026-11-07" >}}
 

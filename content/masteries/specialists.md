@@ -70,7 +70,7 @@ That will be where almost everyone should start, and probably where a large majo
 
 If you do choose to invest further with Thorns2, most would probably consider his S3 next for Mastery, but it is remarkably clunky. So clunky in fact, many may want to pass on it despite some good results and consider his S1 instead. It can be daunting to read at first, but he basically forms a debuff field using the outline of your deployed Operators in his range. Any enemy in this field takes a massive hit to their DEF, RES, and ATK, plus some hefty damage. The RES debuff here is particularly notable since RES debuffing is generally pretty rare.
 
-There’s lots of notable details with S3. First, the SP cost isn’t as bad as it looks. Remember that Alchemists begin to recharge SP immediately, so compared to a typical skill, the downtime is an actually pretty impressive 34 SP at S3M3 that gets even better with his Module. Second, there is a breakpoint at S3M1 which expands the size of the shape he can make (by allowing more targets). While the base three is usually sufficient, the expansion to four can open up many more options for the cost. Third, remember, the RES-shred will benefit the skill’s own damage, so Thorns2 can actually dole out pretty meaningful damage himself against tough targets using S3. It’s not just a debuff skill!
+There’s lots of notable details with S3. First, the SP cost isn’t as bad as it looks. Remember that Alchemists begin to recharge SP immediately, so compared to a typical skill, the downtime is an actually pretty impressive 34 SP at S3M3 that gets even better with his ALC-X Module. Second, there is a breakpoint at S3M1 which expands the size of the shape he can make (by allowing more targets). While the base three is usually sufficient, the expansion to four can open up many more options for the cost. Third, remember, the RES-shred will benefit the skill’s own damage, so Thorns2 can actually dole out pretty meaningful damage himself against tough targets using S3. It’s not just a debuff skill!
 
 Now that said, as noted, it is extremely clunky to use or it would be graded much higher. He needs at least one other Operator in his expanded range¹ but that forms a simple line and he needs at least two for expanded coverage. It requires a lot of thought to optimize and is still primarily a debuff field, meaning additional damage is also needed to take advantage of it. With so much broken DPS these days that simply doesn’t need the help, those are actually pretty sizable requirements when you could simply add more DPS units for the same or better effect most of the time. His debuff is very powerful, but simply, debuffing itself is not the typical meta choice.
 
@@ -91,11 +91,13 @@ Oh Crownslayer. On her release, she was a joke of a welfare, which was sort of f
 
 In any case, a bit of caution is still warranted. Crownslayer is now a pretty good unit, but not a meta one either. A lot of the flaws of her kit still remain, such as low damage and troubles with swarms. She's also really expensive, requiring both S3M3 and a fully upgraded EXE-Y Module to reach that threshold. However, if you're willing to make that level of investment, she's quite usable now!
 
-As mentioned, she requires both Mastery and Module. The key is that her S3M3 applies a 4 second Stun, but only every 6 seconds. The mod3 effect of her EXE-Y Module extends that Stun by 50% though, so now she can Stun at 100% uptime (minus a few animation frames) against up to three targets. A 3-target 100% uptime Stun on a 18 second downtime is pretty good! She absolutely needs both investments to make it work though, thus accounting for her relatively high Mastery grades, or it is far less effective and she returns to her old malaise.
+As mentioned, she requires both Mastery and Module. The key is that her S3M3 applies a 4 second Stun, but only every 6 seconds. The mod3 effect of her EXE-Y Module extends that Stun by 50% though, so now she can Stun at 100% uptime (minus a few animation frames) against up to three targets. A 3-target 100% uptime Stun on a 18-second downtime¹ is pretty good! She absolutely needs both investments to make it work though, thus accounting for her relatively high Mastery grades, or it is far less effective and she returns to her old malaise.
 
 Somewhat interestingly, her Mastery gains on S3 are actually absurdly good which is usually a matter that warrants extra discussion in this guide. However, in this case it ends up being academic because the only number that matters is the final M3 number. Anything less than the 4s number is unusable, so big gains or small, the suggestion would have been the same!
 
 Her other skills are not really worth considering. Her special value is in that Stun duration. However, they may find some occasional use if you really love her. S2 has a breakpoint at M1 that will be worth grabbing. However, its main use is in her dodge field which doesn't improve beyond that breakpoint. Only the damage improves which is terrible, so don't invest further unless you just want to show off the M9. Meanwhile, S1 used to be the old suggestion simply due to lack of options, but now that S3 is viable, it's just a typical DPS skill with some dodge, things better found elsewhere for less cost.
+
+¹ It's actually less than that since her Stun duration extends beyond the skill duration, but by how much varies with the order of targets and their movement, so the "18 seconds" here is just a simplification.
 
 {{< last-updated "2025-12-06" >}}
 
@@ -117,11 +119,11 @@ So that in mind, you may want to consider her S3 as a secondary Mastery instead,
 
 ### Ela
 
-{{< mastery-table-enhanced id="4123_ela" rows="S3M3,S++,S++,Breakpoint - S3M1|S2M3,C,C,Breakpoint - S2M1" >}}
+{{< mastery-table-enhanced id="4123_ela" rows="S3M3,S+,S+,Breakpoint - S3M1|S2M3,C,C,Breakpoint - S2M1" >}}
 
 Despite being a Trapmaster, Ela is more akin to a modern Marksman. She specializes in high DPS via dealing rapid fire hits at a low DP cost. But unlike the older Marksman, she hits hard and brings strong team utility via her mines which allow her to place Fragile and control almost anywhere on the map. In total, it makes Ela an extremely meta and powerful Operator for both everyday and Advanced use.
 
-While there is a lot of nuance with Ela's total kit and optimal usage, her Masteries are straightforward. S3 is by far her best skill and is the key to why she is so good, and likely the only one most players will want to spend their resources on. Her fully upgraded Module should be your target after Mastery instead of a secondary skill! Her S3 has so much going for it that it's hard to address it all in a write-up this size, but suffice to say, it deals a boatload of damage (with ammo!) on a rapid cycle, with tons of utility. The gains on it are not actually too crazy among the S++ tier of skills, but Ela is so good that it is still a top priority skill.
+While there is a lot of nuance with Ela's total kit and optimal usage, her Masteries are straightforward. S3 is by far her best skill and is the key to why she is so good, and likely the only one most players will want to spend their resources on. Her fully upgraded Module should be your target after Mastery instead of a secondary skill! Her S3 has so much going for it that it's hard to address it all in a write-up this size, but suffice to say, it deals a boatload of damage (with ammo!) on a rapid cycle, with tons of utility. The gains on it are not actually too crazy for a high-tier skill, but Ela is so good that it is still a top priority skill.
 
 Note that she does have a breakpoint on her S3, although as far as breakpoints go, it's fairly low value. At S3M1 the Fragility gains 5% and lasts a second longer. Those differences will be somewhat tough to notice alone. Were these gains on her off skill, this guide probably would not note them. However given how strong Ela is and that S3 is her best skill, it's worthwhile to grab ASAP regardless.
 
@@ -157,7 +159,7 @@ As for her ISW Module, as alluded to in the rest of the write-up, it’s on the 
 
 ### Kirin R Yato
 
-{{< mastery-table-enhanced id="1029_yato2" rows="S3M3,S++,S++|S2M3,S+,S-|S1M3,None,C" >}}
+{{< mastery-table-enhanced id="1029_yato2" rows="S3M3,S+,S+|S2M3,S+,S-|S1M3,None,C" >}}
 
 At the time, there was a lot of debate on who was better since they came out so close together, Kirin R Yato or Texas the Omertosa. The time since has handed that victory pretty clearly to Yato2. Her crazy range and invulnerability have just held up better as powercreep has gone wild. Texas2, of course, has held up fine, and more FRDs are never bad, but this section isn’t about her. To the point now, Yato2 is one of the highest graded M6s in this guide, and has remained so even after the large scale guide overhaul, and that seems unlikely to change looking ahead too.
 
@@ -167,18 +169,18 @@ That said, her S3 does tend to be her primary skill, although only barely. She c
 
 Her S2 meanwhile has less range but significantly more DPS. Like an absurd amount more. While she isn’t immune to damage like she is with S3, she’s similarly immune to control still which adds significantly to the value. Since her range is more restricted, it’s *slightly* more situational, and you have to use a little bit of brains to avoid her instantly dying at times, but the results are well worth it. The DPS gains are better than S3, but similarly, the skill is simply too powerful to give that a lot of weight.
 
-Last, her S1 has some interesting applications that make it a fringe option to consider. It can be thought of as something like a Fast-Redeploy Exusiai1; it has insane DPS and total damage, but only against relatively low-DEF targets. However, places that it shines over her other skills are rare so Mastery investment is a luxury. On top of her frailty that will make it hard to exploit in the first place (she is not immune to anything as with S2 or S3, the base damage at SL7 is usually strong enough already.
+Last, her S1 has some interesting applications that make it a fringe option to consider. It can be thought of as something like a Fast-Redeploy Exusiai1; it has insane DPS and total damage, but only against relatively low-DEF targets. However, places that it shines over her other skills are rare so Mastery investment is a luxury. On top of her frailty that will make it hard to exploit in the first place (she is not immune to anything as with S2 or S3), the base damage at SL7 is usually strong enough already.
 
 {{< last-updated "2025-12-06" >}}
 
 
 ### Texas the Omertosa
 
-{{< mastery-table-enhanced id="1028_texas2" rows="S3M3,S+,S+|S2M3,A+,A+" >}}
+{{< mastery-table-enhanced id="1028_texas2" rows="S3M3,S-,S-|S2M3,A+,A+" >}}
 
-Texas the Omertosa is a powerful unit, although one that has declined ever so slightly as the power levels of the game have increased. While Kirin R Yato has maintained nearly all of her value, Texas2’s DPS and utility don’t look quite as good as they did on her release. That perception at the time was absurdly high with her. She really marks the beginning of the modern powercreep era. So this isn’t a huge knock against her and you should not come away from this blurb thinking she’s bad! She most certainly is not! FRDs are an eternally useful archetype, and Texas2 is still very powerful with strong damage and great utility. It’s just not *as* strong as it used to be is all.
+Texas the Omertosa is a powerful unit, although one that has declined as the power levels of the game have increased. While Kirin R Yato has maintained nearly all of her value, Texas2’s DPS and utility don’t look quite as good as they did on her release. That perception at the time was absurdly high with her. She really marks the beginning of the modern powercreep era. So this isn’t a huge knock against her and you should not come away from this blurb thinking she’s bad! She most certainly is not! FRDs are an eternally useful archetype, and Texas2 is still very powerful with strong damage and great utility. It’s just not *as* strong as it used to be is all.
 
-To that end, her S3 has pushed ahead in terms of Mastery priority. She used to be one of the highest graded M6s in this guide, but really it’s her S2 that’s declined more while her S3 has retained its value. That’s because, while it has lower damage, it has a ton of control. The micro-stuns from her sword-rain occur fast enough that she interrupts most attacks, allowing her to effectively stop a lot of incoming damage while also dealing still strong Arts damage. Mastery is very valuable too because in addition to damage, she gains an extra target at S3M3, so her S3 Masteries are still extremely valuable.
+To that end, her S3 has pushed ahead in terms of Mastery priority. She used to be one of the highest graded M6s in this guide, but really it’s her S2 that’s declined more while her S3 has retained more of its value (although it too is beginning to decline). That’s because, while it has lower damage, it has a ton of control. The micro-stuns from her sword-rain occur fast enough that she interrupts most attacks, allowing her to effectively stop a lot of incoming damage while also dealing still strong Arts damage. Mastery is very valuable too because in addition to damage, she gains an extra target at S3M3, so her S3 Masteries are still extremely valuable.
 
 Her S2 meanwhile has typically been her DPS skill, but that DPS is the part that doesn’t look as great as it used to be in an era where every other unit has absurd levels of DPS, especially since most of it is restricted to a single target. Her damage is still solid though and Texas2 is a good enough unit that it’s still a relatively high priority Mastery. After all, most of those new absurd DPS units aren’t FRDs! However, these days S2 is often used more for its RES-shred as opposed to its damage, which is more situational. Mastery on it is very valuable though. The DPS gain isn’t actually as big as you might think from the numbers, but she gains significantly to the RES-shred which alone is worthwhile.
 
@@ -197,7 +199,7 @@ Should you be one of the few brave enough to pursue Dorothy, she is a very stron
 
 S2 is a similarly solid skill. Its control is significantly better. As mentioned it has fairly comparable damage, but is still lower, is Physical (which tends to scale worse than Arts at Dorothy’s amount of ATK), and doesn’t chain which makes it *slightly* more situational than her S3. However, it is still a great skill and the Bind that can be placed anywhere on the map will often make it the more useful skill. Mastery is again very valuable on it thanks to some pretty significant Bind uptime improvements, on top of more damage and that ever important cycle time.
 
-You likely won't want to bother with her S1. It's best focused on single hard targets, which just isn't the value of her kit as well as being hard to execute. It will likely only ever find value with hardcore Dorothy users. However, it does look a bit more appealing if you also plan to maximize her Module. The higher multiplier gets more value out of the crit mines, which does increase the value of that fringe potential.
+You likely won't want to bother with her S1. It's best focused on single hard targets, which just isn't the value of her kit as well as being hard to execute. It will likely only ever find value with hardcore Dorothy users. However, it does look a bit more appealing if you also plan to maximize her TRP-Y Module. The higher multiplier gets more value out of the crit mines, which does increase the value of that fringe potential.
 
 {{< last-updated "2025-12-06" >}}
 
@@ -397,7 +399,7 @@ However, it’s worth noting that neither of her Masteries are all that valuable
 
 \* *Note Tin Man's IS grade is specific to IS#5 due to his iteration specific Talent. He does not have special value in the other iterations.*
 
-Much of Tin Man’s meta value is tied to his IS#5 specific Talent, which is quite potent and alone makes him worth using. However, as it happens, he’s pretty good on his own merits too. His blend of healing and damage on a big range and a startlingly good uptime makes him a pretty decent unit, even outside of IS#5! Although it’s important to note as we move on from IS#5 that he is ultimately held back by his rarity. While he’s perfectly usable in the general game, that’s mostly in niche value as opposed to strict meta value.
+Much of Tin Man’s meta value is tied to his IS#5 specific Talent, which is quite potent and alone makes him worth using. However, as it happens, he’s pretty good on his own merits too. His blend of healing and damage on a big range and a startlingly good uptime makes him a pretty decent unit, even outside of IS#5! Although it’s important to note as we've moved on from IS#5 that he is ultimately held back by his rarity. While he’s perfectly usable in the general game, that’s mostly in niche value as opposed to strict meta value.
 
 His value is primarily tied to his S2 which blends both solid damage and healing in a charge based skill, and should be your first target for Mastery. It improves most aspects of his kit, but most importantly, extends the duration by 25% which results in quite a bit more damage and healing. It’s worth noting that, like Shamare, Alchemists begin to recharge immediately since the uptime is tied to the summon itself, so this improvement to uptime does not affect his cycle time at all, but rather greatly improves his net uptime.
 
@@ -751,7 +753,7 @@ Pass on her S1 unless you specifically want to use Snowsant over anyone else. It
 
 There's an old adage in the game that more FRDs are never bad. That's a fact that has kept Waai Fu afloat since she's typically been considered the least valuable of non-6★s, with some pretty unnecessary Masteries and a Talent that often causes trouble instead of helping. However, her effects are decent helidrop utility, so she is definitely not a bad unit! It's mostly just that further investment beyond E1 SL7 doesn't have a lot of value.
 
-A lot of people like to maximize their units though, and Waai Fu is seeing an uptick in value with IS#6. In such a case, both skills are options, but strongly favor her S1 for Mastery. If you plan to use her in IS#6, it's for this skill due to being able to helidrop an ATK debuff, and that debuff does improve over Mastery. It's rare that the difference will matter (or justify the Hope), but it is her best use.
+A lot of people like to maximize their units though, and Waai Fu saw an uptick in value with IS#6. In such a case, both skills are options, but strongly favor her S1 for Mastery. If you plan to use her in IS#6, it's for this skill due to being able to helidrop an ATK debuff, and that debuff does improve over Mastery. It's rare that the difference will matter (or justify the Hope), but it is her best use.
 
 Meanwhile her S2 is helidrop Silence. That's useful too (albeit less useful than the ATK debuff). However, in this case, the extra Silence over Mastery just almost never matters. Cases where 7 seconds aren’t enough but 8 seconds are, are almost non-existent, and the only other gain is a small amount of damage, so there's little reason to pursue Mastery beyond completion's sake, despite being a decent skill.
 
