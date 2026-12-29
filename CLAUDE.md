@@ -17,6 +17,9 @@ hugo build --gc --minify    # production-equivalent build; use to verify templat
 # also archives the outgoing patch (see "Article archive"; --no-archive for test runs)
 python3 tools/build_article_variants.py path/to/202607-wang-raw.md
 
+# Compare the Google Sheet version of the guide with the site (see "Google Sheet sync")
+python3 tools/sheet_sync.py
+
 git submodule update --remote assets/game_img   # manual game-asset refresh (normally automatic, see Submodules)
 
 # Regenerate data/efficiencies/*.json (skips if no input changed; --force to override)
@@ -97,6 +100,27 @@ Every past patch's article links (SG / LD / Reddit), replacing a hand-maintained
 - **The current patch is not in it** — it's on `mostrecent.md`. `build_article_variants.py` adds it when the *next* article is built, reading the live `mostrecent.md` (by then with its final links): title from `## Masteries for …`, links from its `article-links`, month from the units' `en_first_seen` in `release_log.csv` (fallback: the page's publish month, with a note). Missing or `TBD` links are left out with a warning. Rerunning never duplicates: it skips when Most Recent already holds the new patch, or the patch is already archived (by title or any link). Short labels like "(MH2)" are added by hand.
 - **`article-links` and the archive share `partials/ica/article-links.html`**, which skips `TBD` values (the builder's placeholder), so a not-yet-published site shows no button rather than a dead one.
 - Menu entry is under Other Content (front matter, `weight = 50`), deliberately not with the guide pages.
+
+## Google Sheet sync (`tools/sheet_sync.py`)
+
+The guide also exists as a public Google Sheet, `1iJF12O6QOba1dlUVmobwvc1eBZE7FRB6-tKxmZEcG1I`. **The site is the master copy**; the sheet is brought in line after a site update is pushed. The script only reads the sheet (public .xlsx export, no login); edits go through the claude.ai Google Sheets connector.
+
+The sheet is live with no review stage, so always in this order:
+
+1. `python3 tools/sheet_sync.py --save before.xlsx --requests <dir>` (outside the repo) prints the change list and writes one batch of edits per tab.
+2. Show the maintainer the full list, before and after, and **wait for approval. Approval covers that list only.** Offer to try anything unusual on a backup copy first (ask for its link).
+3. Send each tab's file as one `update_spreadsheet` call (a batch applies completely or not at all). `occurrencesChanged` should be 1 for every find/replace. Do the "Needs doing by hand" items and the new Revisions entry separately (newest on top, date in A, text in B).
+4. `python3 tools/sheet_sync.py --verify before.xlsx`, then ask the maintainer to look over the resized boxes.
+
+**Permission prompts are set per machine**, in `~/.claude/settings.json`: `permissions.ask` must list the connector's write tools (`mcp__claude_ai_Google_Sheets__update_spreadsheet`, `update_values`, `update_formulas`, `append_values`, `batch_clear_values`, `insert_dimension`, `copy_sheet_to_another_spreadsheet`). Without it, auto mode can approve a write by itself, and claude.ai's own "Always ask" setting did not apply in VS Code. Check for the rules before the first write on a machine.
+
+Non-obvious things about the sheet:
+
+- **Class tabs:** an operator block has the name in A and the write-up in J on its first row; stars, archetype and pool below in D; then the grade table and `Last Updated: …` in J. Grade columns differ between tables with and without IS, so find them from the header row. A breakpoint label takes the skill's own row and pushes the grades one row down, except where there are none (Puzzle S1M1).
+- **Write-up boxes have a fixed height**, so longer text is cut off. Resize only the empty spacer row at the bottom of the box, which leaves the grade table alone. Text wraps at about 138 characters, 18px a line, and about 24px of spare room looks right; too tall is also wrong. The script measures this with the font's real character widths. Revisions rows size themselves, even though the API reports 21px.
+- **Formatting:** asterisk notes are in real italics, but emphasis inside a write-up is a literal `*word*`. Rewriting a cell can drop its links and italics, so set `textFormatRuns` again in the same batch (positions are in UTF-16 units).
+- **Differences that are there on purpose** are listed at the top of the script; add to that list rather than "fixing" them. Revision notes about only the web or only the sheet version also differ.
+- `last-updated` changes only for major, confident rewrites, never for grade-only changes or small fixes, and the sheet copies the site's date.
 
 ## Search
 
