@@ -8,7 +8,7 @@ excludeFromRSS = true
 weight = 8
 [params]
   author = 'TacticalBreakfast'
-  topic = 'Other Content'   # lists the page on the homepage
+  topic = 'Other Guides'   # lists the page on the homepage
 showDate = false
 showAuthor = false
 

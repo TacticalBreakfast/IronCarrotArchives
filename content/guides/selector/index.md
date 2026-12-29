@@ -4,18 +4,21 @@ date = 2026-10-10T16:25:00-04:00
 draft = false
 summary = "Recommendations for the paid 6★ Standard and Kernel selectors: tiered picks, blurbs on the top units, and what to check before you spend."
 tags = ['Arknights', 'Guide', 'Selector']
-# Position in the homepage "Other Guides and Content" list (Blog is 3, Tier List is 5).
+# Position in the homepage "Other Guides" list (Tier List is 50, so it stays last).
 # Must stay above [params]: in TOML, keys below a [table] header belong to that table.
 weight = 4
 # Header image at the top of the page. The image is featured.png (or .jpg) in this
-# folder — the same file is used for social previews (Twitter/Bluesky/Discord) and,
-# center-cropped, the homepage card. Recommended: 1200x630, subject centred.
+# folder — the same file is used for social previews (Twitter/Bluesky/Discord).
+# Recommended: 1200x630. The homepage card uses cardIcon instead (below).
 showHero = true
 # "big" shows the whole image at its own shape; the default "basic" crops it into a short strip.
 heroStyle = "big"
+# Icon on the homepage card only: a file in this folder, or a path under assets/.
+# Without it, the card shows the header image, center-cropped.
+cardIcon = "icon.png"
 [params]
   author = 'TacticalBreakfast'
-  topic = 'Other Content'
+  topic = 'Other Guides'
 showDate = false
 showAuthor = false
 

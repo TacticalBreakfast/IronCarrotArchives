@@ -5,7 +5,23 @@
 {{ $featured := "" }}
 {{ $featuredURL := "" }}
 
-{{ if not .Params.hideFeatureImage }}
+{{/* `cardIcon` in front matter: an image for the card only, leaving the page's header
+     and social preview on the feature image. A file beside the page's index.md, or a
+     path under assets/. Shown whole (Fit), where feature images are cropped (Fill). */}}
+{{ $icon := "" }}
+{{ with $page.Params.cardIcon }}
+  {{ $icon = or ($page.Resources.Get .) (resources.Get .) }}
+  {{ if not $icon }}
+    {{ warnf "%s: cardIcon %q not found beside the page or in assets/" $page.Path . }}
+  {{ end }}
+{{ end }}
+
+{{ if $icon }}
+  {{ $featuredURL = $icon.RelPermalink }}
+  {{ if not (or $disableImageOptimization (eq $icon.MediaType.SubType "svg")) }}
+    {{ $featuredURL = ($icon.Fit "112x112").RelPermalink }}
+  {{ end }}
+{{ else if not .Params.hideFeatureImage }}
   {{ with $page }}
     {{ with .Params.featureimage }}
       {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") }}
@@ -45,7 +61,7 @@
   {{ end }}
   <div class="mastery-card__inner">
     {{ if $featuredURL }}
-    <div class="mastery-card__icon" aria-hidden="true">
+    <div class="mastery-card__icon{{ if $icon }} mastery-card__icon--whole{{ end }}" aria-hidden="true">
       <img src="{{ $featuredURL }}" alt="" role="presentation" loading="lazy" decoding="async">
     </div>
     {{ end }}

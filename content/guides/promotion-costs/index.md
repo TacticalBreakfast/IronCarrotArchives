@@ -5,7 +5,7 @@ draft = false
 summary = "Arknights promotion and mastery costs for every 4★, 5★ and 6★ operator: E2 elite promotion, M1–M3 skill mastery and module costs, all valued in sanity."
 tags = ['Arknights', 'Guide', 'Efficiency']
 excludeFromRSS = true
-# Position in the homepage "Other Guides and Content" list.
+# Position in the homepage "Other Guides" list.
 # Must stay above [params]: in TOML, keys below a [table] header belong to that table.
 weight = 6
 # Marks this page as the full roster: the search index adds an entry per
@@ -15,7 +15,7 @@ efficiencyRoster = true
 aliases = ['/other/ticketeff/']
 [params]
   author = 'TacticalBreakfast'
-  topic = 'Other Content'   # lists the page on the homepage
+  topic = 'Other Guides'   # lists the page on the homepage
 showDate = false
 showAuthor = false
 

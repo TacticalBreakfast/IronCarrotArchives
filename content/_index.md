@@ -36,6 +36,8 @@ Blog Post - [Welcome to Iron Carrot Archives!](posts/welcome)
 
 {{< list title="The Mastery Guide" cardView=true limit=15 where="Params.topic" value="Mastery Guide" >}}
 
-{{< list title="Other Guides and Content" cardView=true limit=15 where="Params.topic" value="Other Content" >}}
+{{< list title="Other Guides" cardView=true limit=15 where="Params.topic" value="Other Guides" >}}
+
+{{< list title="Other Content" cardView=true limit=15 where="Params.topic" value="Other Content" >}}
 
 {{< list title="Friends of the Site" cardView=true limit=15 where="Params.topic" value="Friends of the Site" >}}

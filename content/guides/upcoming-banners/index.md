@@ -5,12 +5,12 @@ draft = false
 summary = "Current and upcoming Arknights Global Standard and Kernel banners from the datamines, and which operators are in the gold certificate shop."
 tags = ['Arknights', 'Guide', 'Banners']
 excludeFromRSS = true
-# Position in the homepage "Other Guides and Content" list.
+# Position in the homepage "Other Guides" list.
 # Must stay above [params]: in TOML, keys below a [table] header belong to that table.
 weight = 11
 [params]
   author = 'TacticalBreakfast'
-  topic = 'Other Content'   # lists the page on the homepage
+  topic = 'Other Guides'   # lists the page on the homepage
 showDate = false
 showAuthor = false
 

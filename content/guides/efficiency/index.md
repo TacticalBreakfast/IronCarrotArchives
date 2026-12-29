@@ -6,16 +6,18 @@ summary = "How to read the Arknights sanity value pages: what shop pack values a
 tags = ['Arknights', 'Guide', 'Efficiency']
 excludeFromRSS = true
 # Must stay above [params]: in TOML, keys below a [table] header belong to that table.
-# First of the efficiency pages (Promotion & Mastery Costs is 6). Shares 5 with the
-# Tier List; ties sort newest first, so this one comes before it.
+# First of the efficiency pages (Promotion & Mastery Costs is 6).
 weight = 5
-# Header image: featured.jpg in this folder (1200x628), also the social preview
-# and the homepage card. "big" shows the whole image rather than a cropped strip.
+# Header image: featured.jpg in this folder (1200x628), also the social preview.
+# "big" shows the whole image rather than a cropped strip.
 showHero = true
 heroStyle = "big"
+# Icon on the homepage card only: a file in this folder, or a path under assets/.
+# Without it, the card shows the header image, center-cropped.
+cardIcon = "icon.png"
 [params]
   author = 'TacticalBreakfast'
-  topic = 'Other Content'   # lists the page on the homepage
+  topic = 'Other Guides'   # lists the page on the homepage
 showDate = false
 showAuthor = false
 
