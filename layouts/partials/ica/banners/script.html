@@ -1,0 +1,5 @@
+{{- /* ica/banners/script.html — the banner page's script, from the page head (see ica/efficiency/script.html for why there). Input: the page. */ -}}
+{{- if .HasShortcode "banners" -}}
+  {{- $js := resources.Get "js/banners.js" | resources.Minify | resources.Fingerprint (site.Params.fingerprintAlgorithm | default "sha512") -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end -}}

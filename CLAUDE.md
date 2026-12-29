@@ -128,6 +128,18 @@ Behaviour that isn't obvious from any single file:
 - The page is a **bundle** (its own folder) so `featured.png`/`.jpg` beside `index.md` is picked up as the header image (`showHero = true`, `heroStyle = "big"` so the whole image shows — `custom.css` lifts the theme's 50vh cap and clears the header bar), the social preview image, and the homepage card crop. Blowfish only uses page-bundle images named `*featured*`/`*cover*`/`*thumbnail*` for social previews — a `featureimage` param alone doesn't change them; pages without one fall back to `defaultSocialImage`.
 - `last-updated` takes an optional second argument `"month"` for month-precision notes.
 
+## Upcoming Banners page (`content/guides/upcoming-banners/`)
+
+Current and upcoming Standard and Kernel banners, with the gold certificate shop operators marked. Shortcode `banners` (`section="now|upcoming|next"`), partials in `layouts/partials/ica/banners/`, script `assets/js/banners.js`, styles under the `ban-` prefix.
+
+- **Nothing is maintained by hand.** All of it comes from `assets/game_img/processed/gold_shop.json`, built in the assets repo by `parse_gold_shop.py` (its docstring documents the fields; wrong readings are corrected there, in its override CSV). It reads JP data and gives EN dates, so the submodule update that brings new banners also rebuilds the page.
+- **Standard and Kernel only.** Event and collab banners are left out on purpose: they'd need their own reading and upkeep, and the site isn't a wiki replacement.
+- **Sections are decided at build time and again in the browser**, since no build runs when a banner starts or ends: cards move from Upcoming to Now, then disappear.
+- **Not Loaded Yet** is a window, not a guess: it opens when the last loaded banner starts and closes when the first pool runs out of loaded banners. In practice that is 3 or 11 days; over 7 only the end is shown, and past the end it says "due any time now". A Standard Recall is ignored here because it runs beside the normal Standard banner, while a Kernel Recall replaces the Kernel one.
+- **Special banners:** Locating lists every operator the player can choose from (no "Shop" label, as the player picks those too); a Recall folds its possible 6★s away. A normal banner without operators yet says so instead of failing the build.
+- Both sections are in date order; banners starting the same day go Standard, its Recall, Kernel. The sort key is `order` in `data.html`, which the script reuses when moving cards.
+- The script loads from `extend-head-uncached.html` for the same reason as the efficiency one (see "Efficiency pages"). Publish switch: `draft`; menu entry in the page's front matter.
+
 ## Efficiency data (`data/efficiencies/`)
 
 Sanity values of items and operator costs, replacing a retired Google Sheet. Shown on `content/guides/promotion-costs/` (full roster), `content/guides/recent-promotion-costs/`, `content/guides/promotion-stats/`, `content/guides/shop-packs/` and `content/guides/farming-stages/` — see "Efficiency pages" below.

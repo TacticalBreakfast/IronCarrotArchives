@@ -821,6 +821,59 @@ html.dark .eff-farm__icon { border-color: rgba(var(--color-neutral-500), 1); bac
     .eff-farm__banner { height: 6.5rem; }
 }
 
+/* ==========================================================================
+   Banner page — shortcode banners. One card per banner, two across where they
+   fit. Gold border + "Shop" label = in the gold certificate shop.
+   ========================================================================== */
+.ban-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr)); gap: 0.75rem; margin: 1rem 0 1.75rem; }
+.ban-card {
+    padding: 0.75rem 0.6rem 0.85rem; border-radius: 0.6rem;
+    border: 1px solid rgba(var(--color-neutral-200), 1); background-color: rgba(var(--color-neutral-100), 0.6);
+}
+html.dark .ban-card { border-color: rgba(var(--color-neutral-600), 1); background-color: rgba(var(--color-neutral-700), 0.35); }
+.ban-card__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 0.75rem; padding: 0 0.25rem; }
+.ban-card__pool { font-size: 1.1rem; font-weight: 700; }
+.ban-card__dates { font-size: 0.9rem; color: rgba(var(--color-neutral-600), 1); }
+html.dark .ban-card__dates { color: rgba(var(--color-neutral-300), 1); }
+.ban-card__note { margin: 0.4rem 0.25rem 0; font-size: 0.85rem; line-height: 1.4; }
+.ban-card__more { margin: 0.5rem 0.25rem 0; font-size: 0.85rem; }
+.ban-card__more summary { cursor: pointer; font-weight: 600; }
+
+.ban-ops { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 0.95rem 0 0; padding: 0; list-style: none; }
+.ban-ops--small { gap: 0.5rem 0; }
+.ban-op { flex: 0 0 auto; width: 5.25rem; margin: 0; padding: 0; text-align: center; }
+.ban-op--six { width: 7.5rem; }
+.ban-op--small { width: 4.5rem; } /* fits "Degenbrecher" on one line */
+.ban-op__main { display: block; color: inherit; text-decoration: none; }
+a.ban-op__main:hover .ban-op__name { text-decoration: underline; }
+a.ban-op__main:focus-visible { outline: 2px solid rgba(var(--color-primary-500), 1); outline-offset: 3px; border-radius: 0.4rem; }
+.ban-op__icon {
+    position: relative; display: inline-block; vertical-align: top;
+    border: 3px solid rgba(var(--color-neutral-300), 1); border-radius: 0.5rem; background-color: rgba(var(--color-neutral-300), 0.5);
+}
+html.dark .ban-op__icon { border-color: rgba(var(--color-neutral-500), 1); background-color: rgba(var(--color-neutral-800), 1); }
+.ban-op--small .ban-op__icon { border-width: 1px; }
+.ban-op__icon img { display: block; margin: 0 !important; border-radius: calc(0.5rem - 3px); }
+.ban-op--shop .ban-op__icon, html.dark .ban-op--shop .ban-op__icon { border-color: rgb(234, 179, 8); }
+/* Sits on the top edge of the border, so it doesn't cover the face. */
+.ban-op__shop {
+    position: absolute; top: -1.5px; left: 50%; transform: translate(-50%, -50%); white-space: nowrap; padding: 0 0.4rem; border-radius: 999px;
+    font-size: 0.625rem; font-weight: 800; line-height: 1.4; text-transform: uppercase; letter-spacing: 0.05em;
+    background-color: rgb(234, 179, 8); color: rgb(23, 23, 23);
+}
+.ban-op__name { display: block; margin-top: 0.3rem; font-size: 0.75rem; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; }
+.ban-op--six .ban-op__name { font-size: 0.9rem; }
+.ban-op--small .ban-op__name { font-size: 0.65rem; font-weight: 500; }
+
+.ban-next {
+    margin: 1rem 0 1.75rem; padding: 1.25rem 1rem; text-align: center; border-radius: 0.6rem;
+    border: 2px dashed rgba(var(--color-neutral-400), 1);
+}
+html.dark .ban-next { border-color: rgba(var(--color-neutral-500), 1); }
+.ban-next p { margin: 0; text-wrap: balance; }
+.ban-next time { white-space: nowrap; }
+.ban-next__title { font-size: 1.1rem; font-weight: 700; }
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */

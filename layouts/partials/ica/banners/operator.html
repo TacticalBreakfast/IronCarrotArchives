@@ -1,0 +1,27 @@
+{{- /*
+  ica/banners/operator.html — one operator on a banner card.
+  Input dict: id ("char_1020_reed2"), size ("six" | "five" | "small"), shop (true = gold border and "Shop" label)
+  Links to the operator's Mastery write-up if there is one.
+*/ -}}
+{{- $key := strings.TrimPrefix "char_" .id -}}
+{{- $op := index (partialCached "ica/operator-index.html" . "ops").byId $key -}}
+{{- $name := .id -}}
+{{- with $op }}{{ $name = .name }}{{ else }}{{ warnf "banners: %s is not in characters.yml" .id }}{{ end -}}
+{{- $link := index (partialCached "ica/efficiency/write-ups.html" . "efficiency-write-ups") $key -}}
+{{- /* Icons are 180px; twice the displayed size where they allow it. */ -}}
+{{- $show := index (dict "six" 88 "five" 60 "small" 44) .size -}}
+{{- $px := math.Min 180 (mul $show 2) | int -}}
+<li class="ban-op ban-op--{{ .size }}{{ if .shop }} ban-op--shop{{ end }}">
+  {{- if $link }}<a class="ban-op__main" href="{{ $link }}">{{ else }}<span class="ban-op__main">{{ end -}}
+  <span class="ban-op__icon">
+    {{- with resources.Get (printf "game_img/charavatars/%s.png" .id) -}}
+      {{- $i := .Fill (printf "%dx%d Center webp" $px $px) -}}
+      <img class="nozoom" src="{{ $i.RelPermalink }}" width="{{ $show }}" height="{{ $show }}" alt="" loading="lazy" decoding="async">
+    {{- else -}}
+      {{- warnf "banners: no icon for %s" $.id -}}
+    {{- end -}}
+    {{- if .shop }}<span class="ban-op__shop">Shop</span>{{ end -}}
+  </span><span class="ban-op__name">{{ $name }}</span>
+  {{- if $link }}</a>{{ else }}</span>{{ end -}}
+</li>
+{{- "" -}}

@@ -1,0 +1,7 @@
+{{- /*
+  ica/banners/date.html — an RFC 3339 UTC time as an EN server date ("Dec 18").
+  The EN server is on UTC-7 all year; its day starts at 04:00, so a banner that
+  ends at 03:59 on Jan 1 is shown as ending on Jan 1, as in the game.
+*/ -}}
+<time datetime="{{ . }}">{{ ((time.AsTime .).Add (time.ParseDuration "-7h")).Format "Jan 2" }}</time>
+{{- "" -}}

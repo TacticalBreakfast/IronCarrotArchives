@@ -18,6 +18,8 @@ Updated - [Sanity Efficiency Guide](guides/efficiency) - New and updated efficie
 
 Updated - [Future Farming Stages](guides/farming-stages) are now available.
 
+Updated - [Automated Upcoming Banner Datamines](guides/upcoming-banners/) are now available.
+
 New Guide - [Paid 6★ Selector Recommendations](guides/selector/)
 
 Blog Post - [Yostar Sucks at Scheduling](posts/yostarscheduling)

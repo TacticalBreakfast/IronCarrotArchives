@@ -1,0 +1,33 @@
+{{- /*
+  banners — Standard and Kernel headhunting banners from the datamines.
+  Usage, each once per page and all on the same page:
+    {{< banners section="now" >}}       running now
+    {{< banners section="upcoming" >}}  loaded, not started
+    {{< banners section="next" >}}      when the banners after those should be loaded
+
+  Everything comes from gold_shop.json (ica/banners/data.html); nothing here is
+  updated by hand. Which section a banner belongs in is decided at build time
+  and again in the reader's browser (assets/js/banners.js), since the site isn't
+  rebuilt the moment a banner starts or ends.
+*/ -}}
+{{- $section := .Get "section" -}}
+{{- $data := partial "ica/banners/data.html" . -}}
+{{- if in (slice "now" "upcoming") $section -}}
+  {{- $list := cond (eq $section "now") $data.live $data.upcoming -}}
+  <div class="ban-list not-prose" data-ban-list="{{ $section }}">
+    {{- range $list }}{{ partial "ica/banners/card.html" . }}{{ end -}}
+    <p class="ban-list__empty"{{ if $list }} hidden{{ end }}>None loaded right now.</p>
+  </div>
+{{- else if eq $section "next" -}}
+  {{- with $data.next -}}
+    {{- /* Long windows (11 days, as opposed to 3) say little about when they start, so only the end is given. */ -}}
+    {{- $overdue := not ((time.AsTime .to).After now) -}}
+    <div class="ban-next not-prose" data-ban-next="{{ .to }}">
+      <p class="ban-next__title">Banners beyond this are not loaded yet.</p>
+      <p data-ban-when{{ if $overdue }} hidden{{ end }}>They're expected {{ if le .days 7.0 }}between {{ partial "ica/banners/date.html" .from }} and {{ partial "ica/banners/date.html" .to }}{{ else }}sometime before {{ partial "ica/banners/date.html" .to }}{{ end }}.</p>
+      <p data-ban-overdue{{ if not $overdue }} hidden{{ end }}>They're due any time now.</p>
+    </div>
+  {{- end -}}
+{{- else -}}
+  {{- errorf "%s: banners section=%q, expected \"now\", \"upcoming\" or \"next\"" .Position $section -}}
+{{- end -}}

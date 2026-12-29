@@ -1,0 +1,54 @@
+{{- /*
+  ica/banners/card.html — one banner. Input: a banner dict from ica/banners/data.html.
+
+  normal    two 6★ and three 5★, shop operators first
+  locating  every operator the player can choose from
+  recall    the 6★s its first pull can be; folded away, since there are 30 to 40
+*/ -}}
+{{- $b := . -}}
+{{- $pool := title .pool -}}
+{{- $title := $pool -}}
+{{- if eq .type "locating" }}{{ $title = printf "%s Locating" $pool }}{{ end -}}
+{{- if eq .type "recall" }}{{ $title = printf "Recall & Recollect (%s)" $pool }}{{ end -}}
+<section class="ban-card" aria-label="{{ $title }}" data-ban-start="{{ .from }}" data-ban-end="{{ .to }}" data-ban-order="{{ .order }}">
+  <header class="ban-card__head"><span class="ban-card__pool">{{ $title }}</span> <span class="ban-card__dates">{{ partial "ica/banners/date.html" .from }} – {{ partial "ica/banners/date.html" .to }}</span></header>
+  {{- if eq .type "normal" -}}
+    {{- if and .shop .shop.six .shop.five -}}
+      <ul class="ban-ops">
+        {{- partial "ica/banners/operator.html" (dict "id" .shop.six "size" "six" "shop" true) -}}
+        {{- range .off.six }}{{ partial "ica/banners/operator.html" (dict "id" . "size" "six" "shop" false) }}{{ end -}}
+      </ul>
+      <ul class="ban-ops">
+        {{- partial "ica/banners/operator.html" (dict "id" .shop.five "size" "five" "shop" true) -}}
+        {{- range .off.five }}{{ partial "ica/banners/operator.html" (dict "id" . "size" "five" "shop" false) }}{{ end -}}
+      </ul>
+    {{- else -}}
+      <p class="ban-card__note">The operators on this banner aren't known yet.</p>
+    {{- end -}}
+  {{- else if eq .type "locating" -}}
+    <p class="ban-card__note">You choose the two 6★ and three 5★ on this banner, and which 6★ and 5★ are in the shop, from this list.</p>
+    {{- range slice "six" "five" -}}
+      {{- with index ($b.choices | default dict) . -}}
+        <ul class="ban-ops ban-ops--small">
+          {{- range . }}{{ partial "ica/banners/operator.html" (dict "id" . "size" "small" "shop" false) }}{{ end -}}
+        </ul>
+      {{- end -}}
+    {{- end -}}
+  {{- else if eq .type "recall" -}}
+    <p class="ban-card__note">
+      {{- if eq .pool "kernel" -}}
+        Replaces the normal Kernel banner. There are no Kernel operators in the gold shop during it.
+      {{- else -}}
+        Runs alongside the normal Standard banner, which decides the gold shop.
+      {{- end -}}
+    </p>
+    {{- with .guarantee -}}
+      <details class="ban-card__more"><summary>{{ len . }} possible 6★ operators</summary>
+        <ul class="ban-ops ban-ops--small">
+          {{- range . }}{{ partial "ica/banners/operator.html" (dict "id" . "size" "small" "shop" false) }}{{ end -}}
+        </ul>
+      </details>
+    {{- end -}}
+  {{- end -}}
+</section>
+{{- "" -}}

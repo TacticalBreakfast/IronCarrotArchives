@@ -1,0 +1,53 @@
+{{- /*
+  ica/banners/data.html — the Standard and Kernel banners that haven't ended, and
+  when the next ones should be loaded. For the banners shortcode.
+
+  Source: assets/game_img/processed/gold_shop.json, made by parse_gold_shop.py
+  in the assets repo (its docstring describes every field). JP data with EN
+  times, so banners usually appear some hours before EN has them.
+
+  Returns dict:
+    live, upcoming  slices of banner dicts as in the JSON, plus "from" / "to" (RFC 3339)
+                    and "order" (sort key: start day, then Standard, its Recall, Kernel, any later pool)
+    next            nil, or dict: from, to (RFC 3339), days (length of the window)
+
+  next: maintenance has to load new banners before any pool runs out, so the
+  window closes when the first pool's last loaded banner ends. It opens when the
+  last loaded banner starts: updates have never come before that. A Standard
+  Recall runs beside the normal Standard banner, so it says nothing about either.
+*/ -}}
+{{- $live := slice -}}
+{{- $upcoming := slice -}}
+{{- $next := false -}}
+{{- $ranks := dict "standard" 1 "kernel" 3 -}}
+{{- with resources.Get "game_img/processed/gold_shop.json" -}}
+  {{- $lastEnd := dict -}}
+  {{- $lastStart := "" -}}
+  {{- range (. | transform.Unmarshal).banners -}}
+    {{- /* "2026-12-18T11:00Z" -> with seconds, which both Go and every browser can parse. Same-format UTC strings also compare correctly as text. */ -}}
+    {{- $from := replaceRE `Z$` ":00Z" .start -}}
+    {{- $to := replaceRE `Z$` ":00Z" .end -}}
+    {{- if not (and (eq .pool "standard") (eq .type "recall")) -}}
+      {{- if gt $to (index $lastEnd .pool | default "") }}{{ $lastEnd = merge $lastEnd (dict .pool $to) }}{{ end -}}
+      {{- if gt $from $lastStart }}{{ $lastStart = $from }}{{ end -}}
+    {{- end -}}
+    {{- if (time.AsTime $to).After now -}}
+      {{- $rank := index $ranks .pool | default 4 -}}
+      {{- if and (eq .pool "standard") (eq .type "recall") }}{{ $rank = 2 }}{{ end -}}
+      {{- $b := merge . (dict "from" $from "to" $to "order" (printf "%s %d" (substr $from 0 10) $rank)) -}}
+      {{- if (time.AsTime $from).After now -}}
+        {{- $upcoming = $upcoming | append $b -}}
+      {{- else -}}
+        {{- $live = $live | append $b -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $close := "" -}}
+  {{- range $lastEnd }}{{ if or (not $close) (lt . $close) }}{{ $close = . }}{{ end }}{{ end -}}
+  {{- if $close -}}
+    {{- $next = dict "from" $lastStart "to" $close "days" (div ((time.AsTime $close).Sub (time.AsTime $lastStart)).Hours 24.0) -}}
+  {{- end -}}
+{{- else -}}
+  {{- warnf "banners: assets/game_img/processed/gold_shop.json not found" -}}
+{{- end -}}
+{{- return (dict "live" (sort $live "order") "upcoming" (sort $upcoming "order") "next" $next) -}}
