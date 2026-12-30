@@ -1,0 +1,97 @@
+{{- /*
+  mastery-grades — every graded skill in the guide, one row per skill.
+  Usage: {{< mastery-grades >}}
+
+  Read from the class pages' mastery tables (ica/write-up-index.html) on every
+  build; nothing here is updated by hand. IS grades and breakpoints are left out.
+  An asterisk is dropped from the grade and shown as "Y" under "Note?" instead
+  (Story and Advanced only).
+
+  Primary = the operator's one best skill: the best grade in either column wins,
+  a tie goes to the skill with that grade in Story, then to the better Advanced
+  grade, then to the one listed first. All their other skills are secondary.
+
+  Sorting and filters: assets/js/mastery-grades.js. The order written here
+  (Story, Advanced, name) is the starting one and breaks ties. data-rank is the
+  grade's place, higher = better; 0 and below (None, --) stay at the end
+  whichever way a column is sorted.
+*/ -}}
+{{- $grades := slice "S++" "S+" "S" "S-" "A+" "A" "A-" "B+" "B" "B-" "C+" "C" "C-" "None" "--" -}}
+{{- $place := dict -}}
+{{- range $i, $g := $grades }}{{ $place = merge $place (dict $g $i) }}{{ end -}}
+{{- $none := index $place "None" -}}
+{{- $ops := (partialCached "ica/operator-index.html" . "ops").byId -}}
+{{- $links := partialCached "ica/mastery-anchors.html" . "mastery-anchors" -}}
+{{- $rows := slice -}}
+{{- range $id, $w := partialCached "ica/write-up-index.html" . "write-up-index" -}}
+  {{- /* The heading's own name, so Amiya's forms stay apart; "Leto / Лето" is cut to "Leto". */ -}}
+  {{- $name := index (split ($w.heading | markdownify | plainify | htmlUnescape) " / ") 0 -}}
+  {{- $rarity := 0 -}}
+  {{- with index $ops $id }}{{ $rarity = strings.Count "★" .stars }}{{ else }}{{ warnf "mastery-grades: %s (%s) is not in characters.yml, so it has no rarity" $name $id }}{{ end -}}
+  {{- $skills := slice -}}
+  {{- $best := "" -}}
+  {{- $bestSkill := -1 -}}
+  {{- /* The first match is the operator's own table. No rows = nothing graded (Chestnut). */ -}}
+  {{- $table := index (findRE `\{\{<\s*mastery-table-(?:enhanced|is)\s[^>]*>\}\}` $w.body 1) 0 | default "" -}}
+  {{- with findRESubmatch `\srows="([^"]+)"` $table 1 -}}
+    {{- range $i, $row := split (index (index . 0) 1) "|" -}}
+      {{- $cols := split $row "," -}}
+      {{- if ge (len $cols) 3 -}}
+        {{- $cells := slice -}}
+        {{- range first 2 (after 1 $cols) -}}
+          {{- $grade := strings.TrimSpace (replace . "*" "") -}}
+          {{- $p := index $place $grade -}}
+          {{- if eq $p nil -}}
+            {{- warnf "mastery-grades: unknown grade %q for %s in %s; sorted last" $grade $name $w.page.File.Path -}}
+            {{- $p = len $grades -}}
+          {{- end -}}
+          {{- $cells = $cells | append (dict "grade" $grade "place" $p "rank" (sub $none $p)) -}}
+        {{- end -}}
+        {{- $s := index $cells 0 -}}{{- $a := index $cells 1 -}}
+        {{- $key := printf "%02d-%02d-%02d" (int (math.Min $s.place $a.place)) $s.place $a.place -}}
+        {{- if or (eq $best "") (lt $key $best) }}{{ $best = $key }}{{ $bestSkill = $i }}{{ end -}}
+        {{- $skills = $skills | append (dict
+          "i" $i "skill" (strings.TrimSpace (index $cols 0)) "cells" $cells
+          "note" (strings.Contains (delimit (first 2 (after 1 $cols)) "") "*")
+          "key" (printf "%02d-%02d-%s-%d" $s.place $a.place (lower (partial "ica/fold.html" $name)) $i)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $skills -}}
+    {{- $rows = $rows | append (merge . (dict "name" $name "rarity" $rarity "link" (index $links $id) "primary" (eq .i $bestSkill))) -}}
+  {{- end -}}
+{{- end -}}
+<div data-grades>
+  <div class="eff-filters">
+    <div class="eff-filters__group" role="group" aria-label="Rarities shown">
+      {{- range slice 6 5 4 }}<button type="button" class="eff-chip" data-grades-rarity="{{ . }}" aria-pressed="true">{{ . }}★</button>{{ end -}}
+    </div>
+    <div class="eff-filters__group" role="group" aria-label="Skills shown">
+      {{- range $i, $label := slice "All" "Primary" "Secondary" }}<button type="button" class="eff-chip" data-grades-skills="{{ lower $label }}" aria-pressed="{{ eq $i 0 }}">{{ $label }}</button>{{ end -}}
+    </div>
+    <span class="eff-filters__count" data-grades-count aria-live="polite">{{ len $rows }} skills</span>
+  </div>
+  <div class="eff-table-wrap eff-table-wrap--frozen">
+    <table class="eff-table grades-table">
+      <thead><tr>
+        <th scope="col"><button type="button" data-grades-sort="name">Operator</button></th>
+        <th scope="col"><button type="button" data-grades-sort="rarity">Rarity</button></th>
+        <th scope="col"><button type="button" data-grades-sort="skill">Skill</button></th>
+        <th scope="col" aria-sort="descending"><button type="button" data-grades-sort="grade">Story</button></th>
+        <th scope="col"><button type="button" data-grades-sort="grade">Advanced</button></th>
+        <th scope="col"><button type="button" data-grades-sort="note">Note?</button></th>
+      </tr></thead>
+      <tbody>
+        {{- range sort $rows "key" }}
+        <tr data-rarity="{{ .rarity }}" data-skills="{{ cond .primary "primary" "secondary" }}">
+          <th scope="row">{{ with .link }}<a href="{{ . }}">{{ end }}{{ .name }}{{ if .link }}</a>{{ end }}</th>
+          <td class="eff-rarity eff-rarity--{{ .rarity }}">{{ .rarity }}★</td>
+          <td>{{ .skill }}</td>
+          {{- range .cells }}<td data-rank="{{ .rank }}"{{ if le .rank 0 }} class="eff-none"{{ end }}>{{ .grade }}</td>{{ end -}}
+          <td>{{ if .note }}Y{{ end }}</td>
+        </tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,5 @@
+{{- /* ica/mastery-grades/script.html — the grade list script, from the page head (see ica/efficiency/script.html for why there). Input: the page. */ -}}
+{{- if .HasShortcode "mastery-grades" -}}
+  {{- $js := resources.Get "js/mastery-grades.js" | resources.Minify | resources.Fingerprint (site.Params.fingerprintAlgorithm | default "sha512") -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end -}}

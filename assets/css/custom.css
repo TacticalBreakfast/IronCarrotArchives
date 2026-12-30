@@ -900,6 +900,17 @@ html.dark .ban-next { border-color: rgba(var(--color-neutral-500), 1); }
     .shop-table .eff-op { gap: 0.3rem; }
 }
 
+/* Mastery grade list (unlisted page) — shortcode mastery-grades. The rest is .eff-table and .eff-filters. */
+.grades-table { line-height: 1.4; }
+.grades-table tbody th, .grades-table tbody td { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+@media (max-width: 640px) {
+    /* Narrow enough to show all six columns without sideways scrolling. */
+    .grades-table { font-size: 0.78rem; }
+    .grades-table th, .grades-table td { padding-left: 0.2rem; padding-right: 0.2rem; }
+    .grades-table thead th { font-size: 0.68rem; }
+    .grades-table th a { word-break: normal; }
+}
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */

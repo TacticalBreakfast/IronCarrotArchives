@@ -196,6 +196,12 @@ Low-upkeep info pages shared by link only. `lab/_index.md` cascades `build.list:
 
 **Gold shop statistics** (`shop-stats.md`): shortcode `shop-stats` (`section="next|standard|kernel"`, `rarity`), data in `partials/ica/shop-stats/data.html`, script `assets/js/shop-stats.js` (same head-loading as the banners one). Nothing is maintained by hand: banners from `gold_shop.json`, pools from `operator_pools.yaml`, release order from `release_log.csv`. "Next" is the Standard units never in the shop, in **EN** release order (first appearances followed EN where CN differed); Kernel units are never "first", having been in Standard. Kernel counts and dates are Kernel runs only. A unit seen on any Kernel banner counts as Kernel even while `operator_pools.yaml` still says Standard, with a build warning; the rest of the site still needs the file updated. Locating is left out, since players pick those operators. The date rules exist twice, in the shortcode and the script — keep them in step. The script also sorts every table by column heading; operators with no run stay at the bottom of the date columns either way.
 
+**Mastery grades** (`grades.md`): shortcode `mastery-grades`, script `assets/js/mastery-grades.js` (same head-loading). One row per skill in the guide, read from the class pages' mastery tables on every build (via `ica/write-up-index.html`), so nothing is maintained by hand. Hidden because the guide isn't a tier list. The template sets the row data (grade ranks, primary or secondary); the script only sorts and filters.
+
+- **Primary** is an operator's one best skill: the best grade in either column wins, then the better Story grade, then Advanced, then the one listed first.
+- **None and `--` stay at the end** whichever way a grade column is sorted. Asterisks are dropped from grades and shown as `Y` under "Note?" (Story and Advanced only). IS grades and breakpoints are left out.
+- **A new grade must be added to `$grades`** in the shortcode; an unknown one is a build warning and sorts last.
+
 ## Efficiency data (`data/efficiencies/`)
 
 Sanity values of items and operator costs, replacing a retired Google Sheet. Shown on `content/guides/promotion-costs/` (full roster), `content/guides/recent-promotion-costs/`, `content/guides/promotion-stats/`, `content/guides/shop-packs/` and `content/guides/farming-stages/` — see "Efficiency pages" below.
