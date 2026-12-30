@@ -1,0 +1,17 @@
+{{- /*
+  ica/cn-kernel.html — the operators in CN's Kernel pool, from CN's own data.
+  Call: partialCached "ica/cn-kernel.html" . "cn-kernel"
+  Returns dict: "172_svrash" -> true
+
+  data/operator_pools.yaml follows EN, so it can't say this once CN expands
+  first. classicPotentialItemId is the same marker tools/update_kernel_pools.py
+  uses for EN. Only meaningful for 5★ and 6★: some 4★s have it too.
+*/ -}}
+{{- $out := dict -}}
+{{- with resources.Get "game_img/excel-cn/character_table.json" -}}
+  {{- range $id, $c := . | transform.Unmarshal -}}
+    {{- if index $c "classicPotentialItemId" }}{{ $out = merge $out (dict (strings.TrimPrefix "char_" $id) true) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $out }}{{ warnf "cn-kernel: no Kernel operators found in excel-cn/character_table.json; CN pools will be wrong" }}{{ end -}}
+{{- return $out -}}

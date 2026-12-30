@@ -911,6 +911,21 @@ html.dark .ban-next { border-color: rgba(var(--color-neutral-500), 1); }
     .grades-table th a { word-break: normal; }
 }
 
+/* Roster statistics (unlisted page) — shortcode roster-stats. The rest is .eff-table. */
+.roster-table { line-height: 1.4; }
+.roster-table tbody th, .roster-table tbody td { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+.roster-table .roster-date { white-space: nowrap; }
+.roster-table .eff-rarity, .roster-table .roster-group th { font-weight: 600; }
+.roster-table .roster-group th { padding-top: 0.6rem; border-bottom-color: rgba(var(--color-neutral-400), 1); }
+@media (max-width: 640px) {
+    /* Narrow enough to show every column without sideways scrolling. */
+    .roster-table { font-size: 0.78rem; }
+    .roster-table th, .roster-table td { padding-left: 0.2rem; padding-right: 0.2rem; }
+    .roster-table thead th { white-space: normal; vertical-align: bottom; font-size: 0.72rem; }
+    .roster-table .roster-date { white-space: normal; }
+    .roster-table th a { word-break: normal; }
+}
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */

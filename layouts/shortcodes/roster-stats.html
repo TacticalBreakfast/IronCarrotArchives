@@ -1,0 +1,137 @@
+{{- /*
+  roster-stats — how many operators there are, by pool, class, archetype and module.
+  Usage:
+    {{< roster-stats section="switch" >}}      the EN / CN buttons
+    {{< roster-stats section="pools" >}}       also "classes", "archetypes", "modules"
+    {{< roster-stats section="limited" season="anniversary" >}}   also "half", "summer", "cny"
+
+  Everything is counted from the game data on every build; nothing here is
+  updated by hand. The rules are in ica/roster-stats/data.html and limited.html.
+  Both servers' tables are in the page, and the script shows one set at a time
+  (the limited tables have both servers' dates and don't change).
+*/ -}}
+{{- $section := .Get "section" -}}
+{{- $classes := slice "Vanguard" "Guard" "Defender" "Specialist" "Caster" "Sniper" "Medic" "Supporter" -}}
+{{- if eq $section "switch" -}}
+  <div class="eff-filters">
+    <div class="eff-filters__group" role="group" aria-label="Server">
+      {{- range $i, $s := slice "en" "cn" }}<button type="button" class="eff-chip" data-roster-switch="{{ $s }}" aria-pressed="{{ eq $i 0 }}">{{ upper $s }}</button>{{ end -}}
+    </div>
+  </div>
+{{- else if eq $section "limited" -}}
+  {{- $season := .Get "season" -}}
+  {{- $rows := index (partialCached "ica/roster-stats/limited.html" . "roster-limited") $season -}}
+  {{- if not $rows }}{{ errorf "%s: roster-stats section=\"limited\" needs season=\"anniversary\", \"half\", \"summer\" or \"cny\"" .Position }}{{ end -}}
+  {{- $links := partialCached "ica/mastery-anchors.html" . "mastery-anchors" -}}
+  {{- $numbered := in (slice "anniversary" "half") $season -}}
+  <div class="eff-table-wrap">
+    <table class="eff-table roster-table">
+      <thead><tr>
+        {{ if $numbered }}<th scope="col">#</th>{{ end }}
+        <th scope="col">Operator</th><th scope="col">CN</th><th scope="col">EN</th>
+        <th scope="col">Spark reduction</th>
+        {{ if $numbered }}<th scope="col">Selector to</th>{{ end }}
+      </tr></thead>
+      <tbody>
+        {{- range $rows }}
+        <tr>
+          {{ if $numbered }}<td>{{ .number }}</td>{{ end }}
+          <th scope="row">{{ $name := .name }}{{ with index $links .id }}<a href="{{ . }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}</th>
+          {{ range slice .cn .en }}<td class="roster-date">{{ with . }}{{ time.Format "Jan\u00a02, 2006" . }}{{ end }}</td>{{ end }}
+          <td>{{ .spark }}</td>
+          {{ if $numbered }}<td>{{ .selector }}</td>{{ end }}
+        </tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+{{- else if in (slice "pools" "classes" "archetypes" "modules") $section -}}
+  {{- $data := partialCached "ica/roster-stats/data.html" . "roster-stats" -}}
+  {{- range $server := slice "en" "cn" -}}
+    {{- $d := index $data $server -}}
+    {{- $n := $d.counts -}}
+    {{- $label := upper $server -}}
+    <div data-roster="{{ $server }}"{{ if ne $server "en" }} hidden{{ end }}>
+    {{- if eq $section "modules" }}
+      <div class="eff-table-wrap">
+        <table class="eff-table roster-table">
+          <thead><tr><th scope="col">Class ({{ $label }})</th><th scope="col" class="eff-num">Operators</th><th scope="col" class="eff-num">With</th><th scope="col" class="eff-num">Without</th><th scope="col" class="eff-num">% with</th></tr></thead>
+          {{- $row := newScratch -}}
+          {{- range $class := $classes | append "Total" -}}
+            {{- $all := int (index $n (printf "mod|%s|all" $class) | default 0) -}}
+            {{- $has := int (index $n (printf "mod|%s|has" $class) | default 0) -}}
+            {{- $without := sub $all $has -}}
+            {{- $cells := printf `<th scope="row">%s</th><td class="eff-num">%d</td><td class="eff-num">%d</td><td class="eff-num">%d</td><td class="eff-num">%.1f%%</td>` $class $all $has $without (div (mul 100.0 $has) (math.Max $all 1)) -}}
+            {{- $row.Add (cond (eq $class "Total") "foot" "body") (printf "<tr>%s</tr>" $cells) -}}
+          {{- end }}
+          <tbody>{{ $row.Get "body" | safeHTML }}</tbody>
+          <tfoot>{{ $row.Get "foot" | safeHTML }}</tfoot>
+        </table>
+      </div>
+      <div class="eff-table-wrap">
+        <table class="eff-table roster-table">
+          <thead><tr><th scope="col">Modules each ({{ $label }})</th>{{ range slice "None" "1" "2" "3" }}<th scope="col" class="eff-num">{{ . }}</th>{{ end }}</tr></thead>
+          <tbody>
+            {{- range $r := slice 6 5 4 }}
+            <tr><th scope="row" class="eff-rarity eff-rarity--{{ $r }}">{{ $r }}★</th>
+              {{- $all := index $n (printf "pool|Total|%d" $r) | default 1 -}}
+              {{- range seq 0 3 -}}
+                {{- $c := index $n (printf "num|%d|%d" $r .) | default 0 -}}
+                <td class="eff-num{{ if not $c }} eff-none{{ end }}">{{ if $c }}{{ int $c }} <span class="eff-foot-note">({{ printf "%.0f" (div (mul 100.0 $c) $all) }}%)</span>{{ else }}–{{ end }}</td>
+              {{- end -}}
+            </tr>
+            {{- end }}
+          </tbody>
+        </table>
+      </div>
+      <div class="eff-table-wrap">
+        <table class="eff-table roster-table">
+          <thead><tr><th scope="col">Module type ({{ $label }})</th>{{ range slice "X" "Y" "Δ" "IS" "RA" }}<th scope="col" class="eff-num">{{ . }}</th>{{ end }}</tr></thead>
+          <tbody>
+            {{- range $r := slice 6 5 4 }}
+            <tr><th scope="row" class="eff-rarity eff-rarity--{{ $r }}">{{ $r }}★</th>
+              {{- range slice "X" "Y" "D" "IS" "RA" }}{{ partial "ica/roster-stats/count.html" (dict "counts" $n "key" (printf "type|%d|%s" $r .)) }}{{ end -}}
+            </tr>
+            {{- end }}
+          </tbody>
+        </table>
+      </div>
+    {{- else -}}
+      {{- $kind := index (dict "pools" "pool" "classes" "class" "archetypes" "arch") $section -}}
+      {{- $cols := cond (eq $section "pools") (slice "6" "5" "4" "all") (slice "6" "5" "4" "3" "all") }}
+      <div class="eff-table-wrap">
+        <table class="eff-table roster-table">
+          <thead><tr><th scope="col">{{ index (dict "pools" "Pool" "classes" "Class" "archetypes" "Archetype") $section }} ({{ $label }})</th>
+            {{- range $cols }}<th scope="col" class="eff-num">{{ if eq . "all" }}Total{{ else }}{{ . }}★{{ end }}</th>{{ end -}}
+          </tr></thead>
+          {{- if eq $section "archetypes" -}}
+            {{- range $class := $classes -}}
+              {{- $list := index $d.archetypes $class }}
+          <tbody>
+            <tr class="roster-group"><th scope="rowgroup" colspan="{{ add 1 (len $cols) }}">{{ $class }} <span class="eff-foot-note">{{ len $list }} archetypes</span></th></tr>
+            {{- range $a := $list }}
+            <tr><th scope="row">{{ $a.name }}</th>{{ range $cols }}{{ partial "ica/roster-stats/count.html" (dict "counts" $n "key" (printf "arch|%s|%s" $a.id .)) }}{{ end }}</tr>
+            {{- end }}
+          </tbody>
+            {{- end -}}
+          {{- else -}}
+            {{- $names := $classes -}}
+            {{- if eq $section "pools" -}}
+              {{- $names = slice "Standard" "Kernel" "Gacha (4★)" "Limited" "Collab Gacha" "Collab Welfare" "Welfare" "Red Certificate" "Recruitment" "Credit Store" "Special" -}}
+              {{- if $d.unset }}{{ $names = $names | append "Not set" }}{{ end -}}
+            {{- end }}
+          <tbody>
+            {{- range $name := $names }}
+            <tr><th scope="row">{{ $name }}</th>{{ range $cols }}{{ partial "ica/roster-stats/count.html" (dict "counts" $n "key" (printf "%s|%s|%s" $kind $name .)) }}{{ end }}</tr>
+            {{- end }}
+          </tbody>
+          <tfoot><tr><th scope="row">Total</th>{{ range $cols }}{{ partial "ica/roster-stats/count.html" (dict "counts" $n "key" (printf "%s|Total|%s" $kind .)) }}{{ end }}</tr></tfoot>
+          {{- end }}
+        </table>
+      </div>
+    {{- end }}
+    </div>
+  {{- end -}}
+{{- else -}}
+  {{- errorf "%s: roster-stats has no section %q" .Position $section -}}
+{{- end -}}

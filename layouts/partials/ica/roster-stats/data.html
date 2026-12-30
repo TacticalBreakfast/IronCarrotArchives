@@ -1,0 +1,95 @@
+{{- /*
+  ica/roster-stats/data.html — operator counts for the roster-stats shortcode.
+  Call: partialCached "ica/roster-stats/data.html" . "roster-stats"
+
+  Returns dict "en"/"cn" -> dict
+    counts      "<table>|<row>|<column>" -> number; a missing key is 0.
+                  pool|<pool>|<rarity>       class|<class>|<rarity>
+                  arch|<archetype>|<rarity>  with column "all" and row "Total" for sums
+                  mod|<class>|all, mod|<class>|has   operators, and those with a module
+                  num|<rarity>|<0-3>         how many modules they have
+                  type|<rarity>|<X, Y, D, IS, RA>
+    archetypes  class -> slice of dict id, name, sorted by name
+    unset       true if a unit has no pool (shown as "Not set", with a build warning)
+
+  Who counts: every 3★ and up in the release log, on EN once released there.
+  Amiya's forms count separately. Pools and modules leave out 3★s. IS modules
+  include the special operator ones (type SO), which only work in IS too.
+*/ -}}
+{{- $poolNames := dict "1" "Standard" "2" "Kernel" "14" "Kernel" "3" "Gacha (4★)" "4" "Welfare" "5" "Special" "6" "Red Certificate" "7" "Recruitment" "8" "Credit Store" "9" "Limited" "10" "Limited" "11" "Limited" "12" "Collab Gacha" "13" "Collab Welfare" -}}
+{{- $ops := (partialCached "ica/operator-index.html" . "ops").byId -}}
+{{- $log := partialCached "ica/release-log.html" . "release-log" -}}
+{{- $cnKernel := partialCached "ica/cn-kernel.html" . "cn-kernel" -}}
+{{- $equip := dict -}}
+{{- range slice "en" "cn" -}}
+  {{- $equip = merge $equip (dict . (resources.Get (printf "game_img/excel-%s/uniequip_table.json" .) | transform.Unmarshal)) -}}
+{{- end -}}
+{{- $out := dict -}}
+{{- range $server := slice "en" "cn" -}}
+  {{- $table := index $equip $server -}}
+  {{- $n := newScratch -}}
+  {{- $archetypes := dict -}}
+  {{- $unset := false -}}
+  {{- range $id, $dates := $log -}}
+    {{- $op := index $ops $id -}}
+    {{- if not $op -}}
+      {{- if eq $server "cn" }}{{ warnf "roster-stats: %s is in the release log but not in characters.yml; not counted" $id }}{{ end -}}
+    {{- else if index $dates $server -}}
+      {{- $rarity := int (strings.TrimPrefix "TIER_" $op.rarity) -}}
+      {{- if ge $rarity 3 -}}
+        {{- $class := $op.profession_name -}}
+        {{- $sub := $op.sub_profession -}}
+        {{- if not (index (index $archetypes $class | default dict) $sub) -}}
+          {{- /* EN has no name yet for an archetype it doesn't have: use CN's. */ -}}
+          {{- $name := $op.sub_profession_name -}}
+          {{- if eq $name "unknown" }}{{ $name = (index $equip.cn.subProfDict $sub).subProfessionName | default $sub }}{{ end -}}
+          {{- $archetypes = merge $archetypes (dict $class (dict $sub (dict "id" $sub "name" $name))) -}}
+        {{- end -}}
+        {{- $keys := slice (printf "class|%s" $class) "class|Total" (printf "arch|%s" $sub) -}}
+        {{- if ge $rarity 4 -}}
+          {{- $key := index hugo.Data.operator_pools $id | default "" -}}
+          {{- $pool := index $poolNames $key -}}
+          {{- if and (eq $server "cn") (in (slice "Standard" "Kernel") $pool) -}}
+            {{- $pool = cond (isset $cnKernel $id) "Kernel" "Standard" -}}
+          {{- end -}}
+          {{- if not $pool -}}
+            {{- $pool = "Not set" -}}{{- $unset = true -}}
+            {{- if eq $server "cn" }}{{ warnf "roster-stats: %s (%s) has no pool in operator_pools.yaml, or one this page doesn't know (%q)" $op.name $id $key }}{{ end -}}
+          {{- end -}}
+          {{- $keys = $keys | append (printf "pool|%s" $pool) "pool|Total" -}}
+
+          {{- $types := slice -}}
+          {{- range index $table.charEquip (printf "char_%s" $id) -}}
+            {{- $e := index $table.equipDict . -}}
+            {{- if ne $e.type "INITIAL" -}}
+              {{- $t := $e.typeName2 -}}
+              {{- if eq $e.typeName1 "RA" }}{{ $t = "RA" }}{{ else if in (slice "ISW" "SO") $e.typeName1 }}{{ $t = "IS" }}{{ end -}}
+              {{- if not (in (slice "X" "Y" "D" "IS" "RA") $t) -}}
+                {{- if eq $server "cn" }}{{ warnf "roster-stats: %s has a module of unknown type %s-%s; missing from the type table" $op.name $e.typeName1 $e.typeName2 }}{{ end -}}
+              {{- end -}}
+              {{- $types = $types | append $t -}}
+            {{- end -}}
+          {{- end -}}
+          {{- $n.Add (printf "num|%d|%d" $rarity (len $types)) 1 -}}
+          {{- range $types | uniq }}{{ $n.Add (printf "type|%d|%s" $rarity .) 1 }}{{ end -}}
+          {{- range slice $class "Total" -}}
+            {{- $n.Add (printf "mod|%s|all" .) 1 -}}
+            {{- if $types }}{{ $n.Add (printf "mod|%s|has" .) 1 }}{{ end -}}
+          {{- end -}}
+        {{- end -}}
+        {{- range $keys -}}
+          {{- $n.Add (printf "%s|%d" . $rarity) 1 -}}
+          {{- $n.Add (printf "%s|all" .) 1 -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $sorted := dict -}}
+  {{- range $class, $subs := $archetypes -}}
+    {{- $list := slice -}}
+    {{- range $subs }}{{ $list = $list | append . }}{{ end -}}
+    {{- $sorted = merge $sorted (dict $class (sort $list "name")) -}}
+  {{- end -}}
+  {{- $out = merge $out (dict $server (dict "counts" $n.Values "archetypes" $sorted "unset" $unset)) -}}
+{{- end -}}
+{{- return $out -}}

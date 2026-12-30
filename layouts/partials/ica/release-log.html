@@ -1,0 +1,14 @@
+{{- /*
+  ica/release-log.html — release dates from assets/game_img/processed/release_log.csv.
+  Call: partialCached "ica/release-log.html" . "release-log"
+  Returns dict: "4229_aphris" -> dict "cn" "2026-…" "en" "" ("" = not there yet)
+*/ -}}
+{{- $out := dict -}}
+{{- with resources.Get "game_img/processed/release_log.csv" -}}
+  {{- range . | transform.Unmarshal (dict "targetType" "map") -}}
+    {{- $out = merge $out (dict (strings.TrimPrefix "char_" .char_id) (dict "cn" .cn_first_seen "en" .en_first_seen)) -}}
+  {{- end -}}
+{{- else -}}
+  {{- warnf "release-log: assets/game_img/processed/release_log.csv not found" -}}
+{{- end -}}
+{{- return $out -}}

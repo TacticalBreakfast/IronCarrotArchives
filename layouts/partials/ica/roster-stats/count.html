@@ -1,0 +1,3 @@
+{{- /* ica/roster-stats/count.html — one number cell. Input dict: counts, key. */ -}}
+{{- $n := index .counts .key | default 0 -}}
+<td class="eff-num{{ if not $n }} eff-none{{ end }}">{{ if $n }}{{ int $n }}{{ else }}–{{ end }}</td>

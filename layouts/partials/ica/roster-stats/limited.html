@@ -1,0 +1,104 @@
+{{- /*
+  ica/roster-stats/limited.html — limited operators by season, for the roster-stats shortcode.
+  Call: partialCached "ica/roster-stats/limited.html" . "roster-limited"
+
+  Returns dict "anniversary"/"summer"/"half"/"cny" -> slice of rows, in CN release order:
+    id, name, cn, en   dates ("" = not on EN yet)
+    number             the CN anniversary, 1, 1.5, 2 … (anniversary and half only)
+    spark              the operator or season whose banner lowers their spark cost
+    selector           the newest operator in that banner's 6★ selector ("" = unknown or none)
+
+  Season: the pool (operator_pools.yaml), with the two anniversaries split by CN month.
+
+  Spark reduction isn't in the game data. It's a pattern that has held for every
+  unit so far: the 4th limited after them in the same season, the 5th for CNY.
+
+  Selector: the CN item for that banner names the last banner it covers ("up to
+  and including …"), which is matched to the 6★ released that day. If that fails:
+  the last Standard 6★ before the previous anniversary limited, which gives the
+  same answer for every unit the item data covers.
+*/ -}}
+{{- $ops := (partialCached "ica/operator-index.html" . "ops").byId -}}
+{{- $log := partialCached "ica/release-log.html" . "release-log" -}}
+{{- $limited := slice -}}
+{{- /* CN release date -> name, for 6★s that joined the normal pools (Kernel ones were Standard at the time) */ -}}
+{{- $standard := slice -}}
+{{- range $id, $key := hugo.Data.operator_pools -}}
+  {{- $op := index $ops $id -}}{{- $dates := index $log $id -}}
+  {{- if and $op $dates -}}
+    {{- if and (in (slice "1" "2" "14") $key) (eq $op.rarity "TIER_6") -}}
+      {{- $standard = $standard | append (dict "date" $dates.cn "name" $op.name) -}}
+    {{- else if in (slice "9" "10" "11") $key -}}
+      {{- $season := index (dict "10" "summer" "11" "cny") $key -}}
+      {{- if not $season }}{{ $season = cond (lt (time.AsTime $dates.cn).Month 9) "anniversary" "half" }}{{ end -}}
+      {{- $limited = $limited | append (dict "id" $id "name" $op.name "cn" $dates.cn "en" $dates.en "season" $season) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $limited = sort $limited "cn" -}}
+{{- $standard = sort $standard "date" -}}
+
+{{- /* Limited banners and banner opening days on CN; ids are "LIMITED_<version>_…", items "voucher_item_pick<version>0<n>". */ -}}
+{{- $version := dict -}}
+{{- $opened := dict -}}
+{{- $strip := `[^\p{L}\p{N}]` -}}
+{{- with resources.Get "game_img/excel-cn/gacha_table.json" -}}
+  {{- range (. | transform.Unmarshal).gachaPoolClient -}}
+    {{- if eq .gachaRuleType "LIMITED" -}}
+      {{- $version = merge $version (dict (strings.TrimPrefix "char_" .limitParam.limitedCharId) (index (split .gachaPoolId "_") 1)) -}}
+    {{- end -}}
+    {{- $name := replaceRE $strip "" .gachaPoolName -}}
+    {{- /* A rerun has the same name: keep the first. */ -}}
+    {{- $day := (time (int .openTime)).UTC.Add (time.ParseDuration "8h") | time.Format "2006-01-02" -}}
+    {{- if lt $day (index $opened $name | default "9") }}{{ $opened = merge $opened (dict $name $day) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $items := (resources.Get "game_img/excel-cn/item_table.json" | transform.Unmarshal).items -}}
+{{- $covers := dict -}}
+{{- range $id, $item := $items -}}
+  {{- with findRESubmatch `^voucher_item_pick(\d+)0\d$` $id 1 -}}
+    {{- $v := index (index . 0) 1 -}}
+    {{- with findRESubmatch `『(.+)』` $item.description 1 -}}
+      {{- $covers = merge $covers (dict $v (replaceRE $strip "" (index (index . 0) 1))) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $anniversaries := where $limited "season" "in" (slice "anniversary" "half") -}}
+{{- $out := dict -}}
+{{- range $season := slice "anniversary" "summer" "half" "cny" -}}
+  {{- $units := where $limited "season" $season -}}
+  {{- $after := cond (eq $season "cny") 5 4 -}}
+  {{- $rows := slice -}}
+  {{- range $i, $u := $units -}}
+    {{- $year := (time.AsTime $u.cn).Year -}}
+    {{- $row := dict "number" "" "selector" "" -}}
+    {{- $then := add $year $after -}}
+    {{- $spark := "" -}}
+    {{- if gt (len $units) (add $i $after) -}}
+      {{- $spark = (index $units (add $i $after)).name -}}
+    {{- else if eq $season "summer" -}}
+      {{- $spark = printf "CN Summer %d" $then -}}
+    {{- else if eq $season "cny" -}}
+      {{- $spark = printf "CNY %d" $then -}}
+    {{- else -}}
+      {{- $spark = printf "Anniversary %d%s" (sub $then 2019) (cond (eq $season "half") ".5" "") -}}
+    {{- end -}}
+    {{- if in (slice "anniversary" "half") $season -}}
+      {{- $number := printf "%d%s" (sub $year 2019) (cond (eq $season "half") ".5" "") -}}
+      {{- $selector := "" -}}
+      {{- with index $version $u.id }}{{ with index $covers . }}{{ with index $opened . -}}
+        {{- with where $standard "date" . }}{{ $selector = (index . 0).name }}{{ end -}}
+      {{- end }}{{ end }}{{ end -}}
+      {{- if not $selector -}}
+        {{- with last 1 (where $anniversaries "cn" "lt" $u.cn) -}}
+          {{- with last 1 (where $standard "date" "lt" (index . 0).cn) }}{{ $selector = (index . 0).name }}{{ end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $row = dict "number" $number "selector" $selector -}}
+    {{- end -}}
+    {{- $rows = $rows | append (merge $u $row (dict "spark" $spark)) -}}
+  {{- end -}}
+  {{- $out = merge $out (dict $season $rows) -}}
+{{- end -}}
+{{- return $out -}}
