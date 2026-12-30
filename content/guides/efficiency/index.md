@@ -14,7 +14,7 @@ showHero = true
 heroStyle = "big"
 # Icon on the homepage card only: a file in this folder, or a path under assets/.
 # Without it, the card shows the header image, center-cropped.
-cardIcon = "icon.png"
+cardIcon = "icon.webp"
 [params]
   author = 'TacticalBreakfast'
   topic = 'Other Guides'   # lists the page on the homepage
