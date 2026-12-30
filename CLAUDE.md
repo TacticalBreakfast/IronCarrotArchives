@@ -174,6 +174,15 @@ Current and upcoming Standard and Kernel banners, with the gold certificate shop
 - Both sections are in date order; banners starting the same day go Standard, its Recall, Kernel. The sort key is `order` in `data.html`, which the script reuses when moving cards.
 - The script loads from `extend-head-uncached.html` for the same reason as the efficiency one (see "Efficiency pages"). Publish switch: `draft`; menu entry in the page's front matter.
 
+## Unlisted pages (`content/lab/`)
+
+Low-upkeep info pages shared by link only. `lab/_index.md` cascades `build.list: never` (keeps a page out of the sitemap, search, RSS and every page list) and `robots: noindex, nofollow` to the whole folder, so a new page needs nothing extra. There is no `/lab/` page, on purpose.
+
+- **Unlisted, not private**: this repo is public. Nothing sensitive goes here.
+- **Never link to these pages** from the rest of the site, a menu or `robots.txt` (public, and blocking the folder there would stop search engines from seeing the noindex tag). To check: build, then `grep -rl "/lab/" public` should find nothing outside `public/lab/`.
+
+**Gold shop statistics** (`shop-stats.md`): shortcode `shop-stats` (`section="next|standard|kernel"`, `rarity`), data in `partials/ica/shop-stats/data.html`, script `assets/js/shop-stats.js` (same head-loading as the banners one). Nothing is maintained by hand: banners from `gold_shop.json`, pools from `operator_pools.yaml`, release order from `release_log.csv`. "Next" is the Standard units never in the shop, in **EN** release order (first appearances followed EN where CN differed); Kernel units are never "first", having been in Standard. Kernel counts and dates are Kernel runs only. A unit seen on any Kernel banner counts as Kernel even while `operator_pools.yaml` still says Standard, with a build warning; the rest of the site still needs the file updated. Locating is left out, since players pick those operators. The date rules exist twice, in the shortcode and the script — keep them in step. The script also sorts every table by column heading; operators with no run stay at the bottom of the date columns either way.
+
 ## Efficiency data (`data/efficiencies/`)
 
 Sanity values of items and operator costs, replacing a retired Google Sheet. Shown on `content/guides/promotion-costs/` (full roster), `content/guides/recent-promotion-costs/`, `content/guides/promotion-stats/`, `content/guides/shop-packs/` and `content/guides/farming-stages/` — see "Efficiency pages" below.

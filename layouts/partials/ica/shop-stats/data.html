@@ -1,0 +1,97 @@
+{{- /*
+  ica/shop-stats/data.html — gold shop runs per operator, for the shop-stats shortcode.
+  Call: partialCached "ica/shop-stats/data.html" . "shop-stats"
+
+  Sources: the banners in assets/game_img/processed/gold_shop.json (normal ones
+  only: Locating has no fixed shop operators, Recall none at all), the current
+  pool in data/operator_pools.yaml, EN release dates in processed/release_log.csv.
+  A unit that has been on a Kernel banner counts as Kernel even if
+  operator_pools.yaml hasn't been updated yet (with a build warning).
+
+  Returns dict: "standard6", "standard5", "kernel6", "kernel5" -> slice of rows,
+  longest wait first, then those with no run in that pool in EN release order:
+    id, name, released
+    count      runs in that pool, loaded but unfinished banners included
+    standard   runs on Standard banners (for Kernel units: before they moved)
+    from, to   the latest of the `count` runs (RFC 3339), "" if none
+
+  Units not on EN yet are left out.
+*/ -}}
+{{- /* "1" = Standard; "14" is Kernel too, only separate because those units are also new player rewards. */ -}}
+{{- $pools := dict "1" "standard" "2" "kernel" "14" "kernel" -}}
+{{- $ops := (partialCached "ica/operator-index.html" . "ops").byId -}}
+
+{{- $released := dict -}}
+{{- with resources.Get "game_img/processed/release_log.csv" -}}
+  {{- $rows := . | transform.Unmarshal -}}
+  {{- $head := index $rows 0 -}}
+  {{- $col := dict -}}
+  {{- range $i, $h := $head }}{{ $col = merge $col (dict $h $i) }}{{ end -}}
+  {{- range after 1 $rows -}}
+    {{- $released = merge $released (dict (strings.TrimPrefix "char_" (index . $col.char_id)) (index . $col.en_first_seen)) -}}
+  {{- end -}}
+{{- else -}}
+  {{- warnf "shop-stats: assets/game_img/processed/release_log.csv not found" -}}
+{{- end -}}
+
+{{- /* "<pool> <id>" -> count, from, to */ -}}
+{{- $runs := dict -}}
+{{- /* id -> the Kernel banner they were on. Being on one at all (in the shop or not) means they have moved to Kernel. */ -}}
+{{- $onKernel := dict -}}
+{{- with resources.Get "game_img/processed/gold_shop.json" -}}
+  {{- range $b := (. | transform.Unmarshal).banners -}}
+    {{- if eq $b.pool "kernel" -}}
+      {{- range findRE `char_\w+` (jsonify (slice $b.shop $b.off $b.choices $b.guarantee)) -}}
+        {{- $onKernel = merge $onKernel (dict (strings.TrimPrefix "char_" .) $b.id) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if and (eq $b.type "normal") $b.shop -}}
+      {{- $from := replaceRE `Z$` ":00Z" $b.start -}}
+      {{- $to := replaceRE `Z$` ":00Z" $b.end -}}
+      {{- range $id := slice $b.shop.six $b.shop.five -}}
+        {{- if $id -}}
+          {{- $id = strings.TrimPrefix "char_" $id -}}
+          {{- if not (index $pools (index hugo.Data.operator_pools $id | default "")) -}}
+            {{- warnf "shop-stats: %s was in the gold shop but isn't Standard or Kernel in operator_pools.yaml, so it's missing from the page" $id -}}
+          {{- end -}}
+          {{- $k := printf "%s %s" $b.pool $id -}}
+          {{- $r := index $runs $k | default (dict "count" 0 "from" "" "to" "") -}}
+          {{- $n := add $r.count 1 -}}
+          {{- if gt $to $r.to -}}
+            {{- $r = dict "from" $from "to" $to -}}
+          {{- end -}}
+          {{- $runs = merge $runs (dict $k (merge $r (dict "count" $n))) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- warnf "shop-stats: assets/game_img/processed/gold_shop.json not found" -}}
+{{- end -}}
+
+{{- $out := dict "standard6" slice "standard5" slice "kernel6" slice "kernel5" slice -}}
+{{- $none := dict "count" 0 "from" "" "to" "" -}}
+{{- range $id, $key := hugo.Data.operator_pools -}}
+  {{- $pool := index $pools $key -}}
+  {{- with index $onKernel $id -}}
+    {{- if ne $pool "kernel" -}}
+      {{- warnf "shop-stats: %s is on Kernel banner %s but isn't Kernel in operator_pools.yaml; counted as Kernel on this page, please update the file" $id . -}}
+      {{- $pool = "kernel" -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $op := index $ops $id -}}
+  {{- if and $pool $op -}}
+    {{- $list := printf "%s%s" $pool (strings.TrimPrefix "TIER_" $op.rarity) -}}
+    {{- $std := index $runs (printf "standard %s" $id) | default $none -}}
+    {{- $own := index $runs (printf "%s %s" $pool $id) | default $none -}}
+    {{- $date := index $released $id | default "" -}}
+    {{- if and (isset $out $list) (or $date $own.count $std.count) -}}
+      {{- $sort := printf "1 %s %s" $date $id -}}
+      {{- if $own.count }}{{ $sort = printf "0 %s %s" $own.to $id }}{{ end -}}
+      {{- $row := dict "id" $id "name" $op.name "released" $date "count" $own.count "standard" $std.count "from" $own.from "to" $own.to "sort" $sort -}}
+      {{- $out = merge $out (dict $list (index $out $list | append $row)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range $k, $rows := $out }}{{ $out = merge $out (dict $k (sort $rows "sort")) }}{{ end -}}
+{{- return $out -}}

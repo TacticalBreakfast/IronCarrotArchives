@@ -1,0 +1,5 @@
+{{- /* ica/shop-stats/script.html — the shop statistics script, from the page head (see ica/efficiency/script.html for why there). Input: the page. */ -}}
+{{- if .HasShortcode "shop-stats" -}}
+  {{- $js := resources.Get "js/shop-stats.js" | resources.Minify | resources.Fingerprint (site.Params.fingerprintAlgorithm | default "sha512") -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end -}}

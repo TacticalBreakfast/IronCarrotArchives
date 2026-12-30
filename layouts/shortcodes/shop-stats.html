@@ -1,0 +1,81 @@
+{{- /*
+  shop-stats — gold certificate shop runs per operator.
+  Usage:
+    {{< shop-stats section="next" >}}                 the next 5 first appearances, 6★ and 5★
+    {{< shop-stats section="standard" rarity="6" >}}  every Standard unit of that rarity
+    {{< shop-stats section="kernel" rarity="5" >}}    every Kernel unit; adds their Standard runs
+
+  Everything comes from ica/shop-stats/data.html; nothing here is updated by hand.
+  "next" is simply the Standard units with no shop run yet, in EN release order,
+  which past first appearances have mostly followed. Kernel units never count as
+  first: they were all in the Standard pool before.
+
+  The "days since" columns, "Now" and "Upcoming" are worked out at build time and again in the
+  reader's browser (assets/js/shop-stats.js): keep the two in step. The script
+  also sorts every table by its column headings; the order written here is the
+  starting one and breaks ties.
+*/ -}}
+{{- $section := .Get "section" -}}
+{{- $data := partialCached "ica/shop-stats/data.html" . "shop-stats" -}}
+{{- if eq $section "next" -}}
+  <div class="eff-extremes">
+    {{- range $rarity := slice "6" "5" -}}
+      <div class="eff-table-wrap">
+        <table class="eff-table shop-table">
+          <thead><tr>
+            <th scope="col" class="shop-pos" aria-sort="ascending"><button type="button" data-shop-sort="position">#</button></th>
+            <th scope="col"><button type="button" data-shop-sort="name">{{ $rarity }}★ Operator</button></th>
+            <th scope="col" class="eff-num"><button type="button" data-shop-sort="number">Days since release</button></th>
+          </tr></thead>
+          <tbody>
+            {{- range $i, $op := first 5 (where (index $data (printf "standard%s" $rarity)) "count" 0) -}}
+              <tr>
+                <td class="shop-pos">{{ add $i 1 }}</td>
+                <th scope="row">{{ partial "ica/efficiency/name.html" (dict "id" (printf "char_%s" .id) "op" (dict "name" .name "on_en" true)) }}</th>
+                {{- /* From midnight EN server time (UTC-7) on the release day. */ -}}
+                {{- $from := printf "%sT07:00:00Z" .released -}}
+                <td class="eff-num" data-shop-released="{{ $from }}">{{ math.Floor (div (now.Sub (time.AsTime $from)).Hours 24) | int }}</td>
+              </tr>
+            {{- end -}}
+          </tbody>
+        </table>
+      </div>
+    {{- end -}}
+  </div>
+{{- else -}}
+  {{- $rows := index $data (printf "%s%s" $section (.Get "rarity")) -}}
+  {{- if not $rows }}{{ errorf "%s: shop-stats needs section=\"next\", or section=\"standard\"/\"kernel\" with rarity=\"6\"/\"5\"" .Position }}{{ end -}}
+  {{- $kernel := eq $section "kernel" -}}
+  <div class="eff-table-wrap">
+    <table class="eff-table shop-table">
+      <thead><tr>
+        <th scope="col"><button type="button" data-shop-sort="name">Operator</button></th>
+        <th scope="col" class="eff-num"><button type="button" data-shop-sort="number">{{ if $kernel }}Kernel runs{{ else }}Appearances{{ end }}</button></th>
+        {{ if $kernel }}<th scope="col" class="eff-num"><button type="button" data-shop-sort="number">Standard runs</button></th>{{ end }}
+        <th scope="col" class="eff-num"><button type="button" data-shop-sort="date">Last date</button></th>
+        <th scope="col" class="eff-num" aria-sort="descending"><button type="button" data-shop-sort="days">Days since</button></th>
+      </tr></thead>
+      <tbody>
+        {{- range $rows -}}
+          <tr{{ if .count }} data-shop-start="{{ .from }}" data-shop-end="{{ .to }}"{{ end }}>
+            <th scope="row">{{ partial "ica/efficiency/name.html" (dict "id" (printf "char_%s" .id) "op" (dict "name" .name "on_en" true)) }}</th>
+            <td class="eff-num">{{ .count }}</td>
+            {{ if $kernel }}<td class="eff-num">{{ .standard }}</td>{{ end }}
+            {{- if .count -}}
+              {{- $to := time.AsTime .to -}}
+              {{- $ended := not ($to.After now) -}}
+              {{- /* EN server date (UTC-7), as on the banner page. A no-break space (\u00a0) keeps "Jan 2," together on phones. */ -}}
+              {{- $date := ($to.Add (time.ParseDuration "-7h")).Format "Jan\u00a02, 2006" -}}
+              {{- $status := cond ((time.AsTime .from).After now) "Upcoming" "Now" -}}
+              <td class="eff-num" data-shop-date="{{ $date }}">{{ cond $ended $date $status }}</td>
+              <td class="eff-num" data-shop-days>{{ if $ended }}{{ math.Floor (div (now.Sub $to).Hours 24) | int }}{{ else }}–{{ end }}</td>
+            {{- else -}}
+              <td class="eff-num eff-none">None</td>
+              <td class="eff-num eff-none">–</td>
+            {{- end -}}
+          </tr>
+        {{- end -}}
+      </tbody>
+    </table>
+  </div>
+{{- end -}}

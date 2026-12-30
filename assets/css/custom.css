@@ -885,6 +885,21 @@ html.dark .ban-next { border-color: rgba(var(--color-neutral-500), 1); }
 .ban-next time { white-space: nowrap; }
 .ban-next__title { font-size: 1.1rem; font-weight: 700; }
 
+/* Gold shop statistics (unlisted page) — shortcode shop-stats. The rest is .eff-table. */
+.eff-table .shop-pos { width: 2.25rem; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; color: rgba(var(--color-neutral-500), 1); }
+@media (max-width: 640px) {
+    /* Headings and dates wrap, so names keep whole words without sideways scrolling. */
+    .shop-table th, .shop-table td { padding-left: 0.3rem; padding-right: 0.3rem; }
+    .shop-table thead .eff-num { white-space: normal; vertical-align: bottom; font-size: 0.75rem; }
+    .shop-table tbody .eff-num { white-space: normal; }
+    .shop-table .eff-op__text, .shop-table .eff-op__text a { overflow-wrap: normal; word-break: normal; }
+}
+@media (max-width: 380px) {
+    .shop-table { font-size: 0.78rem; }
+    .shop-table thead .eff-num { font-size: 0.7rem; }
+    .shop-table .eff-op { gap: 0.3rem; }
+}
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */
