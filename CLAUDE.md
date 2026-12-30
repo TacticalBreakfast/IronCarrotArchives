@@ -13,8 +13,8 @@ hugo server                 # local dev at :1313
 hugo server -F              # include future-dated pages (see "Future dates" below)
 hugo build --gc --minify    # production-equivalent build; use to verify template changes
 
-# Generate the four publishable variants (ICA / LD / SG / Reddit) of a guide article;
-# also archives the outgoing patch (see "Article archive"; --no-archive for test runs)
+# Generate the four publishable variants (ICA / LD / SG / Reddit) of a guide article
+# (ICA is two files, see "One copy of each write-up"); also archives the outgoing patch (see "Article archive"; --no-archive for test runs)
 python3 tools/build_article_variants.py path/to/202607-wang-raw.md
 
 # Compare the Google Sheet version of the guide with the site (see "Google Sheet sync")
@@ -92,12 +92,21 @@ Optional parameters exist for the cases the conventions don't cover: `en_link`/`
 
 See `docs/adding-new-operators.md` for the full operator-addition procedure.
 
+## One copy of each write-up (`write-up` shortcode)
+
+New operators go straight onto their class page. `mostrecent.md` has only the patch heading, the article links, and one line per unit, `{{% write-up "4229_aphris" %}}`, which shows the class page's write-up there. Edit write-ups on the class page only. The shortcode works on any page, so other compilations can use it too.
+
+- **Use the operator id**, as in the mastery tables. An in-game name also works when it belongs to one operator.
+- **`{{% %}}` is required**: the heading is output as Markdown, which gives it its anchor and TOC entry. The body goes through `RenderString`, since Hugo doesn't run shortcodes found in a shortcode's output. `ica/write-up-index.html` finds the write-ups by the same `### Name` + mastery-table shape the search index uses, and skips `mostrecent.md`.
+- **A missing write-up fails the build** on purpose: the old site stays up, instead of a page going live without that operator.
+- **Each patch:** run `build_article_variants.py`, paste each entry of `…-ica-class-entries.md` into the class page and section its comment names (without the comment), then replace `mostrecent.md` with `…-ica-markdown.md`. Nothing moves at the next patch, so that's when to check the outgoing units for wording that only fit at release (the script prints a reminder).
+
 ## Article archive (`content/masteries/archive.md`)
 
 Every past patch's article links (SG / LD / Reddit), replacing a hand-maintained Reddit post. The page is just `{{% article-archive %}}` under the maintainer's intro; the entries live in `data/article_archive.yaml`.
 
 - **Newest first, in file order — never re-sort.** `date` is the EN patch *month* (`"yyyy-mm"`, quoted), and some months have two patches, so the order can't be derived from it. The shortcode emits Markdown (`## <year>`, `### <event>`) so both reach the TOC — hence `{{% %}}`.
-- **The current patch is not in it** — it's on `mostrecent.md`. `build_article_variants.py` adds it when the *next* article is built, reading the live `mostrecent.md` (by then with its final links): title from `## Masteries for …`, links from its `article-links`, month from the units' `en_first_seen` in `release_log.csv` (fallback: the page's publish month, with a note). Missing or `TBD` links are left out with a warning. Rerunning never duplicates: it skips when Most Recent already holds the new patch, or the patch is already archived (by title or any link). Short labels like "(MH2)" are added by hand.
+- **The current patch is not in it** — it's on `mostrecent.md`. `build_article_variants.py` adds it when the *next* article is built, reading the live `mostrecent.md` (by then with its final links): title from `## Masteries for …`, links from its `article-links`, month from the `en_first_seen` in `release_log.csv` of the units in its `write-up` lines (fallback: the page's publish month, with a note). Missing or `TBD` links are left out with a warning. Rerunning never duplicates: it skips when Most Recent already holds the new patch, or the patch is already archived (by title or any link). Short labels like "(MH2)" are added by hand.
 - **`article-links` and the archive share `partials/ica/article-links.html`**, which skips `TBD` values (the builder's placeholder), so a not-yet-published site shows no button rather than a dead one.
 - Menu entry is under Other Content (front matter, `weight = 50`), deliberately not with the guide pages.
 
@@ -120,6 +129,7 @@ Non-obvious things about the sheet:
 - **Write-up boxes have a fixed height**, so longer text is cut off. Resize only the empty spacer row at the bottom of the box, which leaves the grade table alone. Text wraps at about 138 characters, 18px a line, and about 24px of spare room looks right; too tall is also wrong. The script measures this with the font's real character widths. Revisions rows size themselves, even though the API reports 21px.
 - **Formatting:** asterisk notes are in real italics, but emphasis inside a write-up is a literal `*word*`. Rewriting a cell can drop its links and italics, so set `textFormatRuns` again in the same batch (positions are in UTF-16 units).
 - **Differences that are there on purpose** are listed at the top of the script; add to that list rather than "fixing" them. Revision notes about only the web or only the sheet version also differ.
+- **New units are on two tabs**, Most Recent and their class tab, as real copies. The script compares both with the site's one copy, so a change to such a unit shows up twice in the list.
 - `last-updated` changes only for major, confident rewrites, never for grade-only changes or small fixes, and the sheet copies the site's date.
 
 ## Search
@@ -147,7 +157,7 @@ Behaviour that isn't obvious from any single file:
 
 - **Names resolve against `characters.yml`** (`ica/resolve-operator.html`): in-game name, accents/apostrophes optional via `ica/fold.html` (shared with the search index). Only `char_` ids are considered, so summons can't shadow operators. Use a raw id (`1001_amiya2`) for names shared by several operators. Unknown or ambiguous names are **build warnings**, not errors — check `hugo` output.
 - **Kernel status** comes from `data/operator_pools.yaml` (`"2"` = Kernel, `"1"` = Standard), overridden page-wide by the `poolOverrides` table in the page's front matter. That override exists for when the EN Kernel pool update lands mid-selector — the selector on sale keeps the old pools. Its comment block in the front matter explains usage.
-- **Tile links:** portrait/name → the unit's blurb if one exists on the page, else their Mastery write-up; a small "Mastery" link appears on every tile that has a write-up (deliberately, even when redundant, for visual consistency). Mastery links come from `ica/mastery-anchors.html`, which scans class pages the same way the search index does and skips `mostrecent.md` (never selectable).
+- **Tile links:** portrait/name → the unit's blurb if one exists on the page, else their Mastery write-up; a small "Mastery" link appears on every tile that has a write-up (deliberately, even when redundant, for visual consistency). Mastery links come from `ica/mastery-anchors.html`, which scans class pages the same way the search index does and skips `mostrecent.md` (it only shows write-ups from the class pages).
 - **One publish switch:** `draft` in `selector/index.md`. Its menu entry is defined in that page's front matter (not `menus.en.toml`) so a draft leaves no dead link, and `content/guides/_index.md` sets `build.render: never` so no empty `/guides/` page exists.
 - The page is a **bundle** (its own folder) so `featured.png`/`.jpg` beside `index.md` is picked up as the header image (`showHero = true`, `heroStyle = "big"` so the whole image shows — `custom.css` lifts the theme's 50vh cap and clears the header bar), and the social preview image. Blowfish only uses page-bundle images named `*featured*`/`*cover*`/`*thumbnail*` for social previews — a `featureimage` param alone doesn't change them; pages without one fall back to `defaultSocialImage`. The homepage card shows the front matter `cardIcon` instead (`icon.png` here); that works on any page, resolved beside the page and then in `assets/`, and without it a card center-crops the feature image.
 - `last-updated` takes an optional second argument `"month"` for month-precision notes.
@@ -209,7 +219,7 @@ Shortcodes `efficiency-era`, `-roster`, `-recent`, `-recent-key`, `-tickets` (co
 - **Roster anchors `#op-<char id>` are load-bearing**: the search index (`efficiencyRoster = true` in the roster page's front matter adds one entry per operator, from the data) and the "Costs" link in both mastery-table shortcodes point at them. The "Costs" link appears only while `/guides/promotion-costs` is published *and listed* (`ica/efficiency/roster-url.html`).
 - **Material counts** (`efficiency-materials`): "with crafting" expands Tier 5 → 4 → 3 through the workshop recipes (all make one item); sanity counts each material once at its own value. No E1 uses Tier 3+ materials, so E1 never shows in these counts. Skill levels 1–7 are excluded throughout.
 - **The script loads from `partials/extend-head-uncached.html`** via `ica/efficiency/script.html`, which checks `.HasShortcode`. Not from the shortcodes themselves: they used `.Page.Store` to emit it once, but Hugo doesn't reset `.Store` on dev-server rebuilds, so after any edit `hugo server` served the pages without it. `extend-head.html` can't be used — Blowfish passes it only `.Site`, cached. A new shortcode that needs the script must be added to that `.HasShortcode` list.
-- **Operator names link to their write-up** (`ica/efficiency/write-ups.html`): class page, else `mostrecent.md`, else `lookahead.md`, else no link. Lookahead entries have no id, so their `#### Name` is resolved through `ica/resolve-operator.html`; an unresolved name silently gets no link. Only this partial looks past the class pages — `ica/mastery-anchors.html` (shared with the selector guide) must keep skipping both.
+- **Operator names link to their write-up** (`ica/efficiency/write-ups.html`): class page, else `lookahead.md`, else no link. Lookahead entries have no id, so their `#### Name` is resolved through `ica/resolve-operator.html`; an unresolved name silently gets no link. Only this partial looks past the class pages — `ica/mastery-anchors.html` (shared with the selector guide) must not.
 - **The full list scrolls in its own box** (`.eff-table-wrap--frozen`, 75vh) so its header row can stay pinned: a sticky header only sticks inside its nearest scrolling box, and that box must scroll sideways on phones anyway. Because of that, a link to a row (`#op-…`, used by search and the Mastery tables' "Costs" links) is re-positioned by `showLinkedRow()` in the script — the browser alone puts the box under the site's fixed header.
 - **`.eff-table` sets `display: table`** to undo the theme's `display: block` on tables, which stopped rows filling the width.
 - **One publish switch per page**: `draft`. Menu entries live in each page's front matter (parent `Efficiency`, defined in `menus.en.toml`), as with the selector guide. `promotion-costs` and `shop-packs` carry `aliases` for the old homepage cards' URLs (`/other/ticketeff/`, `/other/paidpackslist/`), which pointed at the retired Google Sheet.

@@ -29,6 +29,10 @@ write-ups and "Last Updated" dates. Also paragraphs of the Glossary, Other
 Topics and CN Lookahead pages that the sheet lacks, and the newest revision
 entry. Not compared: the EN Kit / PRTS links, images, and the Introduction.
 
+New units are on two tabs of the sheet, Most Recent and their class tab. The site
+has one copy, on the class page, which Most Recent shows through the write-up
+shortcode; both tabs are compared with that copy.
+
 Text is compared ignoring quote style, spacing and asterisks, because the sheet
 writes emphasis as a literal *word* where the site has italics. Real italics
 are used only for asterisk notes, which are checked.
@@ -48,6 +52,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
+from functools import cache
 from pathlib import Path
 
 import yaml
@@ -316,7 +321,10 @@ def paragraphs_of(markdown: str) -> list[str]:
     return [p for p in paragraphs if p and not p.startswith(SITE_ONLY_PARAGRAPHS)]
 
 
+@cache
 def site_operators(page: str) -> dict[str, SiteOperator]:
+    """The page's write-ups, including those it shows from a class page through
+    the write-up shortcode (Most Recent)."""
     source = (MASTERIES / f"{page}.md").read_text(encoding="utf-8")
     operators = {}
     for block in re.split(r"^###\s+", source, flags=re.M)[1:]:
@@ -331,6 +339,12 @@ def site_operators(page: str) -> dict[str, SiteOperator]:
         runs, links = markdown_runs(paragraphs_of(body))
         operators[name_key(heading)] = SiteOperator(
             heading.strip(), params["id"], params.get("pool", ""), rows, runs, links, updated[1] if updated else "")
+    for wanted in re.findall(r'\{\{%\s*write-up\s+"([^"]+)"', source):
+        found = [(key, op) for other, _ in OPERATOR_TABS.values() if other != page
+                 for key, op in site_operators(other).items() if wanted == op.id or name_key(wanted) == key]
+        if not found:
+            sys.exit(f"{page}.md shows write-up {wanted!r}, but no class page has it")
+        operators[found[0][0]] = found[0][1]
     return operators
 
 

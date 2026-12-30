@@ -21,6 +21,26 @@ tags = ['Mastery', 'Casters', 'Arknights', 'Guide', 'Skill Priority']
 - [4★ and 5★ Ungraded Casters](#4-and-5-ungraded-casters)
 ## 6★ Casters
 
+### Aphrissa
+
+{{< mastery-table-enhanced id="4229_aphris" rows="S3M3,A+,S-|S2M3,None,None" >}}
+
+Aphrissa is one of the more creative units in recent memory. She's an interesting take on the Blast Caster archetype, making use of devices to work around the otherwise awkward range. That creates some very complex gameplay, and some very cool record clears. She's very good in casual gameplay too, if you're willing to put in the effort. However, amid the recent tidal wave of power creep that continues on into the foreseeable future, she just isn't as impressive as her contemporaries. Virtually every other recent or upcoming unit will do more (in many cases, MUCH more) for less effort. That makes her a lower priority than what we've been used to among the recent 6★s, although one still worth considering for many people.
+
+If you choose to raise her, whether it's for love, niche play, or just because she spooked you, she has one key skill, S3, with her other two having some fringe niche value but otherwise being far weaker. S3 is her key Mastery, both because it's her skill that does the most, and because it has some incredibly strong Masteries. It's a situation where the difference is actually rather staggering. Her S1 and S2 are relatively simple things. They have some interest of their own, but are straightforward. Meanwhile her S3 just stacks on a ton of features that give it much higher effective damage and much greater flexibility. It's her skill that makes her such an interesting unit!
+
+With it, she resets all of her Repeaters, gets more of them, makes them easier to deploy, gains ammo, gains three different damage increases, gains a large interval decrease (a vital gain on a Blast Caster), and gets control too. It's a huge list of features, particularly compared to her other skills. As for the Masteries, she double dips by improving two of the damage sources. Both the direct ATK improvement and the damage dealt components increase which combined result in a nearly 50% total damage increase, which is on top of a decent SP cost improvement. It's the sort of skill where the value is massively different between SL7 and M3, which gives her grades a slight¹ boost. Consider it an essential upgrade, if you plan to raise her.
+
+Meanwhile, her other two skills both have some value, but as said are just a lot less impressive. Because they have fewer features, they tend to fade more into the typical Blast Caster issue of low DPS. If you do choose to go for a secondary skill, the "better" one will depend on why and there are arguments for both.
+
+I would generally favor her S2, which has a unique feature compared to S3 in the infinite range. It circumvents the interval problem by doing damage per flat half-second instead. This actually gives it higher DPS than her S3, with the downside being that it's restricted to a mere 8 seconds. Of course, the key feature though is that range. That's dampened by only having one Repeater on a normal cooldown, and otherwise has to work off of allies. That makes it fairly impractical in real situations, but if the highlight clips of her filling a whole screen with a beam appeals to you, this is the skill to use. The Masteries themselves are on the more average side compared to her S3's, however.
+
+Meanwhile there may be some who prefer her S1. The infinite duration of both the skill and the Repeater simplifies things, and for players who love Aphrissa but don't love the high effort gameplay of her S3, this may be the skill for you. But I'd *strongly* encourage you to favor her S3 anyway. Even with sub-optimal usage, S3 will come out far ahead. Since her interval is unaffected, the DPS of this skill is extremely low. It's about a third of her S3, while also being less flexible. So while it's a skill that will appeal to some players, approach with caution.
+
+¹ It's only a "slight" boost because the highest tiers are generally reserved for more meta ops, to avoid confusion.
+
+{{< last-updated "2026-12-15" >}}
+
 ### Viy
 
 {{< mastery-table-enhanced id="4226_veen" rows="S3M3,C,None|S2M3,None,None" en_link="https://sanitygone.help/en/operators/vij/" cn_link="https://prts.wiki/w/%E7%BB%B4%E4%BC%8A">}}

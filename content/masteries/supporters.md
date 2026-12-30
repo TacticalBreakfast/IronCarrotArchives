@@ -509,6 +509,18 @@ Second, if you like to use her as an IS starter, it can be a flex option for lat
 
 ## 4★ and 5★ Ungraded Supporters
 
+### Pedro
+
+{{< mastery-table-enhanced id="4234_pedro" rows="S2M3,None,None" >}}
+
+Pedro introduces us to the Supportive Ranger archetype. They earn their keep by applying a persistent effect that only triggers when a certain condition is met. There's a lot of potential in that idea, and future Supportive Rangers, particularly the 6★, will highlight that potential well. Unfortunately though, in this case, Pedro is not an especially effective or interesting implementation of the idea. When you strip away the archetype's gimmick, he's just Arts damage or healing (not even both at the same time), and is much less effective at it than existing options, even at his own rarity and class. That means Pedro has very limited value, even within limited niches. Particularly with how good the 6★s are of late, there are very few people who should consider raising him.
+
+If you're one of the rare few to raise him despite that, his skills have differing uses (damage vs healing), but you should strongly favor his S2 which is far more effective at its role. Starting there, neither skill has particularly strong DPS/HPS, but since his S2 heals as a large single burst defined by a threshold, it will tend to work those lower numbers better. The total healing from it is actually decent (it's the per second value that falters compared to a 22 SP cost), and since it only triggers when the ally is in danger, it can be a reasonably effective "emergency" button. That use won't be setting any record clears, but it can be usable at least, especially when compared to his more anemic damage. It has fairly valuable Masteries too. The healing improves by a decent amount as a %, but only comes out to ~250 HP which will rarely make the difference. Instead, the SP cost drop is the more valuable component, which is unusually large by modern standards, especially on a Charge based skill like this.
+
+Meanwhile, his S1 is more of a stretch. Since it's his damage alternative, those rare few players who want to use him no matter what will get use out of it, but it's far less effective. First, it's Offensive Recovery, which means the cycle is a lot worse than it looks, even in ideal circumstances since Supportive Rangers have a relatively long Attack Interval of 2.1 seconds. Second, he can't trigger the effect on his own, since unlike most other Supporters, Supportive Rangers deal Physical instead of Arts. Third, it's just not an impressive burst of damage, even at its best. In other words, it makes far more sense to bring virtually any Arts damage dealer instead. It's just a badly undertuned skill that only husbando players will want to even consider, and even those will be better served by his S2.
+
+{{< last-updated "2026-12-15" >}}
+
 ### Alanna
 
 {{< mastery-table-enhanced id="4178_alanna" rows="S2M3,None,None|S1M3,None,None" >}}

@@ -9,6 +9,11 @@ Writes four files next to the input (or into --output-dir if given), named
 by swapping the "-raw" suffix for "-ica-markdown", "-ld-markdown",
 "-sg-markdown" (.mdx) and "-reddit-markdown".
 
+The ICA variant comes with a fifth file, "-ica-class-entries": the write-ups
+themselves, each marked with the class page and section it gets pasted into.
+"-ica-markdown" is the whole new mostrecent.md, and only shows those write-ups
+through the write-up shortcode, so the site has one copy of each.
+
 Also adds the patch currently on Most Recent (the one the new article replaces,
 by then with its final article links) to the top of data/article_archive.yaml,
 which the Article Archive page renders. Safe to rerun: a patch already in the
@@ -327,11 +332,10 @@ def render_sections_verbatim(sections: list[tuple[str, str]]) -> str:
 
 # ── ICA (Hugo, TOML frontmatter) ─────────────────────────────────────────
 
-def build_ica(article: Article, pool: str | None, character_table: dict,
-              notes: list[str] | None = None) -> str:
-    """`notes`, if given, collects what was added automatically (or couldn't be)."""
+def build_ica(article: Article) -> str:
+    """The new mostrecent.md. The write-ups are on the class pages (see
+    build_ica_class_entries) and only shown here, through the write-up shortcode."""
     date_iso = article.date.strftime("%Y-%m-%dT00:00:00-04:00")
-    last_updated = article.date.strftime("%Y-%m-%d")
     operator_names = [op.name for op in article.operators]
     summary = (
         f"Arknights Mastery Priority guide for the most recent global update, "
@@ -363,6 +367,36 @@ def build_ica(article: Article, pool: str | None, character_table: dict,
     lines.append('{{< article-links sg="TBD" ld="TBD" reddit="TBD" >}}')
 
     for op in article.operators:
+        lines.append("")
+        lines.append(f'{{{{% write-up "{strip_char_prefix(op.operator_id)}" %}}}}')
+
+    return "\n".join(lines) + "\n"
+
+
+CLASS_NAMES = {
+    "PIONEER": "Vanguards", "WARRIOR": "Guards", "TANK": "Defenders", "SNIPER": "Snipers",
+    "CASTER": "Casters", "MEDIC": "Medics", "SUPPORT": "Supporters", "SPECIAL": "Specialists",
+}
+
+
+def class_page_section(op: OperatorBlock, character_table: dict) -> tuple[str, str]:
+    """(class page, section heading) the operator's write-up belongs under. 4 and
+    5★s without a single grade go in the page's Ungraded section."""
+    entry = character_table[op.operator_id]
+    class_name = CLASS_NAMES[entry["profession"]]
+    stars = int(str(entry["rarity"])[-1])
+    ungraded = all(grade.lower() == "none" for s in op.skills for grade in (s.story, s.advanced))
+    section = f"4★ and 5★ Ungraded {class_name}" if stars < 6 and ungraded else f"{stars}★ {class_name}"
+    return f"{class_name.lower()}.md", section
+
+
+def build_ica_class_entries(article: Article, pool: str | None, character_table: dict,
+                            notes: list[str] | None = None) -> str:
+    """The write-ups, to paste into the class pages. `notes`, if given, collects
+    what was added automatically (or couldn't be)."""
+    last_updated = article.date.strftime("%Y-%m-%d")
+    lines: list[str] = []
+    for op in article.operators:
         row_strs = []
         for s in op.skills:
             row = f"{s.code},{s.story},{s.advanced}"
@@ -370,6 +404,10 @@ def build_ica(article: Article, pool: str | None, character_table: dict,
                 row += f",Breakpoint - {s.breakpoint_code}"
             row_strs.append(row)
         rows = "|".join(row_strs)
+        page, section = class_page_section(op, character_table)
+        if lines:
+            lines.append("")
+        lines.append(f'<!-- PASTE INTO content/masteries/{page}, at the top of "## {section}" (without this line) -->')
         lines.append("")
         lines.append(f"### {op.name}")
         lines.append("")
@@ -576,7 +614,8 @@ RELEASE_LOG_CSV = REPO_ROOT / "assets" / "game_img" / "processed" / "release_log
 MOSTRECENT_PATCH_RE = re.compile(r"^## Masteries for (.+?)\s*$", re.M)
 MOSTRECENT_LINKS_RE = re.compile(r"\{\{<\s*article-links\s+(.*?)\s*>\}\}")
 SHORTCODE_ATTR_RE = re.compile(r'(\w+)="([^"]*)"')
-MOSTRECENT_ID_RE = re.compile(r'\{\{<\s*mastery-table-(?:enhanced|is)\s+id="([^"]+)"')
+# The units on Most Recent: write-up shortcodes, or write-ups pasted in directly.
+MOSTRECENT_ID_RE = re.compile(r'\{\{(?:%\s*write-up\s+|<\s*mastery-table-(?:enhanced|is)\s+id=)"([^"]+)"')
 MOSTRECENT_DATE_RE = re.compile(r"^date\s*=\s*(\d{4}-\d{2})", re.M)
 
 
@@ -663,6 +702,8 @@ def archive_outgoing_patch(new_patch_name: str, mostrecent_path: Path, archive_p
 
     notes.append(f"Archive: added {patch} ({month}) to the top of {archive_path}. "
                  f"Edit its title there if you want a different label (e.g. a short name in brackets).")
+    notes.append(f"REMINDER: {patch}'s units are leaving Most Recent. Their write-ups stay on the class pages, "
+                 f"so check those for wording that only fit at release (\"upcoming\", \"new\").")
     if missing:
         notes.append(f"WARNING: the outgoing patch ({patch}) has no link for {', '.join(missing)} on Most Recent "
                      f"(missing or TBD), so its archive entry has none either. Add it to {archive_path.name} by hand "
@@ -673,7 +714,7 @@ def archive_outgoing_patch(new_patch_name: str, mostrecent_path: Path, archive_p
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("raw_file", type=Path, help="Path to the raw article markdown (e.g. 202607-wang-raw.md)")
-    parser.add_argument("--output-dir", type=Path, default=None, help="Directory to write the four outputs (default: same directory as raw_file)")
+    parser.add_argument("--output-dir", type=Path, default=None, help="Directory to write the outputs (default: same directory as raw_file)")
     parser.add_argument("--character-table", type=Path, default=DEFAULT_CHARACTER_TABLE, help="Path to character_table.json")
     parser.add_argument("--pool", default=None, help="Explicit override for the ICA 'pool' attribute. Omitted by default so the mastery-table-enhanced shortcode resolves it from data/operator_pools.yaml at build time instead.")
     parser.add_argument("--banner-alt", default=None, help="Alt text for the LD banner image (default: first word of the patch name, lowercased)")
@@ -700,7 +741,8 @@ def main() -> None:
     ld_path = out_dir / f"{slug}-ld-markdown.md"
     ica_notes: list[str] = []
     outputs = {
-        f"{slug}-ica-markdown.md": build_ica(article, args.pool, character_table, ica_notes),
+        f"{slug}-ica-markdown.md": build_ica(article),
+        f"{slug}-ica-class-entries.md": build_ica_class_entries(article, args.pool, character_table, ica_notes),
         f"{slug}-ld-markdown.md": ld_content,
         f"{slug}-sg-markdown.mdx": build_sg(article),
         f"{slug}-reddit-markdown.md": build_reddit(article),
@@ -723,10 +765,11 @@ def main() -> None:
         print(f"wrote {todo_path}")
 
     ica_path = out_dir / f"{slug}-ica-markdown.md"
+    entries_path = out_dir / f"{slug}-ica-class-entries.md"
     operator_names = ", ".join(op.name for op in article.operators)
     if args.pool is None:
         print(
-            f"\nREMINDER: {ica_path} has no pool= attribute, so mastery-table-enhanced "
+            f"\nREMINDER: {entries_path} has no pool= attribute, so mastery-table-enhanced "
             f"will resolve it from data/operator_pools.yaml at build time. Make sure each "
             f"operator ({operator_names}) has an entry there — otherwise the site will show "
             f'"Gacha pool not set (oops)" for them.'
@@ -736,7 +779,11 @@ def main() -> None:
         f"all set to \"TBD\" — update it with the real URLs once those versions are published."
     )
     print(
-        f"\nREMINDER: Verify the operator urls in {ica_path}."
+        f"\nREMINDER: Verify the operator urls in {entries_path}."
+    )
+    print(
+        f"\nREMINDER: paste the write-ups in {entries_path} into their class pages before "
+        f"replacing mostrecent.md with {ica_path}; the build fails if one is missing."
     )
 
     if not args.skip_link_check:

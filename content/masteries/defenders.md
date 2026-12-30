@@ -21,6 +21,22 @@ tags = ['Mastery', 'Defenders', 'Arknights', 'Guide', 'Skill Priority']
 - [4★ and 5★ Ungraded Defenders](#4-and-5-ungraded-defenders)
 ## 6★ Defenders
 
+### Mechanist
+
+{{< mastery-table-enhanced id="4230_mcnist" rows="S3M3,--,--|S2M3,--,--|S1M3,--,--" cn_link="https://prts.wiki/w/%E6%9C%BA%E6%A2%B0%E5%B8%88" >}}
+
+After terrorizing us in Vector Breakthrough, Mechanist took a long vacation and now returns to work as the Welfare unit for IS#7. He follows the pattern set by Raidian in the last iteration. For those newer, that means he is free to obtain and all his promotions are earned through gameplay in IS#7, generally by meeting certain specific requirements like clearing a specific ending on a specific difficulty. It also means he has a raft of other buffs outside of his normal kit which are specific to IS#7 and are unavailable in the general game, which also include his Modules. This has a couple of consequences. While he is viable in the general game (especially for the price of free!), he is most valuable in IS#7. Also, and particular to this guide, he does not have specific priorities since all of his upgrades will be obtained relatively naturally just by playing the game. It means he has no grades, and that skill selection is purely a map dependent thing, rather than a resource dependent thing, and this write-up is mostly presented here as a guideline for that.
+
+That all said, as with Raidian, all three of Mechanist's skills have value given his extensive use across the mode. He'll be a part of most runs, and it is entirely map / relic dependent as to which is best. That's not something a guide like this can really give definitive advice for, so consider this more of a guideline rather than a strict definition of what's good or not.
+
+Most of his use will split between S3 and S2, depending on whether you need long range damage (S3) or bulk (S2). With his S3 his attacks become large volleys of AoE Arts damage. It's not especially crazy damage, relative to the modern meta, but it's still solid, especially within IS#7 where he gains a fairly significant damage boost. Most notable though, is that he can target anything his summon is blocking, which gives him a near global range. That makes for a lot of flexibility in a mode where flexibility is everything. However, his long interval can be a frustrating thing, and his DPS still doesn't compare to dedicated options.
+
+In cases where bulk is more important, his S2 is a valuable skill, and is probably his more unique application. The key with this skill is how it interacts with his Talent 2, which effectively makes him, or his summon, immune to 8+ big hits. Not all damage comes in the form of big hits (particularly in IS), but when it does, it can be very difficult to manage. What happens is that his Talent 2 means excess damage that breaks a shield "disappears", meaning the large hit doesn't inflict any actual damage. Then, his S2 can restore that shield immediately, up to his ammo count. It's not only good for big hits though, as the 8 ammo, plus initial shield, can also be considered as just an additional 90%+ HP, with no timer, not to mention some fairly consistent damage if he's not taking regular hits.
+
+Last, his S1 is the more relic dependent skill. It's 7 SP of Offensive Recovery for only 3 ammo, which is not a good ratio, and especially hurts outside of IS where it will almost never see use. However, there are a number of relics that interact with skills like this that can ultimately make it a fast cycling source of good damage. Although his S3 will be the major DPS skill most of the time, keeping his S1 in mind, depending on how the run is going, can be a big boon. It's a good thing the promotions are free so we don't have to weigh the nuance on if that's worth resources or not!
+
+{{< last-updated "2026-12-15" >}}
+
 ### Hoshiguma the Breacher
 
 {{< mastery-table-enhanced id="1044_hsgma2" rows="S3M3,S++,S++,Breakpoint - S3M1|S2M3,S+,S|S1M3,B,B" >}}

@@ -7,7 +7,7 @@
   Guard. This fork keeps the upstream page entries and adds one entry per
   heading-level item on Masteries pages, linking straight to its anchor:
 
-    operator   ###  Name  + next line is a mastery-table shortcode   (class pages, mostrecent)
+    operator   ###  Name  + next line is a mastery-table shortcode   (class pages)
     lookahead  #### Name  + next line is **6★ · Pool**              (lookahead)
     term       ###  Term  on a page listed in $termPages              (glossary)
 

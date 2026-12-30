@@ -4,8 +4,8 @@
 
   Scans the Masteries class pages for "### Name" followed by a mastery-table
   shortcode (the same convention the search index relies on). mostrecent.md is
-  skipped: units there are never selectable, and it would otherwise compete with
-  the permanent class page.
+  skipped: it only shows write-ups from the class pages (write-up shortcode), and
+  one pasted there directly must not compete with the permanent class page.
 */ -}}
 {{- $out := dict -}}
 {{- with site.GetPage "/masteries" -}}

@@ -1,0 +1,36 @@
+{{- /*
+  ica/write-up-index.html — operator id -> their Mastery write-up on a class page.
+  Call: partialCached "ica/write-up-index.html" . "write-up-index"
+
+  Returns dict: "4229_aphris" -> dict
+    page     the class page it is on
+    heading  the "### " heading as written, without the ###
+    body     raw markdown from below the heading to the next ## or ### heading
+
+  A write-up is a "### Name" heading whose section has a mastery-table shortcode
+  as its next non-blank line (the convention the search index and
+  ica/mastery-anchors.html rely on). Only real tables count, so a page that shows
+  write-ups through the write-up shortcode is never itself a source.
+*/ -}}
+{{- $out := dict -}}
+{{- with site.GetPage "/masteries" -}}
+  {{- range .RegularPages -}}
+    {{- if ne .File.ContentBaseName "mostrecent" -}}
+      {{- $page := . -}}
+      {{- range after 1 (split (replace .RawContent "\r" "") "\n### ") -}}
+        {{- $section := index (split . "\n## ") 0 -}}
+        {{- with findRESubmatch `^([^\n]+)\n\s*\{\{<\s*mastery-table-(?:enhanced|is)\s+id="([^"]+)"` $section 1 -}}
+          {{- $heading := strings.TrimSpace (index (index . 0) 1) -}}
+          {{- $id := index (index . 0) 2 -}}
+          {{- with index $out $id -}}
+            {{- warnf "write-ups: %q is on both %s and %s; the first is used" $id .page.File.Path $page.File.Path -}}
+          {{- else -}}
+            {{- $body := delimit (after 1 (split $section "\n")) "\n" -}}
+            {{- $out = merge $out (dict $id (dict "page" $page "heading" $heading "body" $body)) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

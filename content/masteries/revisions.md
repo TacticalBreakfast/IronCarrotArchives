@@ -20,6 +20,10 @@ tags = ['Mastery', 'Arknights', 'Guide', 'Skill Priority']
 
 ## 2026
 
+**December 30, 2026**
+
+Made a large backend change that now allows units to appear in multiple pages. In practical terms right now, it means "Most Recents" appear both there and in the appropriate class pages.
+
 **December 29, 2026**
 
 * Updated the following to correctly name a particular Module: Sankta Miksaparato, Eunectes, Degenbrecher, Schwarz, Dorothy, Virtuosa, Lemuen, Thorns the Lodestar, Wiš'adel, Tragodia, and Violet Mizutsune Orchid. 

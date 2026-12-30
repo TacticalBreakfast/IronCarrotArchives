@@ -1,0 +1,31 @@
+{{- /*
+  write-up — shows an operator's Mastery write-up from their class page on another
+  page, so there is only one copy to maintain. Must be called with percent signs:
+
+    {{% write-up "4229_aphris" %}}
+
+  Takes the operator id, the same one the mastery tables use. An in-game name
+  also works if it resolves to one operator (ica/resolve-operator.html).
+
+  The heading is output as Markdown so it gets its usual anchor and TOC entry. The
+  rest is rendered here, because Hugo doesn't run shortcodes found in a shortcode's
+  output. Blank lines are removed from it: one would end the HTML block, and the
+  indented HTML after it would turn into a code block.
+
+  A missing write-up is an error, not a warning: a failed build leaves the old site
+  up, while a warning would publish the page without that operator.
+*/ -}}
+{{- $q := .Get 0 -}}
+{{- $index := partialCached "ica/write-up-index.html" . "write-up-index" -}}
+{{- $w := index $index $q -}}
+{{- $problem := "no class page has a write-up for it" -}}
+{{- if not $w -}}
+  {{- $r := partial "ica/resolve-operator.html" $q -}}
+  {{- with $r.error }}{{ $problem = . }}{{ else }}{{ $w = index $index $r.id }}{{ end -}}
+{{- end -}}
+{{- with $w -}}
+{{- $html := .page.RenderString (dict "display" "block") .body -}}
+{{- printf "### %s\n\n%s\n" .heading (replaceRE `\n\s*\n` "\n" $html | strings.TrimSpace) | safeHTML -}}
+{{- else -}}
+{{- errorf "write-up %q: %s (%s)" $q $problem .Position -}}
+{{- end -}}
