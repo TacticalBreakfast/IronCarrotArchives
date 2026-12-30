@@ -33,6 +33,9 @@ jobs:
     # With the assets_ref input, it first moves assets/game_img to that commit
     # and commits the new pointer with the regenerated data.
     #
+    # It also moves operators to Kernel in data/operator_pools.yaml when EN's game
+    # data does (tools/update_kernel_pools.py; about once a year).
+    #
     # The only job allowed to write to the repo. Pushes made with this token
     # don't trigger another run, so there is no loop; the build below uses the
     # regenerated files directly (artifact), and checks out assets_ref itself,
@@ -40,6 +43,10 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      # "report": the kernel-issue job has issues to open. "failed": the check
+      # crashed. Empty (nearly always): nothing to do.
+      kernel: ${{ steps.kernel.outputs.kernel }}
     env:
       ASSETS_REF: ${{ inputs.assets_ref }}
     steps:
@@ -60,9 +67,23 @@ jobs:
         run: pip install pyyaml
       - name: Regenerate efficiency data
         run: python3 tools/build_item_values.py --summary "${RUNNER_TEMP}/summary.txt"
+      - name: Update Kernel pools
+        id: kernel
+        # Never blocks the deploy: if it crashes, the kernel-issue job fails instead.
+        run: |
+          if ! python3 tools/update_kernel_pools.py \
+              --summary "${RUNNER_TEMP}/kernel.txt" --issues "${RUNNER_TEMP}/kernel-issues.json"; then
+            echo "::error::update_kernel_pools.py failed; operator_pools.yaml was left as it was."
+            git checkout -- data/operator_pools.yaml
+            rm -f "${RUNNER_TEMP}/kernel.txt"
+            echo "kernel=failed" >> "${GITHUB_OUTPUT}"
+          elif [ -f "${RUNNER_TEMP}/kernel-issues.json" ]; then
+            echo "kernel=report" >> "${GITHUB_OUTPUT}"
+          fi
       - name: Commit and push
         run: |
           summary="${RUNNER_TEMP}/summary.txt"
+          kernel="${RUNNER_TEMP}/kernel.txt"   # only exists if operators moved
           message="${RUNNER_TEMP}/message.txt"
           if [ -f "${summary}" ]; then
             {
@@ -74,22 +95,27 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/efficiencies assets/game_img
+          git add data/efficiencies data/operator_pools.yaml assets/game_img
           if git diff --staged --quiet; then
             echo "Nothing changed. Nothing to commit."
             exit 0
           fi
-          if git diff --staged --quiet -- assets/game_img; then
-            cp "${summary}" "${message}"   # the usual efficiency-data commit
-          else
-            # The pointer moved (assets_ref). Same message, with a title that
-            # says so; the summary's "Inputs:" line already shows the move.
+          : > "${message}"
+          if ! git diff --staged --quiet -- assets/game_img; then
+            # The pointer moved (assets_ref): the title says so, and the
+            # summary's "Inputs:" line already shows the move.
             title="Update assets/game_img to ${ASSETS_REF:0:7}"
             if git diff --staged --quiet -- data/efficiencies; then
               printf '%s\n' "${title}" > "${message}"
             else
               { echo "${title} and regenerate efficiency data"; tail -n +2 "${summary}"; } > "${message}"
             fi
+          elif ! git diff --staged --quiet -- data/efficiencies; then
+            cp "${summary}" "${message}"   # the usual efficiency-data commit
+          fi
+          if [ -f "${kernel}" ]; then
+            if [ -s "${message}" ]; then echo >> "${message}"; fi
+            cat "${kernel}" >> "${message}"
           fi
           git commit -F "${message}"
 
@@ -103,7 +129,8 @@ jobs:
             git fetch origin "${GITHUB_REF_NAME}"
             if ! git rebase "origin/${GITHUB_REF_NAME}"; then
               # Only a pointer moved on the branch too (e.g. a merged
-              # Dependabot PR) can conflict. Leave it; the deploy goes ahead.
+              # Dependabot PR), or the same operators' pools edited by hand,
+              # can conflict. Leave it; the deploy goes ahead.
               git rebase --abort
               break
             fi
@@ -118,6 +145,21 @@ jobs:
           name: efficiency-data
           path: data/efficiencies/
           retention-days: 1
+      - name: Upload operator pools
+        uses: actions/upload-artifact@v7
+        with:
+          name: operator-pools
+          path: data/operator_pools.yaml
+          retention-days: 1
+      - name: Upload Kernel issues
+        if: steps.kernel.outputs.kernel == 'report'
+        uses: actions/upload-artifact@v7
+        with:
+          name: kernel-issues
+          path: ${{ runner.temp }}/kernel-issues.json
+          # Longer than the others: if opening the issue fails, re-running just
+          # that job is the way to get it.
+          retention-days: 30
   attention:
     # Emails new entries in the shop packs' attention list by keeping one
     # GitHub issue (label pack-attention) in step with it -- see
@@ -141,6 +183,34 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/pack_attention_issue.py
+  kernel-issue:
+    # Opens a GitHub issue (label kernel-expansion), which emails the owner, when
+    # operators moved to Kernel or the check found something odd -- see
+    # tools/update_kernel_pools.py. Skipped otherwise. Separate from the build
+    # for the same reason as `attention`.
+    runs-on: ubuntu-latest
+    needs: regenerate
+    if: needs.regenerate.outputs.kernel != ''
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Stop if the check failed
+        if: needs.regenerate.outputs.kernel == 'failed'
+        run: |
+          echo "::error::update_kernel_pools.py failed, see the regenerate job's \"Update Kernel pools\" step."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Get the issues
+        uses: actions/download-artifact@v8
+        with:
+          name: kernel-issues
+          path: ${{ runner.temp }}
+      - name: Open them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/update_kernel_pools.py --open-issues "${RUNNER_TEMP}/kernel-issues.json"
   build:
     runs-on: ubuntu-latest
     needs: regenerate
@@ -179,6 +249,11 @@ jobs:
         with:
           name: efficiency-data
           path: data/efficiencies/
+      - name: Use updated operator pools
+        uses: actions/download-artifact@v8
+        with:
+          name: operator-pools
+          path: data/
       - name: Setup Go
         uses: actions/setup-go@v6
         with:

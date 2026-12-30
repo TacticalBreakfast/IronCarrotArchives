@@ -22,11 +22,14 @@ python3 tools/sheet_sync.py
 
 git submodule update --remote assets/game_img   # manual game-asset refresh (normally automatic, see Submodules)
 
+# Move operators to Kernel if EN's game data has (normally automatic, see "Kernel pool updates")
+python3 tools/update_kernel_pools.py --dry-run
+
 # Regenerate data/efficiencies/*.json (skips if no input changed; --force to override)
 python3 tools/build_item_values.py
 ```
 
-Deployment is automatic on push to `main` via `.github/workflows/hugo.yaml`, and on dispatch by the game-data watcher (see "Submodules"). Its first job regenerates the efficiency data and may push a bot commit back to `main` (see "Efficiency data"), so `git pull` before working after any game-data update.
+Deployment is automatic on push to `main` via `.github/workflows/hugo.yaml`, and on dispatch by the game-data watcher (see "Submodules"). Its first job regenerates the efficiency data, updates the Kernel pools, and may push a bot commit back to `main` (see "Efficiency data" and "Kernel pool updates"), so `git pull` before working after any game-data update.
 
 ## Submodules
 
@@ -91,6 +94,16 @@ Upcoming CN units go into `operator_pools.yaml` when they enter the lookahead, n
 Optional parameters exist for the cases the conventions don't cover: `en_link`/`cn_link` (required for alternate forms like Amiya Guard `1001_amiya2` and Amiya Medic `1037_amiya3`, whose auto-generated links would be wrong), `icons` (pipe-separated per-row icon filename overrides, empty segment = default), and `pool`.
 
 See `docs/adding-new-operators.md` for the full operator-addition procedure.
+
+## Kernel pool updates (`tools/update_kernel_pools.py`)
+
+EN expands the Kernel pool about once a year. The `regenerate` job checks on every build and changes the moved operators from `"1"` to `"2"` in `operator_pools.yaml`; its docstring has the rules.
+
+- **The marker is `classicPotentialItemId`** in `excel-en/character_table.json` ("classic" = Kernel). Not an official pool label, so the script stops and reports if it stops looking like one. It's filled in by a game update up to about a week either side of the real pool change, so the date is approximate.
+- **5★ and 6★ only.** 4★ pools never change, even though the marker does for some of them.
+- **One way.** It never moves anyone back to Standard, so updating the file by hand earlier is fine (no issue is opened then).
+- **The `kernel-issue` job** opens one GitHub issue per expansion (label `kernel-expansion`), which emails the owner, with what can't be automated: `poolOverrides` on the selector page if a selector is on sale, the Google Sheet sync (`sheet_sync.py` lists the pool changes), and a row for the maintainer's tracking sheet. An issue is never opened twice, even after it's closed.
+- **The deploy doesn't depend on it**: the build gets the updated file as an artifact, and a crash fails only the `kernel-issue` job.
 
 ## One copy of each write-up (`write-up` shortcode)
 

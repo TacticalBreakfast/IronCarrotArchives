@@ -4,6 +4,8 @@
 # Generated from the existing pool="..." values already present across
 # content/masteries/*.md — update by hand as new operators are added or
 # pool assignments change (e.g. a limited unit rotating into the standard pool).
+# Exception: 5★ and 6★ moving from Standard ("1") to Kernel ("2") are updated
+# automatically by tools/update_kernel_pools.py.
 # Sorted by pool id, then by operator numeric id.
 "194_leto": "1"
 "297_hamoni": "1"

@@ -112,7 +112,7 @@ Not a true grade, but a designator given to an M1 (or rarely an M2) that gives a
 
 ### Kernel Units
 
-Kernel units use the pool currently on the global servers. Pool updates typically happen in December. I do my best to keep the categories updated correctly, but there may be a lag time between updates. Gacha 4★s are available in both standard and kernel pools.
+Kernel units use the pool currently on the global servers. Pool updates typically happen late in the year. The process of updating them on the website is now automated, but there may be a lag time before implementing it on the sheet.
 
 ### Acknowledgements
 
