@@ -54,7 +54,7 @@ The Story category is for players who are only focused on rewarded content. This
 
 Note that this does not necessarily imply simplicity. For example, special favor is not given to AFK skills just because they are easy to use. Rather, the focus is on the best skills for the more "typical" scenarios that a majority of players care about.
 
-Note previous iterations of this guide excluded IS from Story grades. This is no longer true and as noted above, low-difficulty IS is considered in this grade. You can find a full explanation [over here](http://localhost:1313/masteries/othertopics/#whats-going-on-with-the-is-grades-why-are-many-updated-write-ups-missing-them).
+Note previous iterations of this guide excluded IS from Story grades. This is no longer true and as noted above, low-difficulty IS is considered in this grade. You can find a full explanation [over here](/masteries/othertopics/#whats-going-on-with-the-is-grades-why-are-many-updated-write-ups-missing-them).
 
 ### Advanced
 
@@ -74,7 +74,7 @@ It's worth a quick clarification that a unit not having an IS grade is not meant
 
 Note that in previous versions of this guide, the IS grade only reflected the trim medal difficulty. This is still true of un-updated units (see the next paragraph), but for updated units, those who still have IS grades will account for higher difficulty usage. But as with Advanced grades, this should not be treated as specific ending or iteration advice, nor is high difficulty the only consideration.
 
-Note Roguelike grades used to be universal in the guide, but will be phased out as a general grade beginning in Oct 2025. You can find the full explanation [over here](http://localhost:1313/masteries/othertopics/#whats-going-on-with-the-is-grades-why-are-many-updated-write-ups-missing-them).
+Note Roguelike grades used to be universal in the guide, but will be phased out as a general grade beginning in Oct 2025. You can find the full explanation [over here](/masteries/othertopics/#whats-going-on-with-the-is-grades-why-are-many-updated-write-ups-missing-them).
 
 ## Grades
 
