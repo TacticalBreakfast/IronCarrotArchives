@@ -209,6 +209,14 @@ Low-upkeep info pages shared by link only. `lab/_index.md` cascades `build.list:
 - **None and `--` stay at the end** whichever way a grade column is sorted. Asterisks are dropped from grades and shown as `Y` under "Note?" (Story and Advanced only). IS grades and breakpoints are left out.
 - **A new grade must be added to `$grades`** in the shortcode; an unknown one is a build warning and sorts last.
 
+**M3 rates** (`m3-rates.md`): shortcode `m3-rates`, script `assets/js/m3-rates.js` (same head-loading). How many CN players raised each operator to E2, M3 and module level 1 / 3, from yituliu's survey, replacing the maintainer's hand-kept sheet. The numbers are `assets/game_img/processed/m3_rates.json`, fetched every Monday by `fetch_m3_rates.py` in the assets repo (its docstring has the fields and the checks; a bad reply keeps the last file and fails the run). Without the file the page says "No data yet", with a build warning.
+
+- **Shown:** upcoming units and those released on EN in the last six months, plus older ones whose X / Y / Δ module is upcoming or recent by the same rule (`ica/m3-rates/new-modules.html`, dates from `uniEquipGetTime`), worked out on every build. The data file has everyone. A row there for a module shows the module's dates.
+- **New modules' shares are corrected estimates ("~").** yituliu drops old uploads per operator, not per module, so a new module on an older operator is measured against players who uploaded before it existed (3–8 times too low). The partial scales by the sample of the operators released with the module. All other numbers are as published.
+- **Module counts are players at exactly that level**, as yituliu publishes them, so "Lv 1" is people who stopped there. X, Y and Δ only, always shown. IS and RA modules are left out of the data too: they're cheap or free, and an operator can have several (Raidian).
+- **Colours** (`$limits` in the shortcode, which also fills in the key): M3 60 / 30, module Lv 3 30 / 15, Lv 1 15 / 8, for whichever share the switch shows. The module ones are set so about as many 6★ rates pass them as pass the M3 ones. The template works out both shares' colours; the script only swaps them.
+- **The credit line must stay**: yituliu's data is CC BY-NC 4.0.
+
 ## Efficiency data (`data/efficiencies/`)
 
 Sanity values of items and operator costs, replacing a retired Google Sheet. Shown on `content/guides/promotion-costs/` (full roster), `content/guides/recent-promotion-costs/`, `content/guides/promotion-stats/`, `content/guides/shop-packs/` and `content/guides/farming-stages/` — see "Efficiency pages" below.

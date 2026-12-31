@@ -1,0 +1,54 @@
+{{- /*
+  ica/m3-rates/new-modules.html — modules added to an operator after their release
+  that are upcoming on EN or came there recently.
+  Input dict: data (m3_rates.json), log (ica/release-log.html), since ("2026-06-30")
+  Returns dict: char id -> dict "D" -> dict "cn" "2026-11-01" "en" "" "part" 0.334
+    ("" = not on EN yet)
+
+  Dates are uniEquipGetTime in each server's uniequip_table.json. A module out
+  within two weeks of its operator came with them, so it isn't one of these.
+
+  part = how much of the operator's sample is recent enough to know the module.
+  yituliu cuts old uploads out by operator, not by module, so a new module on an
+  older operator is counted against many players who uploaded before it existed.
+  The operators released with the module show how many uploads are newer: their
+  sample / this operator's sample. That assumes those players own the operator
+  about as often as everyone else, so shares made with it are estimates.
+*/ -}}
+{{- $log := .log -}}{{- $since := .since -}}{{- $ops := .data.operators -}}
+{{- $cn := resources.Get "game_img/excel-cn/uniequip_table.json" | transform.Unmarshal -}}
+{{- $en := (resources.Get "game_img/excel-en/uniequip_table.json" | transform.Unmarshal).equipDict -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- /* CN release date -> the smallest sample of the operators released then. */ -}}
+{{- $samples := dict -}}
+{{- range $id, $op := $ops -}}
+  {{- with (index $log (strings.TrimPrefix "char_" $id) | default dict).cn -}}
+    {{- $had := index $samples . -}}
+    {{- if or (not $had) (lt $op.sample $had) }}{{ $samples = merge $samples (dict . $op.sample) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := dict -}}
+{{- range $id, $op := $ops -}}
+  {{- $released := (index $log (strings.TrimPrefix "char_" $id) | default dict).cn -}}
+  {{- $new := dict -}}
+  {{- range index $cn.charEquip $id -}}
+    {{- $e := index $cn.equipDict . -}}
+    {{- if and $released (index $op.modules ($e.typeName2 | default "")) -}}
+      {{- /* CN's day starts 8 hours before UTC's. EN's releases fall on the same day in both. */ -}}
+      {{- $cnTime := (time (int (add $e.uniEquipGetTime 28800))).UTC -}}
+      {{- $cnDate := $cnTime.Format "2006-01-02" -}}
+      {{- $enDate := "" -}}
+      {{- with index $en . }}{{ $enDate = (time (int .uniEquipGetTime)).UTC.Format "2006-01-02" }}{{ end -}}
+      {{- if and (le $cnDate $today) (or (eq $enDate "") (ge $enDate $since)) (gt $cnDate ((time $released).AddDate 0 0 14 | time.Format "2006-01-02")) -}}
+        {{- /* The batch released with it: the latest one by then (a few days' slack, as logged dates can be off). */ -}}
+        {{- $limit := ($cnTime.AddDate 0 0 3).Format "2006-01-02" -}}
+        {{- $batch := "" -}}
+        {{- range $date, $_ := $samples }}{{ if and (le $date $limit) (gt $date $batch) }}{{ $batch = $date }}{{ end }}{{ end -}}
+        {{- $part := math.Min 1.0 (div (float (index $samples $batch)) $op.sample) -}}
+        {{- $new = merge $new (dict $e.typeName2 (dict "cn" $cnDate "en" $enDate "part" $part)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $new }}{{ $out = merge $out (dict $id .) }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

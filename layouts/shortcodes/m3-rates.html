@@ -1,0 +1,173 @@
+{{- /*
+  m3-rates — how many players raised an operator to E2, M3 and module level 1 / 3.
+  Usage: {{< m3-rates >}}
+
+  The numbers are yituliu's (CC BY-NC 4.0, so the credit line under the table
+  must stay), fetched weekly by fetch_m3_rates.py in the assets repo into
+  processed/m3_rates.json; its docstring documents the fields. That file has
+  everyone. Listed here are operators that are upcoming or came to EN in the last
+  six months, and older ones who got a module by the same rule
+  (ica/m3-rates/new-modules.html), worked out on every build. Nothing here is
+  updated by hand.
+
+  A row listed for a new module has it tagged by the name, shows the module's
+  release dates instead of the operator's, and marks that module's shares "~",
+  as they're corrected for uploads older than the module (see that partial).
+
+  Module counts are players at exactly that level. IS and RA modules are left out.
+
+  Sorting, the filters and the owners / E2 owners switch:
+  assets/js/m3-rates.js. The order written here (newest on CN first, then name)
+  is the starting one and breaks ties. A cell whose share depends on the switch
+  carries both values, data-own and data-e2, and both colours, data-own-hl and
+  data-e2-hl.
+
+  Colours ($limits, which the key above the table is also made from): green
+  above the first number, yellow from the second up to it, going by the number
+  as shown. The module ones match the M3 ones by rank: about as many 6★ module
+  rates are above 30 (Lv 3) or 15 (Lv 1) as M3 rates are above 60, and the same
+  for yellow (measured Dec 2026: 33 / 12 and 16 / 9, rounded to 30 / 15 and 15 / 8).
+*/ -}}
+{{- $months := 6 -}}
+{{- $limits := dict "m3" (slice 60 30) "lv3" (slice 30 15) "lv1" (slice 15 8) -}}
+{{- $types := slice (dict "key" "X" "name" "X") (dict "key" "Y" "name" "Y") (dict "key" "D" "name" "Δ") -}}
+{{- with resources.Get "game_img/processed/m3_rates.json" -}}
+  {{- $data := . | transform.Unmarshal -}}
+  {{- $since := (now.AddDate 0 (sub 0 $months) 0).Format "2006-01-02" -}}
+  {{- $log := partialCached "ica/release-log.html" $ "release-log" -}}
+  {{- $ops := (partialCached "ica/operator-index.html" $ "ops").byId -}}
+  {{- $costs := hugo.Data.efficiencies.operator_costs.operators -}}
+  {{- $links := partialCached "ica/efficiency/write-ups.html" $ "efficiency-write-ups" -}}
+  {{- $modules := partial "ica/m3-rates/new-modules.html" (dict "data" $data "log" $log "since" $since) -}}
+  {{- $rows := slice -}}
+  {{- range $charId, $n := $data.operators -}}
+    {{- $id := strings.TrimPrefix "char_" $charId -}}
+    {{- $dates := index $log $id | default dict -}}
+    {{- $cn := $dates.cn | default "" -}}
+    {{- $en := $dates.en | default "" -}}
+    {{- $newOp := or (eq $en "") (ge $en $since) -}}
+    {{- $newMods := index $modules $charId | default dict -}}
+    {{- /* No M3 counts = 3★ and below, which have no masteries. */ -}}
+    {{- if and $n.m3 (or $newOp $newMods) -}}
+      {{- $op := index $ops $id -}}
+      {{- $cost := index $costs $charId | default dict -}}
+      {{- $name := $cost.name | default $op.name | default $id -}}
+      {{- if not $op }}{{ warnf "m3-rates: %s is not in characters.yml, so it has no rarity" $id }}{{ end -}}
+      {{- /* The newest of the new modules, going by CN. */ -}}
+      {{- $tags := slice -}}
+      {{- $last := "" -}}
+      {{- range $types }}{{ $type := . }}{{ with index $newMods .key -}}
+        {{- $tags = $tags | append $type.name -}}
+        {{- if gt .cn $last }}{{ $last = .cn }}{{ $cn = .cn }}{{ $en = .en }}{{ end -}}
+      {{- end }}{{ end -}}
+      {{- $rows = $rows | append (dict
+        "newMods" $newMods "tag" (delimit $tags ", ")
+        "new" (delimit (slice (cond $newOp "operator" "") (cond (gt (len $tags) 0) "module" "")) " ")
+        "n" $n "name" $name "roman" $cost.name_romanized "link" (index $links $id)
+        "rarity" (strings.Count "★" ($op.stars | default ""))
+        "cn" $cn "en" $en) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- /* Two stable sorts: name, then newest on CN first. */ -}}
+  {{- $rows = sort (sort $rows "name") "cn" "desc" -}}
+  {{- $cells := partial "inline/m3-heads" $types -}}
+<div data-m3>
+  <div class="eff-filters">
+    <div class="eff-filters__group" role="group" aria-label="Rarities shown">
+      {{- range slice 6 5 4 }}<button type="button" class="eff-chip" data-m3-rarity="{{ . }}" aria-pressed="true">{{ . }}★</button>{{ end -}}
+    </div>
+    <div class="eff-filters__group" role="group" aria-label="Operators shown">
+      <button type="button" class="eff-chip" data-m3-new="" aria-pressed="true">All</button>
+      <button type="button" class="eff-chip" data-m3-new="operator" aria-pressed="false">New operators</button>
+      <button type="button" class="eff-chip" data-m3-new="module" aria-pressed="false">New modules</button>
+    </div>
+    <div class="eff-filters__group" role="group" aria-label="Skill and module columns are out of">
+      <button type="button" class="eff-chip" data-m3-of="own" aria-pressed="true">Of owners</button>
+      <button type="button" class="eff-chip" data-m3-of="e2" aria-pressed="false">Of E2 owners</button>
+    </div>
+    <span class="eff-filters__count" data-m3-count aria-live="polite">{{ len $rows }} operators</span>
+  </div>
+  {{- $m := $limits.m3 }}{{ $three := $limits.lv3 }}{{ $one := $limits.lv1 }}
+  <ul class="eff-legend m3-legend">
+    <li><span class="eff-key__swatch eff-pack-green"></span> M3 above {{ index $m 0 }}%, module Lv 3 above {{ index $three 0 }}%, Lv 1 above {{ index $one 0 }}%</li>
+    <li><span class="eff-key__swatch eff-pack-yellow"></span> M3 {{ index $m 1 }}–{{ index $m 0 }}%, module Lv 3 {{ index $three 1 }}–{{ index $three 0 }}%, Lv 1 {{ index $one 1 }}–{{ index $one 0 }}%</li>
+    <li><span class="m3-key-est">~</span> Estimated (new modules)</li>
+  </ul>
+  <div class="eff-table-wrap eff-table-wrap--frozen">
+    <table class="eff-table m3-table">
+      <thead><tr>
+        <th scope="col"><button type="button" data-m3-sort="name">Operator</button></th>
+        <th scope="col"><button type="button" data-m3-sort="rarity">Rarity</button></th>
+        <th scope="col" aria-sort="descending"><button type="button" data-m3-sort="date">CN</button></th>
+        <th scope="col"><button type="button" data-m3-sort="date">EN</button></th>
+        {{- range $cells }}
+        <th scope="col" class="eff-num"><button type="button" data-m3-sort="number">{{ . }}</button></th>
+        {{- end }}
+      </tr></thead>
+      <tbody>
+        {{- range $rows }}
+        {{- $n := .n }}
+        {{- $newMods := .newMods }}
+        <tr data-rarity="{{ .rarity }}" data-new="{{ .new }}">
+          <th scope="row">{{ with .link }}<a href="{{ . }}">{{ end }}{{ .name }}{{ if .link }}</a>{{ end }}{{ with .roman }} <span class="eff-op__roman">({{ . }})</span>{{ end }}{{ with .tag }} <span class="eff-tag m3-tag" title="New module">Mod {{ . }}</span>{{ end }}</th>
+          <td class="eff-rarity eff-rarity--{{ .rarity }}">{{ .rarity }}★</td>
+          {{- /* An upcoming unit sorts as later than every EN date. */}}
+          <td class="m3-date" data-v="{{ .cn }}">{{ with .cn }}{{ time.Format "Jan 2, 2006" . }}{{ else }}–{{ end }}</td>
+          <td class="m3-date" data-v="{{ .en | default "9999" }}">{{ with .en }}{{ time.Format "Jan 2, 2006" . }}{{ else }}Upcoming{{ end }}</td>
+          <td class="eff-num">{{ lang.FormatNumber 0 $n.own }}</td>
+          <td class="eff-num">{{ partial "inline/m3-share" (dict "n" $n.own "of" $n.sample) }}</td>
+          <td class="eff-num">{{ partial "inline/m3-share" (dict "n" $n.e2 "of" $n.own) }}</td>
+          {{- range $i := seq 0 2 }}
+          {{- if lt $i (len $n.m3) }}{{ partial "inline/m3-cell" (dict "n" (index $n.m3 $i) "op" $n "limits" $limits.m3) }}{{ else }}<td class="eff-num eff-none">–</td>{{ end }}
+          {{- end }}
+          {{- range $types }}
+          {{- $part := (index $newMods .key | default dict).part }}
+          {{- with index $n.modules .key }}
+          {{- partial "inline/m3-cell" (dict "n" (index . 0) "op" $n "part" $part "limits" $limits.lv1) }}{{ partial "inline/m3-cell" (dict "n" (index . 2) "op" $n "part" $part "limits" $limits.lv3) }}
+          {{- else }}<td class="eff-num eff-none">–</td><td class="eff-num eff-none">–</td>{{ end }}
+          {{- end }}
+        </tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+  <p class="m3-credit">Numbers from <a href="{{ $data.source }}">yituliu's operator survey</a> ({{ $data.licence }}), {{ time.Format "Jan 2, 2006" $data.updated }}.</p>
+</div>
+{{- else -}}
+  {{- warnf "m3-rates: assets/game_img/processed/m3_rates.json not found, so the page has no table" -}}
+  <p>No data yet.</p>
+{{- end -}}
+
+{{- define "partials/inline/m3-heads" -}}
+  {{- $out := slice "Owners" "Owned" "E2" "S1M3" "S2M3" "S3M3" -}}
+  {{- range . }}{{ $out = $out | append (printf "Mod\u00a0%s Lv\u00a01" .name) (printf "Mod\u00a0%s Lv\u00a03" .name) }}{{ end -}}
+  {{- return $out -}}
+{{- end -}}
+
+{{- /* n / of in %. With part (new modules), only that part of "of" counts. */ -}}
+{{- define "partials/inline/m3-share" -}}
+  {{- $out := "–" -}}
+  {{- if and .of .part -}}
+    {{- $out = printf "~%.1f" (math.Min 100.0 (div (mul 100.0 .n) (mul .of .part))) -}}
+  {{- else if .of -}}
+    {{- $out = printf "%.1f" (div (mul 100.0 .n) .of) -}}
+  {{- end -}}
+  {{- return $out -}}
+{{- end -}}
+
+{{- define "partials/inline/m3-colour" -}}
+  {{- $out := "" -}}
+  {{- if ne .share "–" -}}
+    {{- $v := float (strings.TrimPrefix "~" .share) -}}
+    {{- if gt $v (float (index .limits 0)) }}{{ $out = "eff-pack-green" }}{{ else if ge $v (float (index .limits 1)) }}{{ $out = "eff-pack-yellow" }}{{ end -}}
+  {{- end -}}
+  {{- return $out -}}
+{{- end -}}
+
+{{- define "partials/inline/m3-cell" -}}
+  {{- $own := partial "inline/m3-share" (dict "n" .n "of" .op.own "part" .part) -}}
+  {{- $e2 := partial "inline/m3-share" (dict "n" .n "of" .op.e2 "part" .part) -}}
+  {{- $ownHl := partial "inline/m3-colour" (dict "share" $own "limits" .limits) -}}
+  {{- $e2Hl := partial "inline/m3-colour" (dict "share" $e2 "limits" .limits) -}}
+  <td class="eff-num{{ with $ownHl }} {{ . }}{{ end }}" data-own="{{ $own }}" data-e2="{{ $e2 }}" data-own-hl="{{ $ownHl }}" data-e2-hl="{{ $e2Hl }}">{{ $own }}</td>
+{{- end -}}

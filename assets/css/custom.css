@@ -926,6 +926,25 @@ html.dark .ban-next { border-color: rgba(var(--color-neutral-500), 1); }
     .roster-table th a { word-break: normal; }
 }
 
+/* M3 rates (unlisted page) — shortcode m3-rates. The rest is .eff-table and .eff-filters.
+   Too many columns for a phone, so it scrolls sideways with the names pinned. */
+.m3-table { line-height: 1.4; }
+.m3-table th, .m3-table td { padding: 0.15rem 0.3rem; }
+.m3-table thead th, .m3-table thead .eff-num { white-space: normal; vertical-align: bottom; line-height: 1.2; }
+.m3-table .m3-date { white-space: nowrap; }
+.m3-table tr > :first-child { position: sticky; left: 0; z-index: 1; min-width: 6.5rem; background-color: rgba(var(--color-neutral), 1); }
+html.dark .m3-table tr > :first-child { background-color: rgba(var(--color-neutral-800), 1); }
+.m3-table thead tr > :first-child { z-index: 2; }
+.m3-tag { white-space: nowrap; }
+.m3-table .eff-tag { margin-left: 0; }
+.m3-legend { margin: 0 0 0.75rem; font-size: 0.8rem; color: rgba(var(--color-neutral-500), 1); }
+.m3-key-est { width: 0.9rem; flex: none; text-align: center; }
+.m3-credit { font-size: 0.8rem; color: rgba(var(--color-neutral-500), 1); }
+@media (max-width: 640px) {
+    .m3-table { font-size: 0.78rem; }
+    .m3-table th a { word-break: normal; }
+}
+
 /* Tall portrait art in posts ({{< figure class="post-portrait" figureClass="post-portrait-figure" >}}):
    cap the height so it doesn't push the post below the fold, keep the ratio,
    centre it; the credit caption sits small and centred beneath. */
