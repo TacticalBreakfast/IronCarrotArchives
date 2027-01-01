@@ -2,12 +2,12 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "26d9b2e",
+  "assets_commit": "9f937c2",
   "inputs": {
    "data/efficiencies/packs.yaml": "eb397128d44f9ba5",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "data/efficiencies/item_values.json": "0b58e8319b6f78d2",
-   "assets/game_img/processed/shop_packs.json": "ce1ae54d4285e973",
+   "assets/game_img/processed/shop_packs.json": "c20af5b176958ee5",
    "assets/game_img/excel-en/shop_client_table.json": "9ac74966fa8be074",
    "assets/game_img/excel-en/activity_table.json": "ec86ab927469c290",
    "assets/game_img/excel-en/crisis_v2_table.json": "63af3742200f5ded",
@@ -434,7 +434,7 @@
    "expected_en_start": null,
    "packs": [
     "GP_Once_527",
-    "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00",
+    "GP_NpOne_8",
     "GP_Once_526",
     "GP_Once_528",
     "时光缝具资金箱@2027-01-05T12:00:00+08:00",
@@ -8524,12 +8524,12 @@
    ],
    "cell_note": null
   },
-  "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00": {
-   "key": "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00",
-   "name": "New Year Headhunting Pack",
-   "name_source": "mtl",
+  "GP_NpOne_8": {
+   "key": "GP_NpOne_8",
+   "name": "Rhodes Island Headhunting Pack",
+   "name_source": "scrape",
    "cn_name": "新年寻访组合包(2027)",
-   "good_id": null,
+   "good_id": "GP_NpOne_8",
    "good_id_matched_by": null,
    "contents_source": "wiki",
    "contents_inferred_from": null,
@@ -8581,8 +8581,8 @@
   },
   "GP_Once_527": {
    "key": "GP_Once_527",
-   "name": "New Year Pack",
-   "name_source": "mtl",
+   "name": "Rhodes Island Special Pack",
+   "name_source": "scrape",
    "cn_name": "新年组合包(2027)",
    "good_id": "GP_Once_527",
    "good_id_matched_by": null,
@@ -10096,7 +10096,6 @@
  "attention": [
   "Comprehensive Skill Training Pack [GP_Once_493]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
   "Rhodes Island Headhunting Pack [GP_Once_514]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
-  "New Year Headhunting Pack [新年寻访组合包(2027)@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
   "Time Tailor Funding Box [时光缝具资金箱@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
   "Caster Chip Pack [术师芯片礼包@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data"
  ]
