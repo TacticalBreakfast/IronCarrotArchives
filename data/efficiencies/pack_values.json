@@ -2,12 +2,12 @@
  "_generated": {
   "by": "tools/build_item_values.py",
   "note": "Generated file -- edit data/efficiencies/packs.yaml and rerun tools/build_item_values.py.",
-  "assets_commit": "f262bfc",
+  "assets_commit": "26d9b2e",
   "inputs": {
    "data/efficiencies/packs.yaml": "eb397128d44f9ba5",
    "data/efficiencies/value_rules.yaml": "fdface95258ab978",
    "data/efficiencies/item_values.json": "0b58e8319b6f78d2",
-   "assets/game_img/processed/shop_packs.json": "18c87757d868eeb0",
+   "assets/game_img/processed/shop_packs.json": "ce1ae54d4285e973",
    "assets/game_img/excel-en/shop_client_table.json": "9ac74966fa8be074",
    "assets/game_img/excel-en/activity_table.json": "ec86ab927469c290",
    "assets/game_img/excel-en/crisis_v2_table.json": "63af3742200f5ded",
@@ -218,8 +218,8 @@
    "en_end": "2026-12-27T10:59:59Z",
    "expected_en_start": null,
    "packs": [
-    "GP_Once_458",
     "GP_Once_460",
+    "GP_Once_458",
     "GP_Once_459"
    ],
    "order_date": "2026-12-17T12:00:00Z"
@@ -255,13 +255,12 @@
    "en_end": null,
    "expected_en_start": null,
    "packs": [
-    "GP_Once_477",
-    "GP_Once_475",
-    "GP_Once_476",
     "GP_Once_478",
+    "GP_Once_477",
+    "GP_Once_476",
+    "GP_Once_475",
     "GP_Once_479",
     "GP_Once_473",
-    "高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】@2026-08-01T12:00:00+08:00",
     "GP_Once_472",
     "GP_Once_474",
     "GP_Once_471",
@@ -287,8 +286,8 @@
     "GP_Once_480",
     "GP_Once_485",
     "GP_Once_486",
-    "GP_Once_483",
     "GP_Once_488",
+    "GP_Once_483",
     "GP_Once_484"
    ],
    "order_date": "2027-02-18T11:00:00Z"
@@ -306,8 +305,8 @@
     "GP_Once_491",
     "GP_Once_494",
     "GP_Once_493",
-    "GP_Once_495",
     "GP_Once_496",
+    "GP_Once_495",
     "GP_Once_492"
    ],
    "order_date": "2027-03-15T15:00:00Z"
@@ -322,11 +321,10 @@
    "en_end": null,
    "expected_en_start": null,
    "packs": [
-    "GP_Once_500",
     "GP_Once_501",
+    "GP_Once_500",
     "GP_Once_499",
     "GP_Once_498",
-    "沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}@2026-10-09T12:00:00+08:00",
     "GP_Once_497"
    ],
    "order_date": "2027-03-25T11:00:00Z"
@@ -372,24 +370,22 @@
    "en_end": null,
    "expected_en_start": null,
    "packs": [
-    "GP_Once_516",
     "GP_Once_517",
-    "GP_Once_518",
+    "GP_Once_516",
     "GP_Once_514",
     "GP_Once_515",
+    "GP_Once_518",
     "GP_Once_512",
     "GP_Once_511",
-    "高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00",
     "GP_Once_508",
     "GP_Once_510",
     "GP_Once_509",
-    "高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00",
-    "GP_Once_519",
     "GP_Once_520",
+    "GP_Once_519",
     "GP_Once_513",
-    "GP_Once_525",
-    "GP_Once_506",
     "GP_Once_507",
+    "GP_Once_506",
+    "GP_Once_525",
     "GP_Once_504",
     "GP_Once_505"
    ],
@@ -405,7 +401,6 @@
    "en_end": null,
    "expected_en_start": null,
    "packs": [
-    "GP_Once_523@2026-11-08",
     "GP_Once_523",
     "GP_Once_409@2026-11-08",
     "GP_Once_410@2026-11-08",
@@ -439,15 +434,11 @@
    "expected_en_start": null,
    "packs": [
     "GP_Once_527",
-    "新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''@2027-01-01T00:00:00+08:00",
-    "新年寻访组合包-α类@2027-01-01T00:00:00+08:00",
-    "新年寻访组合包-β类@2027-01-01T00:00:00+08:00",
-    "新年寻访组合包-γ类@2027-01-01T00:00:00+08:00",
+    "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00",
     "GP_Once_526",
-    "新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：@2027-01-01T00:00:00+08:00",
     "GP_Once_528",
-    "时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00",
-    "术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00"
+    "时光缝具资金箱@2027-01-05T12:00:00+08:00",
+    "术师芯片礼包@2027-01-05T12:00:00+08:00"
    ],
    "order_date": "2027-06-09T03:00:00Z"
   }
@@ -3841,7 +3832,7 @@
    "en_start": "2026-12-10T15:00:00Z",
    "en_end": "2026-12-24T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 98,
    "usd": 14.99,
    "usd_source": "en",
    "contents": [
@@ -3911,7 +3902,7 @@
    "en_start": "2026-12-10T15:00:00Z",
    "en_end": "2026-12-24T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 30,
    "usd": 4.99,
    "usd_source": "en",
    "contents": [
@@ -3960,7 +3951,7 @@
    "en_start": "2026-12-10T15:00:00Z",
    "en_end": "2026-12-24T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 68,
    "usd": 9.99,
    "usd_source": "en",
    "contents": [
@@ -4024,7 +4015,7 @@
    "en_start": "2026-12-10T15:00:00Z",
    "en_end": "2026-12-24T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 68,
    "usd": 9.99,
    "usd_source": "en",
    "contents": [
@@ -4078,7 +4069,7 @@
    "en_start": "2026-12-10T15:00:00Z",
    "en_end": "2026-12-24T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 168,
    "usd": 25.99,
    "usd_source": "en",
    "contents": [
@@ -4139,9 +4130,9 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 12,
+   "usd": 1.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4003",
@@ -4166,13 +4157,13 @@
     "op": 0,
     "pulls": 0.6667,
     "total_op": 2.2222,
-    "per_op": null,
+    "per_op": 0.8955,
     "total_pulls": 0.6667,
-    "per_pull": null
+    "per_pull": 2.985
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -4193,9 +4184,9 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 78,
+   "usd": 11.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4002",
@@ -4234,13 +4225,13 @@
     "op": 10,
     "pulls": 3.3333,
     "total_op": 21.1111,
-    "per_op": null,
+    "per_op": 0.5679,
     "total_pulls": 6.3333,
-    "per_pull": null
+    "per_pull": 1.8932
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -4261,9 +4252,9 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 12,
+   "usd": 1.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4003",
@@ -4288,13 +4279,13 @@
     "op": 0,
     "pulls": 0.6667,
     "total_op": 2.2222,
-    "per_op": null,
+    "per_op": 0.8955,
     "total_pulls": 0.6667,
-    "per_pull": null
+    "per_pull": 2.985
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -4315,7 +4306,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 68,
    "usd": 9.99,
    "usd_source": "en",
    "contents": [
@@ -4369,7 +4360,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 98,
    "usd": 14.99,
    "usd_source": "en",
    "contents": [
@@ -4439,7 +4430,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 30,
    "usd": 4.99,
    "usd_source": "en",
    "contents": [
@@ -4514,7 +4505,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 168,
    "usd": 25.99,
    "usd_source": "en",
    "contents": [
@@ -4577,7 +4568,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2026-12-31T06:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 6,
    "usd": 0.99,
    "usd_source": "en",
    "contents": [
@@ -4627,7 +4618,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2026-12-31T06:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 58,
    "usd": 8.99,
    "usd_source": "en",
    "contents": [
@@ -4677,7 +4668,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 30,
    "usd": 4.99,
    "usd_source": "en",
    "contents": [
@@ -4726,7 +4717,7 @@
    "en_start": "2026-12-17T12:00:00Z",
    "en_end": "2027-01-07T10:59:59Z",
    "window_source": "pack",
-   "price_cny": null,
+   "price_cny": 68,
    "usd": 9.99,
    "usd_source": "en",
    "contents": [
@@ -4790,9 +4781,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "classic_gacha_10",
@@ -4831,9 +4822,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 328,
+   "usd": 49.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -4914,13 +4905,13 @@
     "op": 90,
     "pulls": 10,
     "total_op": 160.8015,
-    "per_op": null,
+    "per_op": 0.3109,
     "total_pulls": 37.0,
-    "per_pull": null
+    "per_pull": 1.3511
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "yellow"
    },
    "notes": [
     "module_materials",
@@ -4945,9 +4936,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 128,
+   "usd": 19.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5000,13 +4991,13 @@
     "op": 30,
     "pulls": 0,
     "total_op": 56.7608,
-    "per_op": null,
+    "per_op": 0.3522,
     "total_pulls": 9.0,
-    "per_pull": null
+    "per_pull": 2.2211
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [
     "vouchers"
@@ -5029,9 +5020,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 6,
+   "usd": 0.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "7003",
@@ -5070,13 +5061,13 @@
     "op": 0,
     "pulls": 1,
     "total_op": 4.815,
-    "per_op": null,
+    "per_op": 0.2056,
     "total_pulls": 1.0,
-    "per_pull": null
+    "per_pull": 0.99
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "module_blocks",
@@ -5100,9 +5091,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5127,13 +5118,13 @@
     "op": 16,
     "pulls": 0,
     "total_op": 34.6667,
-    "per_op": null,
+    "per_op": 0.2882,
     "total_pulls": 4.8,
-    "per_pull": null
+    "per_pull": 2.0813
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -5154,9 +5145,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 98,
+   "usd": 14.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5195,13 +5186,13 @@
     "op": 12,
     "pulls": 0,
     "total_op": 61.703,
-    "per_op": null,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
-    "per_pull": null
+    "per_pull": 4.1639
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [
     "tickets"
@@ -5224,9 +5215,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 198,
+   "usd": 29.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5286,13 +5277,13 @@
     "op": 24,
     "pulls": 20,
     "total_op": 104.1754,
-    "per_op": null,
+    "per_op": 0.2879,
     "total_pulls": 27.2,
-    "per_pull": null
+    "per_pull": 1.1026
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "vouchers"
@@ -5315,9 +5306,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3283",
@@ -5363,12 +5354,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -5390,9 +5381,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5417,13 +5408,13 @@
     "op": 11,
     "pulls": 0,
     "total_op": 36.1301,
-    "per_op": null,
+    "per_op": 0.2765,
     "total_pulls": 3.3,
-    "per_pull": null
+    "per_pull": 3.0273
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -5444,9 +5435,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3233",
@@ -5492,12 +5483,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -5515,7 +5506,7 @@
    "contents_conflict": false,
    "event": "act53side",
    "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:59+08:00",
+   "cn_end": "2026-08-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -5557,60 +5548,6 @@
    "notes": [],
    "cell_note": null
   },
-  "高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】@2026-08-01T12:00:00+08:00": {
-   "key": "高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】@2026-08-01T12:00:00+08:00",
-   "name": "Advanced Special Training Pack",
-   "name_source": "mtl",
-   "cn_name": "高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "act53side",
-   "cn_start": "2026-08-01T12:00:00+08:00",
-   "cn_end": "2026-08-29T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4002",
-     "name": "Originite Prime",
-     "count": 19,
-     "kind": "op",
-     "value": null
-    },
-    {
-     "id": "voucher_levelmax_6",
-     "name": "Top Operator Training Apparatus",
-     "count": 1,
-     "kind": "material",
-     "value": 5381.838
-    }
-   ],
-   "hidden": false,
-   "group": "training",
-   "hidden_reason": null,
-   "measure": {
-    "material": 5381.838,
-    "op": 19,
-    "pulls": 0,
-    "total_op": 58.8655,
-    "per_op": null,
-    "total_pulls": 5.7,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [],
-   "cell_note": null
-  },
   "GP_Once_481": {
    "key": "GP_Once_481",
    "name": "Azure Gateway Pack",
@@ -5627,9 +5564,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 78,
+   "usd": 11.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4002",
@@ -5668,13 +5605,13 @@
     "op": 10,
     "pulls": 4.1667,
     "total_op": 23.8889,
-    "per_op": null,
+    "per_op": 0.5019,
     "total_pulls": 7.1667,
-    "per_pull": null
+    "per_pull": 1.673
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "yellow",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
@@ -5805,9 +5742,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 12,
+   "usd": 1.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4003",
@@ -5839,13 +5776,13 @@
     "op": 0,
     "pulls": 0.3333,
     "total_op": 1.1111,
-    "per_op": null,
+    "per_op": 1.791,
     "total_pulls": 0.3333,
-    "per_pull": null
+    "per_pull": 5.97
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -5866,9 +5803,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -5893,13 +5830,13 @@
     "op": 16,
     "pulls": 0,
     "total_op": 34.6667,
-    "per_op": null,
+    "per_op": 0.2882,
     "total_pulls": 4.8,
-    "per_pull": null
+    "per_pull": 2.0813
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -5920,9 +5857,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4003",
@@ -5947,13 +5884,13 @@
     "op": 0,
     "pulls": 5.0,
     "total_op": 16.6667,
-    "per_op": null,
+    "per_op": 0.4194,
     "total_pulls": 5.0,
-    "per_pull": null
+    "per_pull": 1.398
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "yellow",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
@@ -5974,9 +5911,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3283",
@@ -6022,12 +5959,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -6049,9 +5986,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 198,
+   "usd": 29.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -6104,13 +6041,13 @@
     "op": 24,
     "pulls": 20,
     "total_op": 104.2824,
-    "per_op": null,
+    "per_op": 0.2876,
     "total_pulls": 27.2,
-    "per_pull": null
+    "per_pull": 1.1026
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "module_blocks"
@@ -6133,9 +6070,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 12,
+   "usd": 1.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": null,
@@ -6186,9 +6123,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4003",
@@ -6234,13 +6171,13 @@
     "op": 0,
     "pulls": 8.3333,
     "total_op": 35.6294,
-    "per_op": null,
+    "per_op": 0.2804,
     "total_pulls": 8.3333,
-    "per_pull": null
+    "per_pull": 1.1988
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "module_blocks"
@@ -6263,9 +6200,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 168,
+   "usd": 25.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -6290,13 +6227,13 @@
     "op": 9,
     "pulls": 20,
     "total_op": 75.6667,
-    "per_op": null,
+    "per_op": 0.3435,
     "total_pulls": 22.7,
-    "per_pull": null
+    "per_pull": 1.1449
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [],
    "cell_note": null
@@ -6317,9 +6254,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 98,
+   "usd": 14.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -6358,13 +6295,13 @@
     "op": 12,
     "pulls": 0,
     "total_op": 61.703,
-    "per_op": null,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
-    "per_pull": null
+    "per_pull": 4.1639
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [
     "tickets"
@@ -6387,9 +6324,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -6407,12 +6344,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 14.5798,
-    "per_op": null,
+    "per_op": 0.3423,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -6436,9 +6373,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -6470,12 +6407,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 29.1596,
-    "per_op": null,
+    "per_op": 0.3426,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -6500,9 +6437,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -6527,13 +6464,13 @@
     "op": 16,
     "pulls": 0,
     "total_op": 34.6667,
-    "per_op": null,
+    "per_op": 0.2882,
     "total_pulls": 4.8,
-    "per_pull": null
+    "per_pull": 2.0813
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -6554,9 +6491,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 168,
+   "usd": 25.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "voucher_elite_II_6",
@@ -6581,12 +6518,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 98.1418,
-    "per_op": null,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -6606,7 +6543,7 @@
    "contents_conflict": false,
    "event": "act52side",
    "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-23T03:59:59+08:00",
+   "cn_end": "2026-10-22T23:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -6648,60 +6585,6 @@
    "notes": [],
    "cell_note": null
   },
-  "沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}@2026-10-09T12:00:00+08:00": {
-   "key": "沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}@2026-10-09T12:00:00+08:00",
-   "name": "Heavy Funding Pack",
-   "name_source": "mtl",
-   "cn_name": "沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "act52side",
-   "cn_start": "2026-10-09T12:00:00+08:00",
-   "cn_end": "2026-10-22T23:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4002",
-     "name": "Originite Prime",
-     "count": 13,
-     "kind": "op",
-     "value": null
-    },
-    {
-     "id": "4001",
-     "name": "LMD",
-     "count": 300000,
-     "kind": "material",
-     "value": 0.0036
-    }
-   ],
-   "hidden": false,
-   "group": "funding",
-   "hidden_reason": null,
-   "measure": {
-    "material": 1080.0,
-    "op": 13,
-    "pulls": 0,
-    "total_op": 21.0,
-    "per_op": null,
-    "total_pulls": 3.9,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [],
-   "cell_note": null
-  },
   "GP_Once_500": {
    "key": "GP_Once_500",
    "name": "Abyssal Voyage Headhunting Pack",
@@ -6718,9 +6601,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 6,
+   "usd": 0.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "SINGLE_78_0_1_GACHA",
@@ -6739,13 +6622,13 @@
     "op": 0,
     "pulls": 2,
     "total_op": 6.6667,
-    "per_op": null,
+    "per_op": 0.1485,
     "total_pulls": 2.0,
-    "per_pull": null
+    "per_pull": 0.495
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "banner_only"
@@ -6768,9 +6651,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 58,
+   "usd": 8.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "SINGLE_78_0_1_GACHA_10",
@@ -6789,13 +6672,13 @@
     "op": 0,
     "pulls": 10,
     "total_op": 33.3333,
-    "per_op": null,
+    "per_op": 0.2697,
     "total_pulls": 10.0,
-    "per_pull": null
+    "per_pull": 0.899
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "banner_only"
@@ -6818,9 +6701,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3223",
@@ -6866,12 +6749,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -6893,9 +6776,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 168,
+   "usd": 25.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "voucher_elite_II_6",
@@ -6927,12 +6810,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 100.7595,
-    "per_op": null,
+    "per_op": 0.2579,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -6956,9 +6839,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 12,
+   "usd": 1.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": "4003",
@@ -6983,13 +6866,13 @@
     "op": 0,
     "pulls": 1.3333,
     "total_op": 4.4444,
-    "per_op": null,
+    "per_op": 0.4477,
     "total_pulls": 1.3333,
-    "per_pull": null
+    "per_pull": 1.4925
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "yellow",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
@@ -7056,9 +6939,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 198,
+   "usd": 29.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "7004",
@@ -7120,9 +7003,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7147,13 +7030,13 @@
     "op": 16,
     "pulls": 0,
     "total_op": 34.6667,
-    "per_op": null,
+    "per_op": 0.2882,
     "total_pulls": 4.8,
-    "per_pull": null
+    "per_pull": 2.0813
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -7174,9 +7057,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "classic_gacha_10",
@@ -7222,9 +7105,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 198,
+   "usd": 29.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7284,13 +7167,13 @@
     "op": 24,
     "pulls": 20,
     "total_op": 104.1754,
-    "per_op": null,
+    "per_op": 0.2879,
     "total_pulls": 27.2,
-    "per_pull": null
+    "per_pull": 1.1026
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "green"
    },
    "notes": [
     "vouchers"
@@ -7313,9 +7196,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 328,
+   "usd": 49.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7396,13 +7279,13 @@
     "op": 90,
     "pulls": 10,
     "total_op": 160.8015,
-    "per_op": null,
+    "per_op": 0.3109,
     "total_pulls": 37.0,
-    "per_pull": null
+    "per_pull": 1.3511
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "yellow"
    },
    "notes": [
     "module_materials",
@@ -7427,9 +7310,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 98,
+   "usd": 14.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7468,13 +7351,13 @@
     "op": 12,
     "pulls": 0,
     "total_op": 61.703,
-    "per_op": null,
+    "per_op": 0.2429,
     "total_pulls": 3.6,
-    "per_pull": null
+    "per_pull": 4.1639
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [
     "tickets"
@@ -7551,9 +7434,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7578,13 +7461,13 @@
     "op": 11,
     "pulls": 0,
     "total_op": 36.1301,
-    "per_op": null,
+    "per_op": 0.2765,
     "total_pulls": 3.3,
-    "per_pull": null
+    "per_pull": 3.0273
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -7605,9 +7488,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 98,
+   "usd": 14.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "precious_material_voucher_perm",
@@ -7639,12 +7522,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 39.3934,
-    "per_op": null,
+    "per_op": 0.3805,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -7668,9 +7551,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -7688,12 +7571,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 14.5798,
-    "per_op": null,
+    "per_op": 0.3423,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -7717,9 +7600,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "mod_unlock_token",
@@ -7751,12 +7634,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 29.1596,
-    "per_op": null,
+    "per_op": 0.3426,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -7781,9 +7664,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 198,
+   "usd": 29.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "7004",
@@ -7837,9 +7720,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 98,
+   "usd": 14.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -7864,13 +7747,13 @@
     "op": 24,
     "pulls": 0,
     "total_op": 51.9014,
-    "per_op": null,
+    "per_op": 0.2888,
     "total_pulls": 7.2,
-    "per_pull": null
+    "per_pull": 2.0819
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "red"
    },
    "notes": [
     "tickets"
@@ -7893,9 +7776,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3273",
@@ -7941,12 +7824,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -7968,9 +7851,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3223",
@@ -8016,12 +7899,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -8039,7 +7922,7 @@
    "contents_conflict": false,
    "event": "act55side",
    "cn_start": "2026-11-01T12:00:00+08:00",
-   "cn_end": "2026-11-29T03:59:59+08:00",
+   "cn_end": "2026-11-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -8081,60 +7964,6 @@
    "notes": [],
    "cell_note": null
   },
-  "高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00": {
-   "key": "高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00",
-   "name": "Advanced Special Training Pack",
-   "name_source": "mtl",
-   "cn_name": "高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "act55side",
-   "cn_start": "2026-11-01T12:00:00+08:00",
-   "cn_end": "2026-11-29T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4002",
-     "name": "Originite Prime",
-     "count": 19,
-     "kind": "op",
-     "value": null
-    },
-    {
-     "id": "voucher_levelmax_6",
-     "name": "Top Operator Training Apparatus",
-     "count": 1,
-     "kind": "material",
-     "value": 5381.838
-    }
-   ],
-   "hidden": false,
-   "group": "training",
-   "hidden_reason": null,
-   "measure": {
-    "material": 5381.838,
-    "op": 19,
-    "pulls": 0,
-    "total_op": 58.8655,
-    "per_op": null,
-    "total_pulls": 5.7,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [],
-   "cell_note": null
-  },
   "GP_Once_512": {
    "key": "GP_Once_512",
    "name": "Top Operator Training Pack",
@@ -8147,7 +7976,7 @@
    "contents_conflict": false,
    "event": "act55side",
    "cn_start": "2026-11-01T12:00:00+08:00",
-   "cn_end": "2026-11-29T03:59:59+08:00",
+   "cn_end": "2026-11-29T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -8191,62 +8020,6 @@
    ],
    "cell_note": null
   },
-  "高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00": {
-   "key": "高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00",
-   "name": "Top Operator Training Pack",
-   "name_source": "mtl",
-   "cn_name": "高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "act55side",
-   "cn_start": "2026-11-01T12:00:00+08:00",
-   "cn_end": "2026-11-29T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4002",
-     "name": "Originite Prime",
-     "count": 36,
-     "kind": "op",
-     "value": null
-    },
-    {
-     "id": "voucher_elite_II_6",
-     "name": "Top Operator Training Invitation Letter",
-     "count": 1,
-     "kind": "material",
-     "value": 5715.7716
-    }
-   ],
-   "hidden": false,
-   "group": "training",
-   "hidden_reason": null,
-   "measure": {
-    "material": 5715.7716,
-    "op": 36,
-    "pulls": 0,
-    "total_op": 78.339,
-    "per_op": null,
-    "total_pulls": 10.8,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [
-    "tickets"
-   ],
-   "cell_note": null
-  },
   "GP_Once_506": {
    "key": "GP_Once_506",
    "name": "Duck Lord's Change Purse",
@@ -8263,9 +8036,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -8290,13 +8063,13 @@
     "op": 13,
     "pulls": 0,
     "total_op": 21.0,
-    "per_op": null,
+    "per_op": 0.3329,
     "total_pulls": 3.9,
-    "per_pull": null
+    "per_pull": 1.7923
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
@@ -8308,82 +8081,12 @@
    "cn_name": "全能开发者主题包",
    "good_id": "GP_Once_523",
    "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "act3autochess",
-   "cn_start": "2026-11-08T16:00:00+08:00",
-   "cn_end": "2026-12-06T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4003",
-     "name": "Orundum",
-     "count": 2000,
-     "kind": "pulls",
-     "value": 0.0016666666666666668
-    },
-    {
-     "id": "4001",
-     "name": "LMD",
-     "count": 100000,
-     "kind": "material",
-     "value": 0.0036
-    },
-    {
-     "id": "premium_material_issue_voucher",
-     "name": "Premium Material Voucher",
-     "count": 4,
-     "kind": "material",
-     "value": 98.7158
-    },
-    {
-     "id": null,
-     "name": "全能的可露希尔",
-     "count": 1,
-     "kind": "cosmetic",
-     "value": null
-    }
-   ],
-   "hidden": false,
-   "group": "bundles",
-   "hidden_reason": null,
-   "measure": {
-    "material": 754.8632,
-    "op": 0,
-    "pulls": 3.3333,
-    "total_op": 16.7027,
-    "per_op": null,
-    "total_pulls": 3.3333,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [
-    "vouchers"
-   ],
-   "cell_note": null
-  },
-  "GP_Once_523@2026-11-08": {
-   "key": "GP_Once_523@2026-11-08",
-   "name": "Omnipotent Developer Theme Pack",
-   "name_source": "mtl",
-   "cn_name": "全能开发者主题包",
-   "good_id": "GP_Once_523",
-   "good_id_matched_by": null,
    "contents_source": "yituliu",
    "contents_inferred_from": null,
    "contents_conflict": false,
    "event": "act3autochess",
    "cn_start": "2026-11-08T16:00:00+08:00",
-   "cn_end": "2026-12-06T03:59:59+08:00",
+   "cn_end": "2026-12-06T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -8478,9 +8181,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 24,
+   "usd": 3.99,
+   "usd_source": "map_estimated",
    "contents": [
     {
      "id": null,
@@ -8559,9 +8262,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 6,
+   "usd": 0.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4003",
@@ -8586,13 +8289,13 @@
     "op": 0,
     "pulls": 0.3333,
     "total_op": 1.1111,
-    "per_op": null,
+    "per_op": 0.891,
     "total_pulls": 0.3333,
-    "per_pull": null
+    "per_pull": 2.97
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -8613,9 +8316,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 6,
+   "usd": 0.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4003",
@@ -8640,13 +8343,13 @@
     "op": 0,
     "pulls": 0.3333,
     "total_op": 1.1111,
-    "per_op": null,
+    "per_op": 0.891,
     "total_pulls": 0.3333,
-    "per_pull": null
+    "per_pull": 2.97
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "red",
+    "per_pull": "red"
    },
    "notes": [],
    "cell_note": null
@@ -8667,9 +8370,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -8694,13 +8397,13 @@
     "op": 13,
     "pulls": 0,
     "total_op": 21.0,
-    "per_op": null,
+    "per_op": 0.3329,
     "total_pulls": 3.9,
-    "per_pull": null
+    "per_pull": 1.7923
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
@@ -8721,9 +8424,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3253",
@@ -8769,12 +8472,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -8782,9 +8485,9 @@
   },
   "GP_Once_526": {
    "key": "GP_Once_526",
-   "name": "New Year Kernel Headhunting Pack",
-   "name_source": "mtl",
-   "cn_name": "新年寻访组合包·中坚 |价格=68 |期间=2026/12/24 04:00 {{mdi|fast-forward}} 2027/01/07 03:59 |内容={{道具图标|十连中坚寻访凭证|1|45px}} |说明='''限购两次'''",
+   "name": "Headhunting Pack - Kernel",
+   "name_source": "scrape",
+   "cn_name": "新年寻访组合包·中坚",
    "good_id": "GP_Once_526",
    "good_id_matched_by": null,
    "contents_source": "wiki",
@@ -8796,9 +8499,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 68,
+   "usd": 9.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "classic_gacha_10",
@@ -8821,11 +8524,11 @@
    ],
    "cell_note": null
   },
-  "新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：@2027-01-01T00:00:00+08:00": {
-   "key": "新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：@2027-01-01T00:00:00+08:00",
+  "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00": {
+   "key": "新年寻访组合包(2027)@2027-01-01T00:00:00+08:00",
    "name": "New Year Headhunting Pack",
    "name_source": "mtl",
-   "cn_name": "新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：",
+   "cn_name": "新年寻访组合包(2027)",
    "good_id": null,
    "good_id_matched_by": null,
    "contents_source": "wiki",
@@ -8837,9 +8540,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 168,
+   "usd": 25.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "2027recruitment10_1",
@@ -8876,222 +8579,11 @@
    ],
    "cell_note": null
   },
-  "新年寻访组合包-α类@2027-01-01T00:00:00+08:00": {
-   "key": "新年寻访组合包-α类@2027-01-01T00:00:00+08:00",
-   "name": "New Year Headhunting Pack - Alpha",
-   "name_source": "mtl",
-   "cn_name": "新年寻访组合包-α类",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "yituliu",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "_none",
-   "cn_start": "2027-01-01T00:00:00+08:00",
-   "cn_end": "2027-01-15T00:00:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": 168,
-   "usd": 25.99,
-   "usd_source": "map",
-   "contents": [
-    {
-     "id": "7004",
-     "name": "Ten-roll Headhunting Permit",
-     "count": 1,
-     "kind": "pulls",
-     "value": 10
-    }
-   ],
-   "hidden": false,
-   "group": "headhunting",
-   "hidden_reason": null,
-   "measure": {
-    "material": 0,
-    "op": 0,
-    "pulls": 10,
-    "total_op": 33.3333,
-    "per_op": 0.7797,
-    "total_pulls": 10.0,
-    "per_pull": 2.599
-   },
-   "colours": {
-    "per_op": "red",
-    "per_pull": "red"
-   },
-   "notes": [],
-   "cell_note": null
-  },
-  "新年寻访组合包-β类@2027-01-01T00:00:00+08:00": {
-   "key": "新年寻访组合包-β类@2027-01-01T00:00:00+08:00",
-   "name": "New Year Headhunting Pack - Beta",
-   "name_source": "mtl",
-   "cn_name": "新年寻访组合包-β类",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "yituliu",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "_none",
-   "cn_start": "2027-01-01T00:00:00+08:00",
-   "cn_end": "2027-01-15T00:00:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": 168,
-   "usd": 25.99,
-   "usd_source": "map",
-   "contents": [
-    {
-     "id": "7004",
-     "name": "Ten-roll Headhunting Permit",
-     "count": 1,
-     "kind": "pulls",
-     "value": 10
-    }
-   ],
-   "hidden": false,
-   "group": "headhunting",
-   "hidden_reason": null,
-   "measure": {
-    "material": 0,
-    "op": 0,
-    "pulls": 10,
-    "total_op": 33.3333,
-    "per_op": 0.7797,
-    "total_pulls": 10.0,
-    "per_pull": 2.599
-   },
-   "colours": {
-    "per_op": "red",
-    "per_pull": "red"
-   },
-   "notes": [],
-   "cell_note": null
-  },
-  "新年寻访组合包-γ类@2027-01-01T00:00:00+08:00": {
-   "key": "新年寻访组合包-γ类@2027-01-01T00:00:00+08:00",
-   "name": "New Year Headhunting Pack - Gamma",
-   "name_source": "mtl",
-   "cn_name": "新年寻访组合包-γ类",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "yituliu",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "_none",
-   "cn_start": "2027-01-01T00:00:00+08:00",
-   "cn_end": "2027-01-15T00:00:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": 168,
-   "usd": 25.99,
-   "usd_source": "map",
-   "contents": [
-    {
-     "id": "7004",
-     "name": "Ten-roll Headhunting Permit",
-     "count": 1,
-     "kind": "pulls",
-     "value": 10
-    }
-   ],
-   "hidden": false,
-   "group": "headhunting",
-   "hidden_reason": null,
-   "measure": {
-    "material": 0,
-    "op": 0,
-    "pulls": 10,
-    "total_op": 33.3333,
-    "per_op": 0.7797,
-    "total_pulls": 10.0,
-    "per_pull": 2.599
-   },
-   "colours": {
-    "per_op": "red",
-    "per_pull": "red"
-   },
-   "notes": [],
-   "cell_note": null
-  },
-  "新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''@2027-01-01T00:00:00+08:00": {
-   "key": "新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''@2027-01-01T00:00:00+08:00",
-   "name": "New Year Pack",
-   "name_source": "mtl",
-   "cn_name": "新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''",
-   "good_id": null,
-   "good_id_matched_by": null,
-   "contents_source": "wiki",
-   "contents_inferred_from": null,
-   "contents_conflict": false,
-   "event": "_none",
-   "cn_start": "2027-01-01T00:00:00+08:00",
-   "cn_end": "2027-01-15T03:59:00+08:00",
-   "en_start": null,
-   "en_end": null,
-   "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
-   "contents": [
-    {
-     "id": "4002",
-     "name": "Originite Prime",
-     "count": 51,
-     "kind": "op",
-     "value": null
-    },
-    {
-     "id": "7004",
-     "name": "Ten-roll Headhunting Permit",
-     "count": 1,
-     "kind": "pulls",
-     "value": 10
-    },
-    {
-     "id": "4003",
-     "name": "Orundum",
-     "count": 2100,
-     "kind": "pulls",
-     "value": 0.0016666666666666668
-    },
-    {
-     "id": "mod_unlock_token",
-     "name": "Module Data Block",
-     "count": 4,
-     "kind": "material",
-     "value": 164.0229
-    }
-   ],
-   "hidden": false,
-   "group": "bundles",
-   "hidden_reason": null,
-   "measure": {
-    "material": 656.0916,
-    "op": 51,
-    "pulls": 13.5,
-    "total_op": 100.8599,
-    "per_op": null,
-    "total_pulls": 28.8,
-    "per_pull": null
-   },
-   "colours": {
-    "per_op": null,
-    "per_pull": null
-   },
-   "notes": [
-    "module_blocks"
-   ],
-   "cell_note": null
-  },
   "GP_Once_527": {
    "key": "GP_Once_527",
-   "name": "Rhodes Island Special Pack",
-   "name_source": "scrape",
-   "cn_name": "罗德岛新年组合包",
+   "name": "New Year Pack",
+   "name_source": "mtl",
+   "cn_name": "新年组合包(2027)",
    "good_id": "GP_Once_527",
    "good_id_matched_by": null,
    "contents_source": "yituliu",
@@ -9099,7 +8591,7 @@
    "contents_conflict": false,
    "event": "_none",
    "cn_start": "2027-01-01T00:00:00+08:00",
-   "cn_end": "2027-01-15T03:59:59+08:00",
+   "cn_end": "2027-01-15T03:59:00+08:00",
    "en_start": null,
    "en_end": null,
    "window_source": null,
@@ -9160,8 +8652,8 @@
   "GP_Once_528": {
    "key": "GP_Once_528",
    "name": "Advanced Training Resource Pack",
-   "name_source": "mtl",
-   "cn_name": "高级特训组合包 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/29 03:59 |内容={{道具图标|资深干员特训邀请函|2|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次'''",
+   "name_source": "scrape",
+   "cn_name": "高级特训组合包",
    "good_id": "GP_Once_528",
    "good_id_matched_by": null,
    "contents_source": "yituliu",
@@ -9173,9 +8665,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 168,
+   "usd": 25.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "voucher_elite_II_5",
@@ -9200,12 +8692,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 98.1418,
-    "per_op": null,
+    "per_op": 0.2648,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "green",
     "per_pull": null
    },
    "notes": [
@@ -9213,11 +8705,11 @@
    ],
    "cell_note": null
   },
-  "时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00": {
-   "key": "时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00",
-   "name": "Temporal Stitching Funding Box",
+  "时光缝具资金箱@2027-01-05T12:00:00+08:00": {
+   "key": "时光缝具资金箱@2027-01-05T12:00:00+08:00",
+   "name": "Time Tailor Funding Box",
    "name_source": "mtl",
-   "cn_name": "时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''",
+   "cn_name": "时光缝具资金箱",
    "good_id": null,
    "good_id_matched_by": null,
    "contents_source": "wiki",
@@ -9229,9 +8721,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 45,
+   "usd": 6.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "4002",
@@ -9256,22 +8748,22 @@
     "op": 13,
     "pulls": 0,
     "total_op": 21.0,
-    "per_op": null,
+    "per_op": 0.3329,
     "total_pulls": 3.9,
-    "per_pull": null
+    "per_pull": 1.7923
    },
    "colours": {
-    "per_op": null,
-    "per_pull": null
+    "per_op": "green",
+    "per_pull": "yellow"
    },
    "notes": [],
    "cell_note": null
   },
-  "术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00": {
-   "key": "术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00",
+  "术师芯片礼包@2027-01-05T12:00:00+08:00": {
+   "key": "术师芯片礼包@2027-01-05T12:00:00+08:00",
    "name": "Caster Chip Pack",
-   "name_source": "mtl",
-   "cn_name": "术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''",
+   "name_source": "scrape",
+   "cn_name": "术师芯片礼包",
    "good_id": null,
    "good_id_matched_by": null,
    "contents_source": "wiki",
@@ -9283,9 +8775,9 @@
    "en_start": null,
    "en_end": null,
    "window_source": null,
-   "price_cny": null,
-   "usd": null,
-   "usd_source": null,
+   "price_cny": 30,
+   "usd": 4.99,
+   "usd_source": "map",
    "contents": [
     {
      "id": "3253",
@@ -9331,12 +8823,12 @@
     "op": 0,
     "pulls": 0,
     "total_op": 10.5719,
-    "per_op": null,
+    "per_op": 0.472,
     "total_pulls": 0.0,
     "per_pull": null
    },
    "colours": {
-    "per_op": null,
+    "per_op": "yellow",
     "per_pull": null
    },
    "notes": [],
@@ -10602,70 +10094,10 @@
   }
  ],
  "attention": [
-  "Kernel Headhunting Pack [GP_Once_479]: no USD price (¥None not in the price map)",
-  "Road Trip Pack [GP_Once_478]: no USD price (¥None not in the price map)",
-  "Rhodes Island Festival Pack [GP_Once_476]: no USD price (¥None not in the price map)",
-  "Rhodes Island Coolness Pack [GP_Once_475]: no USD price (¥None not in the price map)",
-  "Angelina's Briefcase [GP_Once_471]: no USD price (¥None not in the price map)",
-  "Comprehensive Skill Training Pack [GP_Once_472]: no USD price (¥None not in the price map)",
-  "Hot Spring Reverie Pack [GP_Once_477]: no USD price (¥None not in the price map)",
-  "Specialist Chip Pack [GP_Once_469]: no USD price (¥None not in the price map)",
-  "Special Training Pack [GP_Once_474]: no USD price (¥None not in the price map)",
-  "Defender Chip Pack [GP_Once_470]: no USD price (¥None not in the price map)",
-  "Advanced Special Training Pack [高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】@2026-08-01T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Advanced Special Training Pack [高级特训意向礼包 |价格=128 |期间=2026/08/01 12:00 {{mdi|fast-forward}} 2026/08/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=使用【高级资深干员特训装置】@2026-08-01T12:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Moonlit Waters Funding Box [GP_Once_488]: no USD price (¥None not in the price map)",
-  "Specialist Chip Pack [GP_Once_484]: no USD price (¥None not in the price map)",
-  "Apple Blossom Petal Pack [GP_Once_487]: no USD price (¥None not in the price map)",
-  "Blue Butterfly Gift Pack [GP_Once_489]: no USD price (¥None not in the price map)",
-  "Orienteering Headhunting Pack [GP_Once_491]: no USD price (¥None not in the price map)",
   "Comprehensive Skill Training Pack [GP_Once_493]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
-  "Comprehensive Skill Training Pack [GP_Once_493]: no USD price (¥None not in the price map)",
-  "Rhodes Island Data Pack [GP_Once_495]: no USD price (¥None not in the price map)",
-  "Rhodes Island Data Set [GP_Once_496]: no USD price (¥None not in the price map)",
-  "Rhodes Island Funding Box [GP_Once_492]: no USD price (¥None not in the price map)",
-  "Advanced Training Resource Pack [GP_Once_494]: no USD price (¥None not in the price map)",
-  "Heavy Funding Pack [沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}@2026-10-09T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Heavy Funding Pack [沉甸甸的资金箱 |价格=45 |期间=2026/10/09 12:00 {{mdi|fast-forward}} 2026/10/22 23:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次''' }}@2026-10-09T12:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Abyssal Voyage Headhunting Pack [GP_Once_500]: no USD price (¥None not in the price map)",
-  "Abyssal Voyage Ten-Roll Headhunting Pack [GP_Once_501]: no USD price (¥None not in the price map)",
-  "Guard Chip Pack [GP_Once_497]: no USD price (¥None not in the price map)",
-  "Black Stream Sea Training Pack [GP_Once_499]: no USD price (¥None not in the price map)",
-  "Rhodes Island Headhunting Pack - Kernel [GP_Once_515]: no USD price (¥None not in the price map)",
-  "Talulah's Briefcase [GP_Once_507]: no USD price (¥None not in the price map)",
-  "Celebration Kernel Headhunting Pack [GP_Once_518]: no USD price (¥None not in the price map)",
-  "Thank-You Celebration Combat Kit [GP_Once_516]: no USD price (¥None not in the price map)",
-  "Thank-You Celebration Pack [GP_Once_517]: no USD price (¥None not in the price map)",
-  "Comprehensive Skill Training Pack [GP_Once_508]: no USD price (¥None not in the price map)",
-  "Special Training Pack [GP_Once_509]: no USD price (¥None not in the price map)",
-  "Mixed Materials Pack [GP_Once_513]: no USD price (¥None not in the price map)",
-  "Rhodes Island Data Pack [GP_Once_519]: no USD price (¥None not in the price map)",
-  "Rhodes Island Data Set [GP_Once_520]: no USD price (¥None not in the price map)",
   "Rhodes Island Headhunting Pack [GP_Once_514]: the wiki and yituliu disagree on its contents, using yituliu's -- check",
-  "Rhodes Island Headhunting Pack [GP_Once_514]: no USD price (¥None not in the price map)",
-  "Senior Operator Training Pack [GP_Once_510]: no USD price (¥None not in the price map)",
-  "Supporter Chip Pack [GP_Once_505]: no USD price (¥None not in the price map)",
-  "Guard Chip Pack [GP_Once_504]: no USD price (¥None not in the price map)",
-  "Advanced Special Training Pack [高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Advanced Special Training Pack [高级特训意向礼包 |价格=128 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|19|45px}} {{道具图标|高级资深干员特训装置|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Top Operator Training Pack [高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Top Operator Training Pack [高级资深干员特训礼包 |价格=168 |期间=2026/11/01 12:00 {{mdi|fast-forward}} 2026/11/29 03:59 |内容={{道具图标|至纯源石|36|45px}} {{道具图标|高级资深干员特训邀请函|1|45px}} |说明='''限购一次''' }}@2026-11-01T12:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Duck Lord's Change Purse [GP_Once_506]: no USD price (¥None not in the price map)",
-  "All-Round Developer Theme Pack [GP_Once_523]: no USD price (¥None not in the price map)",
-  "Moonlit Dream City Funding Box [GP_Once_525@2026-12-02]: no USD price (¥None not in the price map)",
-  "Caster Chip Pack [GP_Once_524]: no USD price (¥None not in the price map)",
-  "New Year Kernel Headhunting Pack [GP_Once_526]: no USD price (¥None not in the price map)",
-  "New Year Headhunting Pack [新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "New Year Headhunting Pack [新年寻访组合包(2027) |图片名称=新年寻访组合包2027 |价格=168 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|α类新年寻访凭证（2027）|1|45px}} {{道具图标|β类新年寻访凭证（2027）|1|45px}} {{道具图标|γ类新年寻访凭证（2027）|1|45px}}（三选一） |说明={{Hide|标题={{mdi|help-circle}} 查看详情|内容=包含三选一定制项，6★仅出现对应项目记载的干员：@2027-01-01T00:00:00+08:00]: no USD price (¥None not in the price map)",
-  "New Year Headhunting Pack - Alpha [新年寻访组合包-α类@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "New Year Headhunting Pack - Beta [新年寻访组合包-β类@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "New Year Headhunting Pack - Gamma [新年寻访组合包-γ类@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "New Year Pack [新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "New Year Pack [新年组合包(2027) |图片名称=新年组合包2027 |价格=198 |期间=2027/01/01 00:00 {{mdi|fast-forward}} 2027/01/15 03:59 |内容={{道具图标|至纯源石|51|45px}} {{道具图标|十连寻访凭证|1|45px}} {{道具图标|合成玉|2100|45px}} {{道具图标|模组数据块|4|45px}} |说明='''限购一次'''@2027-01-01T00:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Advanced Training Resource Pack [GP_Once_528]: no USD price (¥None not in the price map)",
-  "Temporal Stitching Funding Box [时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Temporal Stitching Funding Box [时光缝具资金箱 |价格=45 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|至纯源石|13|45px}} {{道具图标|龙门币|30万|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00]: no USD price (¥None not in the price map)",
-  "Caster Chip Pack [术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
-  "Caster Chip Pack [术师芯片礼包 |价格=30 |期间=2027/01/05 12:00 {{mdi|fast-forward}} 2027/01/19 03:59 |内容={{道具图标|术师双芯片|4|45px}} {{道具图标|术师芯片|5|45px}} {{道具图标|技巧概要·卷3|45|45px}} {{道具图标|技巧概要·卷2|25|45px}} {{道具图标|技巧概要·卷1|10|45px}} |说明='''限购一次'''@2027-01-05T12:00:00+08:00]: no USD price (¥None not in the price map)"
+  "New Year Headhunting Pack [新年寻访组合包(2027)@2027-01-01T00:00:00+08:00]: no goodId, so no EN name/window/price from game data",
+  "Time Tailor Funding Box [时光缝具资金箱@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data",
+  "Caster Chip Pack [术师芯片礼包@2027-01-05T12:00:00+08:00]: no goodId, so no EN name/window/price from game data"
  ]
 }
