@@ -16,7 +16,7 @@
    "assets/game_img/excel-cn/item_table.json": "1ac04a85baa4c36c",
    "data/event_names.yaml": "cf8f3654e4c64d49",
    "tools/event_names.py": "6eb0c5d711e50c7b",
-   "tools/build_pack_values.py": "e7eab940bfd84faa"
+   "tools/build_pack_values.py": "d78a4074106bca52"
   }
  },
  "lag_days": 167,
@@ -426,8 +426,8 @@
   {
    "id": "_none",
    "cn_name": null,
-   "name": null,
-   "name_source": "cn",
+   "name": "Other Packs",
+   "name_source": "none",
    "cn_start": "2026-12-24T04:00:00+08:00",
    "en_start": null,
    "en_end": null,

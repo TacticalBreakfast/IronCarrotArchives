@@ -19,11 +19,13 @@ pack_values.json (generated -- never hand-edit):
   _generated   provenance + input fingerprints
   lag_days     typical days between an event's CN and EN start (median of the
                five most recent events on both servers); orders upcoming events
-  events       [{id, name, name_source (en | yaml | rerun | cn), cn_name, cn_start, en_start,
+  events       [{id, name, name_source (en | yaml | rerun | cn | none), cn_name, cn_start, en_start,
                en_end, expected_en_start, order_date, packs: [pack keys]}], in
                expected EN order. name = EN game data, else
                data/event_names.yaml (announced names, before EN data has
-               them), else a rerun's original + " - Rerun", else CN.
+               them), else a rerun's original + " - Rerun", else CN. Packs that
+               started on a day no CN event did (the New Year ones) share one
+               entry, id "_none", named NO_EVENT_NAME.
                en_* = the event's own EN dates (null until EN has it);
                expected_en_start = packs.yaml event_dates; order_date = EN
                start, else expected, else CN start + lag_days.
@@ -120,6 +122,9 @@ DECIMALS = 4
 # An EN sale window may start a day before the CN date it belongs to (time
 # zones; the synced Ambience Synesthesia packs start the same calendar day).
 WINDOW_SLACK = timedelta(days=1)
+
+# Page heading for packs that came out with no event.
+NO_EVENT_NAME = "Other Packs"
 
 
 def iso_utc(ts) -> str | None:
@@ -514,7 +519,10 @@ def build(force: bool = False):
         valuer.finish(pack, over.get("notes"))
         packs[key] = pack
 
-        shown_name, shown_source = event_name(event["id"], event["name"], en_event_names, event_names)
+        if event["id"]:
+            shown_name, shown_source = event_name(event["id"], event["name"], en_event_names, event_names)
+        else:
+            shown_name, shown_source = NO_EVENT_NAME, "none"
         e = events.setdefault(event_id, {
             "id": event_id, "cn_name": event["name"],
             "name": shown_name, "name_source": shown_source,
@@ -576,7 +584,7 @@ def build(force: bool = False):
     for e in ordered:
         shown = [k for k in e["packs"] if not packs[k]["hidden"]
                  and not (packs[k]["en_end"] and parse(packs[k]["en_end"]) < now)]
-        if shown and e["name_source"] == "cn" and e["id"] != "_none":
+        if shown and e["name_source"] == "cn":
             attention.append(f"Event {e['cn_name']} [{e['id']}]: no EN name -- add one to data/event_names.yaml")
     if estimated:
         # Normal for upcoming packs (mostly cosmetic ones at ¥12/¥78), so one line, not one each.
